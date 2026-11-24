@@ -1,4 +1,4 @@
-﻿# Codex: os 18 conceitos essenciais
+# Codex: os 18 conceitos essenciais
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,9 +6,9 @@
 </div>
 
 
-Curso gratuito do [INEMA.CLUB](https://inema.club) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local Ã— nuvem, worktrees, a pasta .codex, modelos, esforÃ§o, permissÃµes, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada tÃ³pico tem uma ilustraÃ§Ã£o.
+Curso gratuito do [ARCKHÉ AI](https://ARCKHÉ AI) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local Ã— nuvem, worktrees, a pasta .codex, modelos, esforÃ§o, permissÃµes, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada tÃ³pico tem uma ilustraÃ§Ã£o.
 
-**Abrir o curso:** https://inematds.github.io/curso-codex-18/
+**Abrir o curso:** https://linnoff88-dev.github.io/
 
 | Trilha | MÃ³dulos |
 |---|---|
@@ -21,11 +21,11 @@ Formato `formato-curso-v2` (HTML + Tailwind CDN + JS, sem build). Progresso, dÃ
 
 ManutenÃ§Ã£o: edite `context/corpos/`, rode `python3 scripts/montar.py` e `python3 scripts/lint.py`.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
 ---
 

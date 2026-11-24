@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Monta as páginas PT do curso a partir de context/partes (cabeça, nav, scripts) e context/corpos.
+"""Monta as pÃ¡ginas PT do curso a partir de context/partes (cabeÃ§a, nav, scripts) e context/corpos.
 
 Uso: python3 scripts/montar.py            # monta tudo que tiver corpo
-Não chama rede nem modelo. A landing (index.html da raiz) é escrita à mão e só recebe o manifesto.
+NÃ£o chama rede nem modelo. A landing (index.html da raiz) Ã© escrita Ã  mÃ£o e sÃ³ recebe o manifesto.
 """
 import json, re, sys
 from pathlib import Path
@@ -14,34 +14,34 @@ NOME = 'Codex: os 18 conceitos'
 
 TRILHAS = [
     ('1', 'Fundamentos', 'emerald', [
-        ('1-1', 'Projetos: a pasta que lembra de você'), ('1-2', 'AGENTS.md: as regras da casa'),
-        ('1-3', 'O ciclo do agente'), ('1-4', '/goal: um objetivo até o fim')]),
+        ('1-1', 'Projetos: a pasta que lembra de vocÃª'), ('1-2', 'AGENTS.md: as regras da casa'),
+        ('1-3', 'O ciclo do agente'), ('1-4', '/goal: um objetivo atÃ© o fim')]),
     ('2', 'Ambientes', 'blue', [
-        ('2-1', 'Local, nuvem e celular'), ('2-2', 'Worktrees: cópias para testar sem medo'),
-        ('2-3', 'A pasta .codex: configurações')]),
+        ('2-1', 'Local, nuvem e celular'), ('2-2', 'Worktrees: cÃ³pias para testar sem medo'),
+        ('2-3', 'A pasta .codex: configuraÃ§Ãµes')]),
     ('3', 'Controle', 'purple', [
-        ('3-1', 'Modelos: força e custo'), ('3-2', 'Esforço e modo rápido'),
-        ('3-3', 'Permissões: quanto ele faz sozinho'), ('3-4', 'Skills: receitas reutilizáveis'),
+        ('3-1', 'Modelos: forÃ§a e custo'), ('3-2', 'EsforÃ§o e modo rÃ¡pido'),
+        ('3-3', 'PermissÃµes: quanto ele faz sozinho'), ('3-4', 'Skills: receitas reutilizÃ¡veis'),
         ('3-5', 'A pasta .agents e a vinda do Claude Code'), ('3-6', 'Plugins: conecte seus aplicativos')]),
     ('4', 'Ferramentas e escala', 'amber', [
-        ('4-1', 'Navegador: o Codex usa sites por você'), ('4-2', 'Sites: do localhost para o mundo'),
+        ('4-1', 'Navegador: o Codex usa sites por vocÃª'), ('4-2', 'Sites: do localhost para o mundo'),
         ('4-3', 'Subagentes: delegue em paralelo'), ('4-4', 'Tarefas agendadas: o Codex no piloto'),
         ('4-5', 'Modo de voz: tudo junto')]),
 ]
 
-DESC = ('Curso gratuito do INEMA.CLUB: os 18 conceitos que fazem o Codex trabalhar por você — projetos, regras, '
-        'ciclo do agente, modelos, permissões, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.')
+DESC = ('Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocÃª â€” projetos, regras, '
+        'ciclo do agente, modelos, permissÃµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.')
 
 
-BACKLINKS = ('<!-- inema-backlink:v1 -->\n      <p class="mt-2"><a href="https://www.inema.club/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/" class="underline">Ficha completa deste curso no INEMA.CLUB</a>'
-             ' · <a href="https://www.inema.club/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
-             ' · <a href="https://www.inema.club/cursos/" class="underline">Todos os cursos</a></p>\n      <!-- /inema-backlink:v1 -->\n      ')
+BACKLINKS = ('<!-- ARCKHÉ-backlink:v1 -->\n      <p class="mt-2"><a href="https://www.ARCKHÉ AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/" class="underline">Ficha completa deste curso no ARCKHÉ AI</a>'
+             ' Â· <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligÃªncia artificial</a>'
+             ' Â· <a href="https://www.ARCKHÉ AI/cursos/" class="underline">Todos os cursos</a></p>\n      <!-- /ARCKHÉ-backlink:v1 -->\n      ')
 
 CONTINUAR = '''  <script>
-    // "Continuar de onde parei": lê o último módulo visitado (gravado pelo learn.js)
+    // "Continuar de onde parei": lÃª o Ãºltimo mÃ³dulo visitado (gravado pelo learn.js)
     (function () {
       try {
-        var meta = JSON.parse(localStorage.getItem('inema.cx18.meta') || '{}');
+        var meta = JSON.parse(localStorage.getItem('ARCKHÉ.cx18.meta') || '{}');
         var href = meta && meta.lastModuleHref;
         var m = href && String(href).match(/curso\\/trilha\\d+\\/modulo-\\d+-\\d+\\.html/);
         if (!m) return;
@@ -69,7 +69,7 @@ def head(titulo, root):
 
 
 def nav(root, ativa):
-    """root = prefixo até a raiz ('' na landing, '../../' nas páginas de curso). ativa = '1'..'4' ou None."""
+    """root = prefixo atÃ© a raiz ('' na landing, '../../' nas pÃ¡ginas de curso). ativa = '1'..'4' ou None."""
     links = []
     for n, t, cor, _ in TRILHAS:
         if ativa is None:
@@ -84,20 +84,20 @@ def nav(root, ativa):
             <span class="xl:hidden">T{n}</span><span class="hidden xl:inline">{t}</span>
           </a>''')
     return f'''<body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteúdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="{root}index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">🧭</span>
+            <span class="text-2xl">ðŸ§­</span>
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
 ''' + '\n'.join(links) + '\n' + (PARTES / 'nav-direita.html').read_text(encoding='utf-8')
@@ -107,7 +107,7 @@ def cauda(root, checks='', landing=False):
     footer = f'''
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>{NOME} · 2026 | <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a> - <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>{NOME} Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       {BACKLINKS if landing else ''}
     </div>
   </footer>
@@ -118,13 +118,13 @@ def cauda(root, checks='', landing=False):
         s += CONTINUAR
     s += f'''  <script src="{root}assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {{ window.INEMA.init(); }}
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {{ window.ARCKHÉ.init(); }}
   </script>
 '''
     if checks.strip():
         s += f'''  <script>
     window.addEventListener('DOMContentLoaded', function () {{
-      if (window.INEMA && INEMA.registerCheck) {{
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {{
 {checks.rstrip()}
       }}
     }});
@@ -163,12 +163,12 @@ def montar():
         html = head(titulo, '') + nav('', None) + '\n' + corpo + cauda('', '', landing=True)
         (RAIZ / 'index.html').write_text(html, encoding='utf-8')
         feitos += 1
-    print(f'montadas: {feitos} páginas')
+    print(f'montadas: {feitos} pÃ¡ginas')
 
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'partes-landing':
-        # imprime cabeça e nav da landing para colar ao escrever a landing à mão
-        print(head(f'{NOME} | INEMA.CLUB', '') + nav('', None))
+        # imprime cabeÃ§a e nav da landing para colar ao escrever a landing Ã  mÃ£o
+        print(head(f'{NOME} | ARCKHÉ AI', '') + nav('', None))
     else:
         montar()
