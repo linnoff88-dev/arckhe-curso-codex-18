@@ -3,43 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="cx18">
+  <meta name="ARCKHê-course" content="cx18">
   <title>Tarefas agendadas: o Codex no piloto | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocÃª â€” projetos, regras, ciclo do agente, modelos, permissÃµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,8 +63,8 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
-  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocÃª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atÃ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cÃ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraÃ§Ãµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forÃ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforÃ§o e modo rÃ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissÃµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizÃ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocÃª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
+  <script type="application/json" data-ARCKHê-manifest>
+  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
   <style>
@@ -155,7 +155,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -171,28 +171,28 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ðŸ§­</span>
+            <span class="text-2xl">ê°Å¸Â§Â­</span>
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -207,40 +207,40 @@
           <a href="index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
-            <span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
+          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+            <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparÃªncia">
-              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
-              <div class="ARCKHÉ-segment" aria-label="Tema">
-                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
+              <div class="ARCKHê-segment" aria-label="Tema">
+                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
+              <div class="ARCKHê-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
+              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="68">MÃ©dio</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
+              <div class="ARCKHê-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+              <div class="ARCKHê-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -253,62 +253,62 @@
     </div>
   </nav>
 
-  <nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+  <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-amber-400">InÃ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-amber-400">InêÂ­cio</a><span>/</span>
       <a href="index.html" class="hover:text-amber-400">Trilha 4</a><span>/</span>
-      <span class="text-amber-400">MÃ³dulo 4.4</span>
+      <span class="text-amber-400">MêÂ³dulo 4.4</span>
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-4" data-ARCKHÉ-track="4">
+  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-4" data-ARCKHê-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 4.4 Â· CONCEITO 17 DE 18</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">â° Tarefas agendadas: o Codex no piloto</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">AtÃ© aqui, o Codex sÃ³ trabalhava quando vocÃª escrevia. Com uma tarefa agendada, ele trabalha sozinho no horÃ¡rio que vocÃª marcou, com o mesmo projeto, as mesmas regras e as mesmas skills.</p>
+      <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MêâDULO 4.4 êÂ· CONCEITO 17 DE 18</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢ÂÂ° Tarefas agendadas: o Codex no piloto</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">AtêÂ© aqui, o Codex sêÂ³ trabalhava quando vocêÂª escrevia. Com uma tarefa agendada, ele trabalha sozinho no horêÂ¡rio que vocêÂª marcou, com o mesmo projeto, as mesmas regras e as mesmas skills.</p>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Escala</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHÉ-meter="modulo:4-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 4.4">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+      <div data-ARCKHê-meter="modulo:4-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.4">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
     <figure class="rounded-2xl overflow-hidden border border-amber-500/30">
-      <img src="assets/img/modulo-4-4.png" alt="IlustraÃ§Ã£o: um relÃ³gio luminoso ao lado do computador dispara um pedido no horÃ¡rio marcado, e o Codex trabalha sozinho enquanto a pessoa estÃ¡ fora. A tarefa agendada Ã© um pedido que roda no piloto automÃ¡tico, com o mesmo projeto de sempre." class="w-full h-auto" loading="lazy" width="1536" height="640">
+      <img src="assets/img/modulo-4-4.png" alt="IlustraêÂ§êÂ£o: um relêÂ³gio luminoso ao lado do computador dispara um pedido no horêÂ¡rio marcado, e o Codex trabalha sozinho enquanto a pessoa estêÂ¡ fora. A tarefa agendada êÂ© um pedido que roda no piloto automêÂ¡tico, com o mesmo projeto de sempre." class="w-full h-auto" loading="lazy" width="1536" height="640">
     </figure>
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="4-4" data-ARCKHÉ-track="4">
+  <main id="conteudo" class="min-w-0" data-ARCKHê-module="4-4" data-ARCKHê-track="4">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHÉ-topic="modulo-4-4#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHê-topic="modulo-4-4#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold flex-1">Entenda o que Ã© uma tarefa agendada</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Entenda o que êÂ© uma tarefa agendada</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda sexta, no fim da tarde, a Paula abria o Codex e digitava o mesmo pedido: "me dÃª o resumo da semana". Toda segunda, Ã s sete, o Rui pedia a lista de itens com estoque baixo. O pedido era sempre igual. SÃ³ mudava o dia.</p>
-      <p data-ARCKHÉ-block="m4-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Uma <strong class="text-amber-400">tarefa agendada</strong> faz isso por vocÃª. VocÃª escreve o pedido uma vez, escolhe o horÃ¡rio, e o Codex comeÃ§a a trabalhar sozinho quando o relÃ³gio chega lÃ¡. No aplicativo, isso fica numa Ã¡rea chamada Agendadas (o nome do botÃ£o pode mudar entre versÃµes).</p>
+      <p data-ARCKHê-block="m4-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda sexta, no fim da tarde, a Paula abria o Codex e digitava o mesmo pedido: "me dêÂª o resumo da semana". Toda segunda, êÂ s sete, o Rui pedia a lista de itens com estoque baixo. O pedido era sempre igual. SêÂ³ mudava o dia.</p>
+      <p data-ARCKHê-block="m4-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Uma <strong class="text-amber-400">tarefa agendada</strong> faz isso por vocêÂª. VocêÂª escreve o pedido uma vez, escolhe o horêÂ¡rio, e o Codex comeêÂ§a a trabalhar sozinho quando o relêÂ³gio chega lêÂ¡. No aplicativo, isso fica numa êÂ¡rea chamada Agendadas (o nome do botêÂ£o pode mudar entre versêÂµes).</p>
 
       <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6 mb-6">
-        <h3 class="text-base font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? TrÃªs palavras deste mÃ³dulo</h3>
+        <h3 class="text-base font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? TrêÂªs palavras deste mêÂ³dulo</h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li><strong>Tarefa agendada</strong> â€” um pedido que o Codex executa sozinho num horÃ¡rio marcado, sem vocÃª estar na frente da tela.</li>
-          <li><strong>FrequÃªncia</strong> â€” de quanto em quanto tempo a tarefa se repete: a cada hora, todo dia, toda semana ou num padrÃ£o que vocÃª define.</li>
-          <li><strong>Piloto automÃ¡tico</strong> â€” o Codex trabalha, mas dentro dos limites que vocÃª deixou escritos. Ele nÃ£o ganha poderes novos por estar sozinho.</li>
+          <li><strong>Tarefa agendada</strong> ê¢â¬â um pedido que o Codex executa sozinho num horêÂ¡rio marcado, sem vocêÂª estar na frente da tela.</li>
+          <li><strong>FrequêÂªncia</strong> ê¢â¬â de quanto em quanto tempo a tarefa se repete: a cada hora, todo dia, toda semana ou num padrêÂ£o que vocêÂª define.</li>
+          <li><strong>Piloto automêÂ¡tico</strong> ê¢â¬â o Codex trabalha, mas dentro dos limites que vocêÂª deixou escritos. Ele nêÂ£o ganha poderes novos por estar sozinho.</li>
         </ul>
       </div>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="CalendÃ¡rio de uma semana, de segunda a domingo. Na segunda Ã s 7h hÃ¡ um alfinete do Rui com a lista de estoque baixo. Na sexta Ã s 17h hÃ¡ um alfinete da Paula com o resumo da semana. Os outros dias estÃ£o livres.">
+        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="CalendêÂ¡rio de uma semana, de segunda a domingo. Na segunda êÂ s 7h hêÂ¡ um alfinete do Rui com a lista de estoque baixo. Na sexta êÂ s 17h hêÂ¡ um alfinete da Paula com o resumo da semana. Os outros dias estêÂ£o livres.">
           <defs>
             <pattern id="m44a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -320,60 +320,60 @@
             <rect x="240" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="290" y="54" fill="#d1d5db">qua</text>
             <rect x="345" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="395" y="54" fill="#d1d5db">qui</text>
             <rect x="450" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="500" y="54" fill="#d1d5db">sex</text>
-            <rect x="555" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="605" y="54" fill="#6b7280">sÃ¡b</text>
+            <rect x="555" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="605" y="54" fill="#6b7280">sêÂ¡b</text>
             <rect x="660" y="30" width="100" height="180" rx="10" fill="#111827" stroke="#374151"/><text x="710" y="54" fill="#6b7280">dom</text>
           </g>
           <g filter="url(#m44a-glow)"><rect x="38" y="72" width="84" height="64" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <text x="80" y="92" fill="#7dd3fc" font-weight="600">07:00 Â· Rui</text><text x="80" y="110" fill="#bae6fd">estoque</text><text x="80" y="126" fill="#bae6fd">baixo</text>
+            <text x="80" y="92" fill="#7dd3fc" font-weight="600">07:00 êÂ· Rui</text><text x="80" y="110" fill="#bae6fd">estoque</text><text x="80" y="126" fill="#bae6fd">baixo</text>
           </g>
           <g filter="url(#m44a-glow)"><rect x="458" y="140" width="84" height="64" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <text x="500" y="160" fill="#fbbf24" font-weight="600">17:00 Â· Paula</text><text x="500" y="178" fill="#fde68a">resumo da</text><text x="500" y="194" fill="#fde68a">semana</text>
+            <text x="500" y="160" fill="#fbbf24" font-weight="600">17:00 êÂ· Paula</text><text x="500" y="178" fill="#fde68a">resumo da</text><text x="500" y="194" fill="#fde68a">semana</text>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada coluna Ã© um dia. Os quadros acesos sÃ£o tarefas que se repetem sozinhas: a do Rui (azul) no comeÃ§o da semana, a da Paula (Ã¢mbar) no fim. NinguÃ©m precisa lembrar de pedir.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada coluna êÂ© um dia. Os quadros acesos sêÂ£o tarefas que se repetem sozinhas: a do Rui (azul) no comeêÂ§o da semana, a da Paula (êÂ¢mbar) no fim. NinguêÂ©m precisa lembrar de pedir.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">âœ— Pedir Ã  mÃ£o toda semana</h3>
+          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Pedir êÂ  mêÂ£o toda semana</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ— Depende de vocÃª lembrar</li>
-            <li>âœ— Cada vez o pedido sai um pouco diferente</li>
-            <li>âœ— VocÃª espera o resultado na frente da tela</li>
-            <li>âœ— Na semana corrida, fica para depois</li>
+            <li>ê¢Åâ Depende de vocêÂª lembrar</li>
+            <li>ê¢Åâ Cada vez o pedido sai um pouco diferente</li>
+            <li>ê¢Åâ VocêÂª espera o resultado na frente da tela</li>
+            <li>ê¢Åâ Na semana corrida, fica para depois</li>
           </ul>
         </div>
         <div class="bg-dark-800 rounded-xl p-6 border border-amber-500/30">
-          <h3 class="font-semibold text-amber-400 mb-3">âœ“ Tarefa agendada</h3>
+          <h3 class="font-semibold text-amber-400 mb-3">ê¢Åâ Tarefa agendada</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ Roda no horÃ¡rio, sem lembrete</li>
-            <li>âœ“ O pedido Ã© sempre o mesmo, bem escrito</li>
-            <li>âœ“ Quando vocÃª chega, o resultado estÃ¡ pronto</li>
-            <li>âœ“ VocÃª revisa em vez de produzir</li>
+            <li>ê¢Åâ Roda no horêÂ¡rio, sem lembrete</li>
+            <li>ê¢Åâ O pedido êÂ© sempre o mesmo, bem escrito</li>
+            <li>ê¢Åâ Quando vocêÂª chega, o resultado estêÂ¡ pronto</li>
+            <li>ê¢Åâ VocêÂª revisa em vez de produzir</li>
           </ul>
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHÉ-topic="modulo-4-4#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHê-topic="modulo-4-4#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold flex-1">Veja que a tarefa Ã© um pedido com horÃ¡rio</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Veja que a tarefa êÂ© um pedido com horêÂ¡rio</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">NÃ£o hÃ¡ nada de especial dentro de uma tarefa agendada. Ela Ã© o mesmo pedido que vocÃª escreveria na caixa de mensagem, mais um horÃ¡rio. Quando chega a hora, o Codex "cola" esse pedido numa sessÃ£o e comeÃ§a a trabalhar.</p>
-      <p data-ARCKHÉ-block="m4-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">E essa sessÃ£o Ã© igual a qualquer outra: abre o mesmo <strong class="text-amber-400">projeto</strong>, lÃª o mesmo AGENTS.md, usa as mesmas skills e plugins, o mesmo modelo e o mesmo ciclo pensar, agir, responder. Tudo o que vocÃª aprendeu nas trilhas anteriores vale aqui.</p>
+      <p data-ARCKHê-block="m4-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">NêÂ£o hêÂ¡ nada de especial dentro de uma tarefa agendada. Ela êÂ© o mesmo pedido que vocêÂª escreveria na caixa de mensagem, mais um horêÂ¡rio. Quando chega a hora, o Codex "cola" esse pedido numa sessêÂ£o e comeêÂ§a a trabalhar.</p>
+      <p data-ARCKHê-block="m4-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">E essa sessêÂ£o êÂ© igual a qualquer outra: abre o mesmo <strong class="text-amber-400">projeto</strong>, lêÂª o mesmo AGENTS.md, usa as mesmas skills e plugins, o mesmo modelo e o mesmo ciclo pensar, agir, responder. Tudo o que vocêÂª aprendeu nas trilhas anteriores vale aqui.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Fluxo da esquerda para a direita. Um relÃ³gio marca 17h e entrega um pedido escrito. O pedido entra numa sessÃ£o do Codex, que puxa do projeto o AGENTS.md, as skills, os plugins e o modelo. A sessÃ£o roda o ciclo e entrega um resultado pronto para revisar.">
+        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Fluxo da esquerda para a direita. Um relêÂ³gio marca 17h e entrega um pedido escrito. O pedido entra numa sessêÂ£o do Codex, que puxa do projeto o AGENTS.md, as skills, os plugins e o modelo. A sessêÂ£o roda o ciclo e entrega um resultado pronto para revisar.">
           <defs>
             <pattern id="m44b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -385,12 +385,12 @@
           <text x="80" y="180" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="12">sexta, 17:00</text>
           <line x1="130" y1="110" x2="175" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44b-arrow)"/>
           <rect x="180" y="80" width="150" height="60" rx="12" fill="#111827" stroke="#6b7280" stroke-width="2"/>
-          <text x="255" y="105" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">ðŸ“ o pedido</text>
-          <text x="255" y="124" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">"resuma a semanaâ€¦"</text>
+          <text x="255" y="105" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">ê°Å¸âÂ o pedido</text>
+          <text x="255" y="124" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">"resuma a semanaê¢â¬Â¦"</text>
           <line class="wf-flow" x1="332" y1="110" x2="380" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44b-arrow)"/>
           <g filter="url(#m44b-glow)"><rect x="385" y="60" width="180" height="100" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
-          <text x="475" y="95" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="13">sessÃ£o do Codex</text>
-          <text x="475" y="118" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">pensa â†’ age â†’ responde</text>
+          <text x="475" y="95" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="13">sessêÂ£o do Codex</text>
+          <text x="475" y="118" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">pensa ê¢â â age ê¢â â responde</text>
           <text x="475" y="140" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">(o mesmo ciclo de sempre)</text>
           <g font-family="Inter,sans-serif" font-size="10" text-anchor="middle">
             <rect x="370" y="190" width="60" height="28" rx="8" fill="#2a1d06" stroke="#fbbf24"/><text x="400" y="208" fill="#fde68a">AGENTS.md</text>
@@ -401,47 +401,47 @@
           <g stroke="#fbbf24" stroke-width="1.5" opacity="0.7"><line x1="400" y1="188" x2="440" y2="162"/><line x1="461" y1="188" x2="465" y2="162"/><line x1="520" y1="188" x2="500" y2="162"/><line x1="581" y1="188" x2="530" y2="162"/></g>
           <line class="wf-flow" x1="567" y1="110" x2="615" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44b-arrow)"/>
           <rect x="620" y="75" width="150" height="70" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/>
-          <text x="695" y="105" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="12">âœ… resultado</text>
+          <text x="695" y="105" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="12">ê¢Åâ¦ resultado</text>
           <text x="695" y="125" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11">pronto para revisar</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o relÃ³gio sÃ³ entrega o pedido na hora certa. Quem trabalha Ã© a sessÃ£o azul, abastecida pelas mesmas peÃ§as do projeto (quadros Ã¢mbar embaixo). Se o pedido for bom Ã  mÃ£o, ele serÃ¡ bom agendado.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o relêÂ³gio sêÂ³ entrega o pedido na hora certa. Quem trabalha êÂ© a sessêÂ£o azul, abastecida pelas mesmas peêÂ§as do projeto (quadros êÂ¢mbar embaixo). Se o pedido for bom êÂ  mêÂ£o, ele serêÂ¡ bom agendado.</p>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Teste Ã  mÃ£o antes de agendar</h3>
-        <p class="text-neutral-300 text-sm">Antes de transformar um pedido em tarefa, rode-o uma vez na caixa de mensagem e confira o resultado. Se precisar corrigir, corrija agora. Agendar um pedido ruim sÃ³ faz o erro se repetir com hora marcada.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Teste êÂ  mêÂ£o antes de agendar</h3>
+        <p class="text-neutral-300 text-sm">Antes de transformar um pedido em tarefa, rode-o uma vez na caixa de mensagem e confira o resultado. Se precisar corrigir, corrija agora. Agendar um pedido ruim sêÂ³ faz o erro se repetir com hora marcada.</p>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-amber-400">Pedido</div><p class="text-xs text-neutral-400 mt-1">o que fazer</p></div>
-        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â°</div><div class="text-sm font-semibold text-amber-400">HorÃ¡rio</div><p class="text-xs text-neutral-400 mt-1">quando fazer</p></div>
-        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ—‚ï¸</div><div class="text-sm font-semibold text-amber-400">Projeto</div><p class="text-xs text-neutral-400 mt-1">onde fazer</p></div>
-        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸš¦</div><div class="text-sm font-semibold text-amber-400">Limites</div><p class="text-xs text-neutral-400 mt-1">atÃ© onde ir</p></div>
+        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-amber-400">Pedido</div><p class="text-xs text-neutral-400 mt-1">o que fazer</p></div>
+        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢ÂÂ°</div><div class="text-sm font-semibold text-amber-400">HorêÂ¡rio</div><p class="text-xs text-neutral-400 mt-1">quando fazer</p></div>
+        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââê¯Â¸Â</div><div class="text-sm font-semibold text-amber-400">Projeto</div><p class="text-xs text-neutral-400 mt-1">onde fazer</p></div>
+        <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Â¦</div><div class="text-sm font-semibold text-amber-400">Limites</div><p class="text-xs text-neutral-400 mt-1">atêÂ© onde ir</p></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHÉ-topic="modulo-4-4#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHê-topic="modulo-4-4#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Crie sua primeira tarefa</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t3-p1" class="text-neutral-300 mb-6 leading-relaxed">Vamos montar a tarefa da Paula Ã  mÃ£o, pelo aplicativo. Ela quer, toda sexta Ã s 17h, um resumo da semana do projeto <code>paula-escritorio</code>. Comece com algo assim: pequeno, Ãºtil e que sÃ³ produz texto para ler.</p>
+      <p data-ARCKHê-block="m4-4-t3-p1" class="text-neutral-300 mb-6 leading-relaxed">Vamos montar a tarefa da Paula êÂ  mêÂ£o, pelo aplicativo. Ela quer, toda sexta êÂ s 17h, um resumo da semana do projeto <code>paula-escritorio</code>. Comece com algo assim: pequeno, êÂºtil e que sêÂ³ produz texto para ler.</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abra a Ã¡rea de tarefas agendadas</h4><p class="text-neutral-300 text-sm">No aplicativo do Codex, procure a Ã¡rea Agendadas e a opÃ§Ã£o de criar uma tarefa nova. O nome do botÃ£o pode mudar entre versÃµes; procure por "agendar" ou pelo Ã­cone de relÃ³gio.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abra a êÂ¡rea de tarefas agendadas</h4><p class="text-neutral-300 text-sm">No aplicativo do Codex, procure a êÂ¡rea Agendadas e a opêÂ§êÂ£o de criar uma tarefa nova. O nome do botêÂ£o pode mudar entre versêÂµes; procure por "agendar" ou pelo êÂ­cone de relêÂ³gio.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">DÃª um nome e cole o pedido</h4><p class="text-neutral-300 text-sm">Nome curto, que diga o que Ã©: "Resumo da semana". No campo do pedido, cole o texto que vocÃª jÃ¡ testou Ã  mÃ£o.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">DêÂª um nome e cole o pedido</h4><p class="text-neutral-300 text-sm">Nome curto, que diga o que êÂ©: "Resumo da semana". No campo do pedido, cole o texto que vocêÂª jêÂ¡ testou êÂ  mêÂ£o.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div>
@@ -449,16 +449,16 @@
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">4</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Marque dia e hora</h4><p class="text-neutral-300 text-sm">FrequÃªncia semanal, sexta-feira, 17:00. O prÃ³ximo tÃ³pico explica as outras opÃ§Ãµes.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Marque dia e hora</h4><p class="text-neutral-300 text-sm">FrequêÂªncia semanal, sexta-feira, 17:00. O prêÂ³ximo têÂ³pico explica as outras opêÂ§êÂµes.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">5</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Salve e confira o relÃ³gio</h4><p class="text-neutral-300 text-sm">A tarefa aparece na lista de agendadas, e a conversa ligada a ela ganha um Ã­cone de relÃ³gio. Ã‰ assim que vocÃª reconhece o que roda sozinho.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Salve e confira o relêÂ³gio</h4><p class="text-neutral-300 text-sm">A tarefa aparece na lista de agendadas, e a conversa ligada a ela ganha um êÂ­cone de relêÂ³gio. êâ° assim que vocêÂª reconhece o que roda sozinho.</p></div>
         </div>
       </div>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 280" class="w-full h-auto" role="img" aria-label="Tela do aplicativo do Codex. Na barra lateral, a Ã¡rea Agendadas estÃ¡ selecionada e hÃ¡ uma conversa com Ã­cone de relÃ³gio. Ã€ direita, o formulÃ¡rio da nova tarefa com os campos nome, pedido, projeto paula-escritorio e frequÃªncia semanal sexta 17h, e um botÃ£o salvar.">
+        <svg viewBox="0 0 800 280" class="w-full h-auto" role="img" aria-label="Tela do aplicativo do Codex. Na barra lateral, a êÂ¡rea Agendadas estêÂ¡ selecionada e hêÂ¡ uma conversa com êÂ­cone de relêÂ³gio. êâ¬ direita, o formulêÂ¡rio da nova tarefa com os campos nome, pedido, projeto paula-escritorio e frequêÂªncia semanal sexta 17h, e um botêÂ£o salvar.">
           <defs>
             <pattern id="m44c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -470,8 +470,8 @@
             <text x="60" y="50" fill="#bae6fd" font-weight="600">Projetos</text>
             <text x="60" y="72" fill="#9ca3af">paula-escritorio</text>
             <text x="60" y="92" fill="#6b7280">loja-rui</text>
-            <rect x="52" y="112" width="146" height="28" rx="8" fill="#2a1d06" stroke="#fbbf24"/><text x="64" y="131" fill="#fde68a">â° Agendadas</text>
-            <text x="60" y="170" fill="#9ca3af">â° Resumo da semana</text>
+            <rect x="52" y="112" width="146" height="28" rx="8" fill="#2a1d06" stroke="#fbbf24"/><text x="64" y="131" fill="#fde68a">ê¢ÂÂ° Agendadas</text>
+            <text x="60" y="170" fill="#9ca3af">ê¢ÂÂ° Resumo da semana</text>
             <text x="60" y="192" fill="#6b7280">Proposta Acme</text>
           </g>
           <text x="240" y="52" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="13">Nova tarefa agendada</text>
@@ -479,36 +479,36 @@
             <text x="240" y="80" fill="#9ca3af">Nome</text>
             <rect x="330" y="66" width="400" height="22" rx="6" fill="#111827" stroke="#374151"/><text x="340" y="81" fill="#e5e7eb">Resumo da semana</text>
             <text x="240" y="114" fill="#9ca3af">Pedido</text>
-            <rect x="330" y="100" width="400" height="44" rx="6" fill="#111827" stroke="#374151"/><text x="340" y="117" fill="#e5e7eb">Resuma o que trabalhamos nesta semana,</text><text x="340" y="134" fill="#e5e7eb">por tema, e liste as pendÃªnciasâ€¦</text>
+            <rect x="330" y="100" width="400" height="44" rx="6" fill="#111827" stroke="#374151"/><text x="340" y="117" fill="#e5e7eb">Resuma o que trabalhamos nesta semana,</text><text x="340" y="134" fill="#e5e7eb">por tema, e liste as pendêÂªnciasê¢â¬Â¦</text>
             <text x="240" y="172" fill="#9ca3af">Projeto</text>
-            <rect x="330" y="158" width="190" height="22" rx="6" fill="#111827" stroke="#38bdf8"/><text x="340" y="173" fill="#7dd3fc">paula-escritorio â–¾</text>
-            <text x="240" y="206" fill="#9ca3af">FrequÃªncia</text>
-            <rect x="330" y="192" width="190" height="22" rx="6" fill="#111827" stroke="#38bdf8"/><text x="340" y="207" fill="#7dd3fc">semanal Â· sex Â· 17:00 â–¾</text>
+            <rect x="330" y="158" width="190" height="22" rx="6" fill="#111827" stroke="#38bdf8"/><text x="340" y="173" fill="#7dd3fc">paula-escritorio ê¢âÂ¾</text>
+            <text x="240" y="206" fill="#9ca3af">FrequêÂªncia</text>
+            <rect x="330" y="192" width="190" height="22" rx="6" fill="#111827" stroke="#38bdf8"/><text x="340" y="207" fill="#7dd3fc">semanal êÂ· sex êÂ· 17:00 ê¢âÂ¾</text>
           </g>
           <g filter="url(#m44c-glow)"><rect x="630" y="214" width="100" height="30" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
           <text x="680" y="234" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="12">Salvar</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> Ã© um esboÃ§o, nÃ£o a tela exata (ela muda entre versÃµes). O que importa sÃ£o os quatro campos: nome, pedido, projeto e frequÃªncia. Na barra lateral, o relÃ³gio marca a conversa da tarefa.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> êÂ© um esboêÂ§o, nêÂ£o a tela exata (ela muda entre versêÂµes). O que importa sêÂ£o os quatro campos: nome, pedido, projeto e frequêÂªncia. Na barra lateral, o relêÂ³gio marca a conversa da tarefa.</p>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHÉ-topic="modulo-4-4#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHê-topic="modulo-4-4#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold flex-1">Escolha projeto, conversa e frequÃªncia</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Escolha projeto, conversa e frequêÂªncia</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda tarefa tem quatro escolhas. Pense nelas como os botÃµes de um painel: <strong class="text-amber-400">onde roda</strong> (local ou nuvem), <strong class="text-amber-400">em que projeto</strong>, <strong class="text-amber-400">em que conversa</strong> e <strong class="text-amber-400">com que frequÃªncia</strong>.</p>
-      <p data-ARCKHÉ-block="m4-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">A mais esquecida Ã© a de onde roda. Uma tarefa local usa os arquivos do seu computador, entÃ£o ele precisa estar ligado na hora marcada. Se o Rui desliga o computador da loja na sexta, a tarefa de segunda Ã s 7h nÃ£o acontece atÃ© ele ligar de novo.</p>
+      <p data-ARCKHê-block="m4-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda tarefa tem quatro escolhas. Pense nelas como os botêÂµes de um painel: <strong class="text-amber-400">onde roda</strong> (local ou nuvem), <strong class="text-amber-400">em que projeto</strong>, <strong class="text-amber-400">em que conversa</strong> e <strong class="text-amber-400">com que frequêÂªncia</strong>.</p>
+      <p data-ARCKHê-block="m4-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">A mais esquecida êÂ© a de onde roda. Uma tarefa local usa os arquivos do seu computador, entêÂ£o ele precisa estar ligado na hora marcada. Se o Rui desliga o computador da loja na sexta, a tarefa de segunda êÂ s 7h nêÂ£o acontece atêÂ© ele ligar de novo.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Painel de controle com quatro seletores. Onde roda: local ou nuvem, com aviso de que local exige o computador ligado. Projeto: loja-rui. Conversa: nova a cada vez, uma conversa sÃ³ da tarefa ou uma conversa existente. FrequÃªncia: de hora em hora, diÃ¡ria, semanal ou personalizada.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Painel de controle com quatro seletores. Onde roda: local ou nuvem, com aviso de que local exige o computador ligado. Projeto: loja-rui. Conversa: nova a cada vez, uma conversa sêÂ³ da tarefa ou uma conversa existente. FrequêÂªncia: de hora em hora, diêÂ¡ria, semanal ou personalizada.">
           <defs>
             <pattern id="m44d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -517,59 +517,59 @@
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <rect x="25" y="25" width="175" height="210" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
             <text x="112" y="52" fill="#fbbf24" font-weight="600" font-size="13">onde roda</text>
-            <g filter="url(#m44d-glow)"><rect x="45" y="70" width="135" height="30" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g><text x="112" y="90" fill="#fde68a" font-size="12">ðŸ’» local</text>
-            <rect x="45" y="110" width="135" height="30" rx="8" fill="#0b1220" stroke="#374151"/><text x="112" y="130" fill="#9ca3af" font-size="12">â˜ï¸ nuvem</text>
+            <g filter="url(#m44d-glow)"><rect x="45" y="70" width="135" height="30" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g><text x="112" y="90" fill="#fde68a" font-size="12">ê°Å¸âÂ» local</text>
+            <rect x="45" y="110" width="135" height="30" rx="8" fill="#0b1220" stroke="#374151"/><text x="112" y="130" fill="#9ca3af" font-size="12">ê¢ËÂê¯Â¸Â nuvem</text>
             <text x="112" y="175" fill="#fca5a5" font-size="10">local = computador</text><text x="112" y="190" fill="#fca5a5" font-size="10">ligado na hora</text>
             <rect x="215" y="25" width="175" height="210" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
             <text x="302" y="52" fill="#fbbf24" font-weight="600" font-size="13">projeto</text>
-            <g filter="url(#m44d-glow)"><rect x="235" y="70" width="135" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="302" y="90" fill="#bae6fd" font-size="12">ðŸ—‚ï¸ loja-rui</text>
+            <g filter="url(#m44d-glow)"><rect x="235" y="70" width="135" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="302" y="90" fill="#bae6fd" font-size="12">ê°Å¸ââê¯Â¸Â loja-rui</text>
             <text x="302" y="130" fill="#6b7280" font-size="11">paula-escritorio</text>
             <rect x="405" y="25" width="175" height="210" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
             <text x="492" y="52" fill="#fbbf24" font-weight="600" font-size="13">conversa</text>
             <rect x="420" y="70" width="145" height="30" rx="8" fill="#0b1220" stroke="#374151"/><text x="492" y="90" fill="#9ca3af" font-size="11">nova a cada vez</text>
-            <g filter="url(#m44d-glow)"><rect x="420" y="110" width="145" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="492" y="130" fill="#bae6fd" font-size="11">sÃ³ da tarefa</text>
+            <g filter="url(#m44d-glow)"><rect x="420" y="110" width="145" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="492" y="130" fill="#bae6fd" font-size="11">sêÂ³ da tarefa</text>
             <rect x="420" y="150" width="145" height="30" rx="8" fill="#0b1220" stroke="#374151"/><text x="492" y="170" fill="#9ca3af" font-size="11">uma existente</text>
             <rect x="595" y="25" width="180" height="210" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
-            <text x="685" y="52" fill="#fbbf24" font-weight="600" font-size="13">frequÃªncia</text>
+            <text x="685" y="52" fill="#fbbf24" font-weight="600" font-size="13">frequêÂªncia</text>
             <rect x="612" y="70" width="146" height="28" rx="8" fill="#0b1220" stroke="#374151"/><text x="685" y="89" fill="#9ca3af" font-size="11">de hora em hora</text>
-            <rect x="612" y="106" width="146" height="28" rx="8" fill="#0b1220" stroke="#374151"/><text x="685" y="125" fill="#9ca3af" font-size="11">diÃ¡ria</text>
-            <g filter="url(#m44d-glow)"><rect x="612" y="142" width="146" height="28" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="685" y="161" fill="#bae6fd" font-size="11">semanal Â· seg 7h</text>
+            <rect x="612" y="106" width="146" height="28" rx="8" fill="#0b1220" stroke="#374151"/><text x="685" y="125" fill="#9ca3af" font-size="11">diêÂ¡ria</text>
+            <g filter="url(#m44d-glow)"><rect x="612" y="142" width="146" height="28" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g><text x="685" y="161" fill="#bae6fd" font-size="11">semanal êÂ· seg 7h</text>
             <rect x="612" y="178" width="146" height="28" rx="8" fill="#0b1220" stroke="#374151"/><text x="685" y="197" fill="#9ca3af" font-size="11">personalizada</text>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada coluna Ã© uma escolha, e o item aceso Ã© o que o Rui marcou para a lista de estoque baixo: local, no projeto <code>loja-rui</code>, numa conversa sÃ³ da tarefa, toda segunda Ã s 7h. O aviso vermelho lembra que local depende da mÃ¡quina ligada.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada coluna êÂ© uma escolha, e o item aceso êÂ© o que o Rui marcou para a lista de estoque baixo: local, no projeto <code>loja-rui</code>, numa conversa sêÂ³ da tarefa, toda segunda êÂ s 7h. O aviso vermelho lembra que local depende da mêÂ¡quina ligada.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
-          <thead class="bg-dark-700/60 text-amber-400"><tr><th class="px-4 py-3 font-semibold">OpÃ§Ã£o de conversa</th><th class="px-4 py-3 font-semibold">Como funciona</th><th class="px-4 py-3 font-semibold">Quando usar</th></tr></thead>
+          <thead class="bg-dark-700/60 text-amber-400"><tr><th class="px-4 py-3 font-semibold">OpêÂ§êÂ£o de conversa</th><th class="px-4 py-3 font-semibold">Como funciona</th><th class="px-4 py-3 font-semibold">Quando usar</th></tr></thead>
           <tbody class="divide-y divide-dark-600">
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nova a cada vez</td><td class="px-4 py-3 text-neutral-300">Cada execuÃ§Ã£o abre uma conversa limpa</td><td class="px-4 py-3 text-neutral-300">RelatÃ³rios independentes, um por semana</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Uma conversa sÃ³ da tarefa</td><td class="px-4 py-3 text-neutral-300">Todas as execuÃ§Ãµes caem no mesmo lugar</td><td class="px-4 py-3 text-neutral-300">Comparar com a semana anterior ("o estoque melhorou?")</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Uma conversa existente</td><td class="px-4 py-3 text-neutral-300">O pedido entra numa conversa que vocÃª jÃ¡ usa</td><td class="px-4 py-3 text-neutral-300">Acompanhar um trabalho em andamento, como uma proposta</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nova a cada vez</td><td class="px-4 py-3 text-neutral-300">Cada execuêÂ§êÂ£o abre uma conversa limpa</td><td class="px-4 py-3 text-neutral-300">RelatêÂ³rios independentes, um por semana</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Uma conversa sêÂ³ da tarefa</td><td class="px-4 py-3 text-neutral-300">Todas as execuêÂ§êÂµes caem no mesmo lugar</td><td class="px-4 py-3 text-neutral-300">Comparar com a semana anterior ("o estoque melhorou?")</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Uma conversa existente</td><td class="px-4 py-3 text-neutral-300">O pedido entra numa conversa que vocêÂª jêÂ¡ usa</td><td class="px-4 py-3 text-neutral-300">Acompanhar um trabalho em andamento, como uma proposta</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> na dÃºvida, comece com "uma conversa sÃ³ da tarefa". Ela fica separada do resto e guarda o histÃ³rico das execuÃ§Ãµes.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> na dêÂºvida, comece com "uma conversa sêÂ³ da tarefa". Ela fica separada do resto e guarda o histêÂ³rico das execuêÂ§êÂµes.</p>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHÉ-topic="modulo-4-4#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHê-topic="modulo-4-4#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold flex-1">PeÃ§a ao Codex para criar a tarefa</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">PeêÂ§a ao Codex para criar a tarefa</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Preencher o formulÃ¡rio funciona, mas hÃ¡ um caminho mais curto: pedir. O Codex sabe criar tarefas agendadas. VocÃª descreve em portuguÃªs o que quer, quando e onde, e ele monta a tarefa.</p>
-      <p data-ARCKHÉ-block="m4-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">A vantagem vai alÃ©m da preguiÃ§a. Ele <strong class="text-amber-400">escreve o pedido da tarefa melhor do que nÃ³s</strong>, porque conhece o projeto: sabe onde estÃ¡ a planilha de estoque, qual skill usar e o que o AGENTS.md proÃ­be.</p>
+      <p data-ARCKHê-block="m4-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Preencher o formulêÂ¡rio funciona, mas hêÂ¡ um caminho mais curto: pedir. O Codex sabe criar tarefas agendadas. VocêÂª descreve em portuguêÂªs o que quer, quando e onde, e ele monta a tarefa.</p>
+      <p data-ARCKHê-block="m4-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">A vantagem vai alêÂ©m da preguiêÂ§a. Ele <strong class="text-amber-400">escreve o pedido da tarefa melhor do que nêÂ³s</strong>, porque conhece o projeto: sabe onde estêÂ¡ a planilha de estoque, qual skill usar e o que o AGENTS.md proêÂ­be.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="TrÃªs etapas. Um balÃ£o de fala do Rui pede: toda segunda Ã s 7h, liste o estoque baixo. O Codex transforma isso num cartÃ£o de tarefa com pedido detalhado, projeto loja-rui e horÃ¡rio. O cartÃ£o entra na lista de agendadas com Ã­cone de relÃ³gio.">
+        <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="TrêÂªs etapas. Um balêÂ£o de fala do Rui pede: toda segunda êÂ s 7h, liste o estoque baixo. O Codex transforma isso num cartêÂ£o de tarefa com pedido detalhado, projeto loja-rui e horêÂ¡rio. O cartêÂ£o entra na lista de agendadas com êÂ­cone de relêÂ³gio.">
           <defs>
             <pattern id="m44e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -577,118 +577,118 @@
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m44e-grid)"/>
           <path d="M30,50 h210 a12,12 0 0 1 12,12 v60 a12,12 0 0 1 -12,12 h-160 l-20,20 v-20 h-30 a12,12 0 0 1 -12,-12 v-60 a12,12 0 0 1 12,-12 z" fill="#111827" stroke="#6b7280" stroke-width="2"/>
-          <g font-family="Inter,sans-serif" font-size="11" fill="#e5e7eb"><text x="40" y="76">"Toda segunda Ã s 7h,</text><text x="40" y="96">liste os itens com</text><text x="40" y="116">estoque baixo."</text></g>
+          <g font-family="Inter,sans-serif" font-size="11" fill="#e5e7eb"><text x="40" y="76">"Toda segunda êÂ s 7h,</text><text x="40" y="96">liste os itens com</text><text x="40" y="116">estoque baixo."</text></g>
           <line class="wf-flow" x1="258" y1="95" x2="300" y2="95" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44e-arrow)"/>
           <g filter="url(#m44e-glow)"><rect x="305" y="30" width="230" height="140" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
           <g font-family="Inter,sans-serif" font-size="11">
             <text x="320" y="55" fill="#bae6fd" font-weight="600">tarefa montada pelo Codex</text>
             <text x="320" y="80" fill="#7dd3fc">pedido: ler estoque.csv, listar</text>
             <text x="320" y="96" fill="#7dd3fc">itens abaixo de 10 unidades</text>
-            <text x="320" y="120" fill="#7dd3fc">projeto: loja-rui Â· local</text>
-            <text x="320" y="144" fill="#7dd3fc">semanal Â· segunda Â· 07:00</text>
+            <text x="320" y="120" fill="#7dd3fc">projeto: loja-rui êÂ· local</text>
+            <text x="320" y="144" fill="#7dd3fc">semanal êÂ· segunda êÂ· 07:00</text>
           </g>
           <line class="wf-flow" x1="537" y1="95" x2="580" y2="95" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44e-arrow)"/>
           <rect x="585" y="40" width="190" height="120" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/>
           <g font-family="Inter,sans-serif" font-size="11"><text x="600" y="64" fill="#fbbf24" font-weight="600">Agendadas</text>
-            <text x="600" y="92" fill="#fde68a">â° Estoque baixo Â· seg 7h</text><text x="600" y="116" fill="#a3a3a3">â° PromoÃ§Ãµes Â· qui 9h</text><text x="600" y="140" fill="#a3a3a3">â° Pedidos Â· dia 1</text></g>
+            <text x="600" y="92" fill="#fde68a">ê¢ÂÂ° Estoque baixo êÂ· seg 7h</text><text x="600" y="116" fill="#a3a3a3">ê¢ÂÂ° PromoêÂ§êÂµes êÂ· qui 9h</text><text x="600" y="140" fill="#a3a3a3">ê¢ÂÂ° Pedidos êÂ· dia 1</text></g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o pedido do Rui Ã© curto e vago (Ã  esquerda). O Codex completa os detalhes que conhece do projeto (quadro azul) e a tarefa entra na lista de agendadas (Ã¢mbar). VocÃª sÃ³ confere e aprova.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o pedido do Rui êÂ© curto e vago (êÂ  esquerda). O Codex completa os detalhes que conhece do projeto (quadro azul) e a tarefa entra na lista de agendadas (êÂ¢mbar). VocêÂª sêÂ³ confere e aprova.</p>
 
       <div class="bg-dark-800 rounded-xl border border-amber-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-amber-900/20 border-b border-amber-500/30"><span class="text-amber-400 font-semibold text-sm">ðŸ’¬ Copia e cola no Codex: ele cria a tarefa para vocÃª</span></div>
+        <div class="px-5 py-3 bg-amber-900/20 border-b border-amber-500/30"><span class="text-amber-400 font-semibold text-sm">ê°Å¸âÂ¬ Copia e cola no Codex: ele cria a tarefa para vocêÂª</span></div>
         <div class="p-5">
-          <p class="text-neutral-300 text-sm mb-3"><strong class="text-amber-400">Objetivo:</strong> ter uma tarefa semanal criada a partir de um pedido em portuguÃªs, sem preencher formulÃ¡rio.</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Crie uma tarefa agendada neste projeto: toda &lt;segunda-feira Ã s 7h&gt;, leia a planilha de estoque e me entregue a lista dos itens com menos de &lt;10&gt; unidades, ordenada do mais crÃ­tico ao menos crÃ­tico. Use uma conversa sÃ³ para essa tarefa. A tarefa sÃ³ prepara a lista: nÃ£o faÃ§a pedido a fornecedor nem mande mensagem para ninguÃ©m. Antes de salvar, me mostre o pedido completo que vocÃª vai agendar.</pre>
+          <p class="text-neutral-300 text-sm mb-3"><strong class="text-amber-400">Objetivo:</strong> ter uma tarefa semanal criada a partir de um pedido em portuguêÂªs, sem preencher formulêÂ¡rio.</p>
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Crie uma tarefa agendada neste projeto: toda &lt;segunda-feira êÂ s 7h&gt;, leia a planilha de estoque e me entregue a lista dos itens com menos de &lt;10&gt; unidades, ordenada do mais crêÂ­tico ao menos crêÂ­tico. Use uma conversa sêÂ³ para essa tarefa. A tarefa sêÂ³ prepara a lista: nêÂ£o faêÂ§a pedido a fornecedor nem mande mensagem para ninguêÂ©m. Antes de salvar, me mostre o pedido completo que vocêÂª vai agendar.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-amber-400">Como verificar:</strong> a tarefa aparece na Ã¡rea Agendadas com o dia e a hora certos, e a conversa dela tem o Ã­cone de relÃ³gio. Abra o pedido salvo e confira se a frase "nÃ£o faÃ§a pedido a fornecedor" estÃ¡ lÃ¡.</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-amber-400">Como verificar:</strong> a tarefa aparece na êÂ¡rea Agendadas com o dia e a hora certos, e a conversa dela tem o êÂ­cone de relêÂ³gio. Abra o pedido salvo e confira se a frase "nêÂ£o faêÂ§a pedido a fornecedor" estêÂ¡ lêÂ¡.</div>
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> PeÃ§a para ver antes de salvar</h3>
-        <p class="text-neutral-300 text-sm">A Ãºltima frase do pedido acima ("me mostre o pedido completo") Ã© o seu ponto de controle. Ã‰ ali que vocÃª percebe se ele entendeu o horÃ¡rio errado ou esqueceu um limite. Ajuste em uma mensagem e sÃ³ depois deixe salvar.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> PeêÂ§a para ver antes de salvar</h3>
+        <p class="text-neutral-300 text-sm">A êÂºltima frase do pedido acima ("me mostre o pedido completo") êÂ© o seu ponto de controle. êâ° ali que vocêÂª percebe se ele entendeu o horêÂ¡rio errado ou esqueceu um limite. Ajuste em uma mensagem e sêÂ³ depois deixe salvar.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHÉ-topic="modulo-4-4#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHê-topic="modulo-4-4#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Coloque limites no que roda sozinho</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m4-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando vocÃª estÃ¡ na frente da tela, vÃª cada passo e pode interromper. Numa tarefa agendada, ninguÃ©m estÃ¡ olhando. Por isso a regra Ã© simples: <strong class="text-amber-400">o que roda sozinho prepara; quem decide Ã© vocÃª</strong>.</p>
-      <p data-ARCKHÉ-block="m4-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">A tarefa da Paula escreve o resumo, mas nÃ£o manda e-mail para cliente. A do Rui lista o estoque baixo, mas nÃ£o faz pedido ao fornecedor. Rascunho, lista, relatÃ³rio: sim. Enviar, pagar, apagar: sÃ³ com vocÃª presente.</p>
+      <p data-ARCKHê-block="m4-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando vocêÂª estêÂ¡ na frente da tela, vêÂª cada passo e pode interromper. Numa tarefa agendada, ninguêÂ©m estêÂ¡ olhando. Por isso a regra êÂ© simples: <strong class="text-amber-400">o que roda sozinho prepara; quem decide êÂ© vocêÂª</strong>.</p>
+      <p data-ARCKHê-block="m4-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">A tarefa da Paula escreve o resumo, mas nêÂ£o manda e-mail para cliente. A do Rui lista o estoque baixo, mas nêÂ£o faz pedido ao fornecedor. Rascunho, lista, relatêÂ³rio: sim. Enviar, pagar, apagar: sêÂ³ com vocêÂª presente.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Uma cerca divide o desenho. Do lado de dentro, em verde, o que a tarefa pode fazer sozinha: ler arquivos, escrever rascunho, montar lista e registrar o que rodou. Do lado de fora, em vermelho, o que exige vocÃª: enviar e-mail, pagar, apagar arquivos e falar com cliente.">
+        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Uma cerca divide o desenho. Do lado de dentro, em verde, o que a tarefa pode fazer sozinha: ler arquivos, escrever rascunho, montar lista e registrar o que rodou. Do lado de fora, em vermelho, o que exige vocêÂª: enviar e-mail, pagar, apagar arquivos e falar com cliente.">
           <defs>
             <pattern id="m44f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
             <filter id="m44f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m44f-grid)"/>
           <g filter="url(#m44f-glow)"><rect x="30" y="30" width="400" height="180" rx="16" fill="#2a1d06" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="10 6"/></g>
-          <text x="230" y="58" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="13">â° a tarefa faz sozinha</text>
+          <text x="230" y="58" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê¢ÂÂ° a tarefa faz sozinha</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="55" y="80" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="137" y="105" fill="#a7f3d0">âœ“ ler arquivos</text>
-            <rect x="240" y="80" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="322" y="105" fill="#a7f3d0">âœ“ escrever rascunho</text>
-            <rect x="55" y="140" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="137" y="165" fill="#a7f3d0">âœ“ montar lista</text>
-            <rect x="240" y="140" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="322" y="165" fill="#a7f3d0">âœ“ registrar o que rodou</text>
+            <rect x="55" y="80" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="137" y="105" fill="#a7f3d0">ê¢Åâ ler arquivos</text>
+            <rect x="240" y="80" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="322" y="105" fill="#a7f3d0">ê¢Åâ escrever rascunho</text>
+            <rect x="55" y="140" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="137" y="165" fill="#a7f3d0">ê¢Åâ montar lista</text>
+            <rect x="240" y="140" width="165" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="322" y="165" fill="#a7f3d0">ê¢Åâ registrar o que rodou</text>
           </g>
-          <text x="610" y="58" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-weight="600" font-size="13">ðŸ™‹ sÃ³ com vocÃª</text>
+          <text x="610" y="58" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸â¢â¹ sêÂ³ com vocêÂª</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="470" y="80" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="537" y="105" fill="#fca5a5">âœ— enviar e-mail</text>
-            <rect x="620" y="80" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="687" y="105" fill="#fca5a5">âœ— pagar</text>
-            <rect x="470" y="140" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="537" y="165" fill="#fca5a5">âœ— apagar</text>
-            <rect x="620" y="140" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="687" y="165" fill="#fca5a5">âœ— falar com cliente</text>
+            <rect x="470" y="80" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="537" y="105" fill="#fca5a5">ê¢Åâ enviar e-mail</text>
+            <rect x="620" y="80" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="687" y="105" fill="#fca5a5">ê¢Åâ pagar</text>
+            <rect x="470" y="140" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="537" y="165" fill="#fca5a5">ê¢Åâ apagar</text>
+            <rect x="620" y="140" width="135" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="687" y="165" fill="#fca5a5">ê¢Åâ falar com cliente</text>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a cerca tracejada Ã¢mbar Ã© o limite da tarefa. Tudo dentro dela Ã© trabalho de preparaÃ§Ã£o, que vocÃª revisa depois. Tudo fora (vermelho) mexe com dinheiro, gente ou dados, e espera vocÃª.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a cerca tracejada êÂ¢mbar êÂ© o limite da tarefa. Tudo dentro dela êÂ© trabalho de preparaêÂ§êÂ£o, que vocêÂª revisa depois. Tudo fora (vermelho) mexe com dinheiro, gente ou dados, e espera vocêÂª.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-amber-500/30">
-          <h3 class="font-semibold text-amber-400 mb-3">âœ“ Boas prÃ¡ticas</h3>
+          <h3 class="font-semibold text-amber-400 mb-3">ê¢Åâ Boas prêÂ¡ticas</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ Escreva no pedido o que a tarefa NÃƒO pode fazer</li>
-            <li>âœ“ PeÃ§a um registro: "anote no fim o que vocÃª fez"</li>
-            <li>âœ“ Revise as execuÃ§Ãµes da primeira semana uma a uma</li>
-            <li>âœ“ Use a permissÃ£o mais restrita que dÃª conta (mÃ³dulo 3.3)</li>
+            <li>ê¢Åâ Escreva no pedido o que a tarefa NêÆO pode fazer</li>
+            <li>ê¢Åâ PeêÂ§a um registro: "anote no fim o que vocêÂª fez"</li>
+            <li>ê¢Åâ Revise as execuêÂ§êÂµes da primeira semana uma a uma</li>
+            <li>ê¢Åâ Use a permissêÂ£o mais restrita que dêÂª conta (mêÂ³dulo 3.3)</li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">âœ— Evite</h3>
+          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Evite</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ— Tarefa com acesso total rodando de madrugada</li>
-            <li>âœ— Agendar algo que nunca foi testado Ã  mÃ£o</li>
-            <li>âœ— "Responda os e-mails dos clientes" sem revisÃ£o</li>
-            <li>âœ— Esquecer tarefas antigas ativas na lista</li>
+            <li>ê¢Åâ Tarefa com acesso total rodando de madrugada</li>
+            <li>ê¢Åâ Agendar algo que nunca foi testado êÂ  mêÂ£o</li>
+            <li>ê¢Åâ "Responda os e-mails dos clientes" sem revisêÂ£o</li>
+            <li>ê¢Åâ Esquecer tarefas antigas ativas na lista</li>
           </ul>
         </div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-4-4#q1">
-        <p class="font-medium mb-4">Teste rÃ¡pido (opcional): qual destas Ã© uma boa primeira tarefa agendada?</p>
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-4-4#q1">
+        <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): qual destas êÂ© uma boa primeira tarefa agendada?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Toda noite, responder sozinho os e-mails dos clientes com acesso total.</button>
-          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Toda sexta Ã s 17h, escrever o resumo da semana do projeto para vocÃª ler.</button>
-          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Todo dia, apagar os arquivos antigos da pasta de clientes.</button>
+          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Toda noite, responder sozinho os e-mails dos clientes com acesso total.</button>
+          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Toda sexta êÂ s 17h, escrever o resumo da semana do projeto para vocêÂª ler.</button>
+          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Todo dia, apagar os arquivos antigos da pasta de clientes.</button>
         </div>
-        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Faxina mensal na lista</h3>
-        <p class="text-neutral-300 text-sm">Uma vez por mÃªs, abra a Ã¡rea Agendadas e pergunte para cada tarefa: "eu ainda leio o que ela entrega?". Se a resposta for nÃ£o, pause ou apague. Tarefa esquecida gasta cota e cria resultado que ninguÃ©m olha.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Faxina mensal na lista</h3>
+        <p class="text-neutral-300 text-sm">Uma vez por mêÂªs, abra a êÂ¡rea Agendadas e pergunte para cada tarefa: "eu ainda leio o que ela entrega?". Se a resposta for nêÂ£o, pause ou apague. Tarefa esquecida gasta cota e cria resultado que ninguêÂ©m olha.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -696,32 +696,32 @@
     <!-- ===================== RESUMO ===================== -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Tarefa agendada = pedido + horÃ¡rio</strong><span class="text-neutral-400"> â€” o Codex trabalha sozinho na hora marcada.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Mesmas peÃ§as de sempre</strong><span class="text-neutral-400"> â€” projeto, AGENTS.md, skills, modelo e ciclo.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Quatro escolhas</strong><span class="text-neutral-400"> â€” onde roda, projeto, conversa e frequÃªncia.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Local exige mÃ¡quina ligada</strong><span class="text-neutral-400"> â€” confira antes de confiar.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Prepara, nÃ£o decide</strong><span class="text-neutral-400"> â€” enviar, pagar e apagar esperam vocÃª.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Tarefa agendada = pedido + horêÂ¡rio</strong><span class="text-neutral-400"> ê¢â¬â o Codex trabalha sozinho na hora marcada.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Mesmas peêÂ§as de sempre</strong><span class="text-neutral-400"> ê¢â¬â projeto, AGENTS.md, skills, modelo e ciclo.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Quatro escolhas</strong><span class="text-neutral-400"> ê¢â¬â onde roda, projeto, conversa e frequêÂªncia.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Local exige mêÂ¡quina ligada</strong><span class="text-neutral-400"> ê¢â¬â confira antes de confiar.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Prepara, nêÂ£o decide</strong><span class="text-neutral-400"> ê¢â¬â enviar, pagar e apagar esperam vocêÂª.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-amber-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-          <p class="text-neutral-300">4.5 â€” Modo de voz: tudo junto</p>
+          <h3 class="font-semibold text-amber-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+          <p class="text-neutral-300">4.5 ê¢â¬â Modo de voz: tudo junto</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a trilha</a>
-          <a href="modulo-4-5.html" class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors">MÃ³dulo 4.5 â†’</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a trilha</a>
+          <a href="modulo-4-5.html" class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors">MêÂ³dulo 4.5 ê¢â â</a>
         </div>
       </div>
     </section>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeÃ§Ã£o 1 de 6</span></p>
+    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
-        <li><a href="#topico-1" class="text-neutral-400 hover:text-amber-400">1. O que Ã©</a></li>
-        <li><a href="#topico-2" class="text-neutral-400 hover:text-amber-400">2. Pedido + horÃ¡rio</a></li>
+        <li><a href="#topico-1" class="text-neutral-400 hover:text-amber-400">1. O que êÂ©</a></li>
+        <li><a href="#topico-2" class="text-neutral-400 hover:text-amber-400">2. Pedido + horêÂ¡rio</a></li>
         <li><a href="#topico-3" class="text-neutral-400 hover:text-amber-400">3. Primeira tarefa</a></li>
         <li><a href="#topico-4" class="text-neutral-400 hover:text-amber-400">4. As 4 escolhas</a></li>
         <li><a href="#topico-5" class="text-neutral-400 hover:text-amber-400">5. Pedir ao Codex</a></li>
@@ -733,7 +733,7 @@
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -746,7 +746,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -767,16 +767,16 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-4-4#q1', { answer: 1, explain: {
-          '0': 'NÃ£o. Responder cliente sem revisÃ£o e com acesso total Ã© exatamente o que nÃ£o deve rodar sozinho.',
-          '1': 'Isso. Ela sÃ³ prepara um texto para vocÃª ler, roda num horÃ¡rio fixo e nÃ£o mexe com ninguÃ©m de fora.',
-          '2': 'NÃ£o. Apagar arquivos Ã© aÃ§Ã£o sem volta; fica fora do que uma tarefa agendada faz sozinha.'
+        ARCKHê.registerCheck('modulo-4-4#q1', { answer: 1, explain: {
+          '0': 'NêÂ£o. Responder cliente sem revisêÂ£o e com acesso total êÂ© exatamente o que nêÂ£o deve rodar sozinho.',
+          '1': 'Isso. Ela sêÂ³ prepara um texto para vocêÂª ler, roda num horêÂ¡rio fixo e nêÂ£o mexe com ninguêÂ©m de fora.',
+          '2': 'NêÂ£o. Apagar arquivos êÂ© aêÂ§êÂ£o sem volta; fica fora do que uma tarefa agendada faz sozinha.'
         } });
       }
     });

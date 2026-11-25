@@ -3,43 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="cx18">
-  <title>Trilha 2 Â· Ambientes | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocÃª â€” projetos, regras, ciclo do agente, modelos, permissÃµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="ARCKHê-course" content="cx18">
+  <title>Trilha 2 êÂ· Ambientes | Codex: os 18 conceitos</title>
+  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,8 +63,8 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
-  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocÃª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atÃ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cÃ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraÃ§Ãµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forÃ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforÃ§o e modo rÃ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissÃµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizÃ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocÃª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
+  <script type="application/json" data-ARCKHê-manifest>
+  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
   <style>
@@ -155,7 +155,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -171,28 +171,28 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ðŸ§­</span>
+            <span class="text-2xl">ê°Å¸Â§Â­</span>
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -207,40 +207,40 @@
           <a href="../trilha4/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
-            <span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
+          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+            <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparÃªncia">
-              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
-              <div class="ARCKHÉ-segment" aria-label="Tema">
-                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
+              <div class="ARCKHê-segment" aria-label="Tema">
+                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
+              <div class="ARCKHê-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
+              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="68">MÃ©dio</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
+              <div class="ARCKHê-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+              <div class="ARCKHê-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -253,32 +253,32 @@
     </div>
   </nav>
 
-  <nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+  <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-blue-400">InÃ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a><span>/</span>
       <span class="text-blue-400">Trilha 2</span>
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
+  <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="2">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
       <div>
         <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRILHA 2</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">â˜ï¸ Ambientes</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Onde o Codex trabalha muda o que ele pode fazer. Entenda local, nuvem e celular, teste mudanÃ§as arriscadas numa worktree e conheÃ§a a pasta .codex, onde moram as configuraÃ§Ãµes.</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢ËÂê¯Â¸Â Ambientes</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Onde o Codex trabalha muda o que ele pode fazer. Entenda local, nuvem e celular, teste mudanêÂ§as arriscadas numa worktree e conheêÂ§a a pasta .codex, onde moram as configuraêÂ§êÂµes.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">3</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">18</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~1h30</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">BÃ¡sico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">3</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">18</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~1h30</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         </div>
-        <div data-ARCKHÉ-meter="trilha:2" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso da trilha 2">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 18</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-          <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+        <div data-ARCKHê-meter="trilha:2" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso da trilha 2">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 18</span><span data-ARCKHê-meter-pct>0%</span></div>
+          <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
         </div>
       </div>
       <div class="mt-8 lg:mt-0 rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 overflow-hidden">
-        <svg viewBox="0 0 380 240" class="w-full h-auto" role="img" aria-label="TrÃªs lugares onde o Codex roda: um notebook marcado local, uma nuvem marcada nuvem e um celular marcado celular, ligados entre si. Embaixo, um galho principal chamado main se divide numa worktree de teste, e ao lado uma pasta oculta .codex com uma engrenagem.">
+        <svg viewBox="0 0 380 240" class="w-full h-auto" role="img" aria-label="TrêÂªs lugares onde o Codex roda: um notebook marcado local, uma nuvem marcada nuvem e um celular marcado celular, ligados entre si. Embaixo, um galho principal chamado main se divide numa worktree de teste, e ao lado uma pasta oculta .codex com uma engrenagem.">
           <defs>
             <pattern id="t2a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#60a5fa" opacity="0.14"/></pattern>
             <filter id="t2a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -311,84 +311,84 @@
     </div>
   </header>
 
-  <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-track="2">
+  <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-track="2">
 
     <section class="mb-12">
       <h2 class="text-2xl font-bold mb-6">Mapa da trilha</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <a href="#modulo-2-1" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all">
           <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.1</span><span class="text-xs text-neutral-500">~30 min</span></div>
-          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">â˜ï¸ Local, nuvem e celular</h3>
+          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê¢ËÂê¯Â¸Â Local, nuvem e celular</h3>
           <p class="text-xs text-neutral-400">Onde a tarefa roda</p>
         </a>
         <a href="#modulo-2-2" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all">
           <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.2</span><span class="text-xs text-neutral-500">~30 min</span></div>
-          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸŒ¿ Worktrees: cÃ³pias para testar sem medo</h3>
+          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸ÅÂ¿ Worktrees: cêÂ³pias para testar sem medo</h3>
           <p class="text-xs text-neutral-400">Teste sem mexer no original</p>
         </a>
         <a href="#modulo-2-3" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all">
           <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.3</span><span class="text-xs text-neutral-500">~30 min</span></div>
-          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">âš™ï¸ A pasta .codex: configuraÃ§Ãµes</h3>
-          <p class="text-xs text-neutral-400">Projeto ou usuÃ¡rio?</p>
+          <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê¢Å¡â¢ê¯Â¸Â A pasta .codex: configuraêÂ§êÂµes</h3>
+          <p class="text-xs text-neutral-400">Projeto ou usuêÂ¡rio?</p>
         </a>
       </div>
     </section>
 
-    <h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+    <h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
 
     <!-- ===== MODULO 2.1 ===== -->
-    <div id="modulo-2-1" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+    <div id="modulo-2-1" data-ARCKHê-module="2-1" data-ARCKHê-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
       <figure class="rounded-t-xl overflow-hidden border-b border-blue-500/30">
-        <img src="assets/img/modulo-2-1.png" alt="IlustraÃ§Ã£o: um notebook, uma nuvem e um celular ligados por linhas de luz, mostrando os trÃªs lugares de onde se usa o Codex." class="w-full h-auto" loading="lazy" width="1536" height="640">
+        <img src="assets/img/modulo-2-1.png" alt="IlustraêÂ§êÂ£o: um notebook, uma nuvem e um celular ligados por linhas de luz, mostrando os trêÂªs lugares de onde se usa o Codex." class="w-full h-auto" loading="lazy" width="1536" height="640">
       </figure>
       <div class="p-6 border-b border-dark-600">
         <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.1</span><span class="text-xs text-neutral-500">~30 min</span></div>
-        <h3 class="text-2xl font-bold mb-2">â˜ï¸ Local, nuvem e celular</h3>
-        <p class="text-neutral-400 text-sm">A diferenÃ§a entre o que estÃ¡ sÃ³ na sua mÃ¡quina e o que estÃ¡ na nuvem, o que Ã© localhost e como seguir o trabalho pelo celular.</p>
-        <div data-ARCKHÉ-meter="modulo:2-1" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 2.1">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-          <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+        <h3 class="text-2xl font-bold mb-2">ê¢ËÂê¯Â¸Â Local, nuvem e celular</h3>
+        <p class="text-neutral-400 text-sm">A diferenêÂ§a entre o que estêÂ¡ sêÂ³ na sua mêÂ¡quina e o que estêÂ¡ na nuvem, o que êÂ© localhost e como seguir o trabalho pelo celular.</p>
+        <div data-ARCKHê-meter="modulo:2-1" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 2.1">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+          <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
         </div>
       </div>
       <div class="divide-y divide-dark-600">
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t1-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-            <span class="text-lg">ðŸ’»</span>
-            <div><span class="font-medium">Entenda o que Ã© local</span><span class="text-neutral-500 text-sm ml-2">- sÃ³ na sua mÃ¡quina</span></div>
+            <span class="text-lg">ê°Å¸âÂ»</span>
+            <div><span class="font-medium">Entenda o que êÂ© local</span><span class="text-neutral-500 text-sm ml-2">- sêÂ³ na sua mêÂ¡quina</span></div>
           </button>
           <div id="t1-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Local Ã© o que existe sÃ³ no computador que vocÃª estÃ¡ usando, como um arquivo no seu disco.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber o que Ã© local explica por que algumas coisas sÃ³ funcionam com o computador ligado.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Local, disco, mÃ¡quina ligada.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Local êÂ© o que existe sêÂ³ no computador que vocêÂª estêÂ¡ usando, como um arquivo no seu disco.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber o que êÂ© local explica por que algumas coisas sêÂ³ funcionam com o computador ligado.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Local, disco, mêÂ¡quina ligada.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t2-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-            <span class="text-lg">ðŸ </span>
+            <span class="text-lg">ê°Å¸ÂÂ </span>
             <div><span class="font-medium">Desvende o localhost</span><span class="text-neutral-500 text-sm ml-2">- 127.0.0.1</span></div>
           </button>
           <div id="t2-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">localhost Ã© o endereÃ§o que aponta para o prÃ³prio computador. O Codex costuma servir pÃ¡ginas de teste assim.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">VocÃª vai ver esse endereÃ§o o tempo todo e precisa saber o que ele significa.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">localhost, 127.0.0.1, porta, pÃ¡gina de teste.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">localhost êÂ© o endereêÂ§o que aponta para o prêÂ³prio computador. O Codex costuma servir pêÂ¡ginas de teste assim.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">VocêÂª vai ver esse endereêÂ§o o tempo todo e precisa saber o que ele significa.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">localhost, 127.0.0.1, porta, pêÂ¡gina de teste.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t3-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-            <span class="text-lg">âš–ï¸</span>
-            <div><span class="font-medium">Compare tarefa local e tarefa na nuvem</span><span class="text-neutral-500 text-sm ml-2">- seus arquivos Ã— ambiente isolado</span></div>
+            <span class="text-lg">ê¢Å¡âê¯Â¸Â</span>
+            <div><span class="font-medium">Compare tarefa local e tarefa na nuvem</span><span class="text-neutral-500 text-sm ml-2">- seus arquivos êâ ambiente isolado</span></div>
           </button>
           <div id="t3-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Local mexe nos seus arquivos e deixa escolher modelo e permissÃ£o; na nuvem roda num ambiente isolado da OpenAI.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada uma serve a um tipo de trabalho; escolher errado trava a tarefa ou expÃµe o que nÃ£o devia.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Local mexe nos seus arquivos e deixa escolher modelo e permissêÂ£o; na nuvem roda num ambiente isolado da OpenAI.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada uma serve a um tipo de trabalho; escolher errado trava a tarefa ou expêÂµe o que nêÂ£o devia.</p></div>
               <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Tarefa local, tarefa na nuvem, ambiente isolado.</p></div>
             </div>
           </div>
@@ -396,13 +396,13 @@
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t4-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-            <span class="text-lg">ðŸ“±</span>
+            <span class="text-lg">ê°Å¸âÂ±</span>
             <div><span class="font-medium">Controle o Codex pelo celular</span><span class="text-neutral-500 text-sm ml-2">- acesso remoto</span></div>
           </button>
           <div id="t4-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Pelo app do ChatGPT no celular vocÃª vÃª e continua as conversas do Codex que estÃ£o no computador.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com a mÃ¡quina ligada, o trabalho segue com vocÃª fora do escritÃ³rio.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Pelo app do ChatGPT no celular vocêÂª vêÂª e continua as conversas do Codex que estêÂ£o no computador.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com a mêÂ¡quina ligada, o trabalho segue com vocêÂª fora do escritêÂ³rio.</p></div>
               <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Acesso remoto, app do ChatGPT, continuar conversa.</p></div>
             </div>
           </div>
@@ -410,27 +410,27 @@
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t5-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-            <span class="text-lg">ðŸ§­</span>
+            <span class="text-lg">ê°Å¸Â§Â­</span>
             <div><span class="font-medium">Escolha onde rodar cada tarefa</span><span class="text-neutral-500 text-sm ml-2">- regra simples</span></div>
           </button>
           <div id="t5-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Um critÃ©rio para decidir entre local e nuvem conforme os arquivos, o risco e onde vocÃª vai estar.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Decidir rÃ¡pido evita refazer a tarefa no lugar certo depois.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CritÃ©rio de escolha, arquivos, risco.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Um critêÂ©rio para decidir entre local e nuvem conforme os arquivos, o risco e onde vocêÂª vai estar.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Decidir rêÂ¡pido evita refazer a tarefa no lugar certo depois.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CritêÂ©rio de escolha, arquivos, risco.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t6-2-1" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-            <span class="text-lg">ðŸ”—</span>
-            <div><span class="font-medium">Evite o link que sÃ³ abre na sua mÃ¡quina</span><span class="text-neutral-500 text-sm ml-2">- no computador dela Ã© outro localhost</span></div>
+            <span class="text-lg">ê°Å¸ââ</span>
+            <div><span class="font-medium">Evite o link que sêÂ³ abre na sua mêÂ¡quina</span><span class="text-neutral-500 text-sm ml-2">- no computador dela êÂ© outro localhost</span></div>
           </button>
           <div id="t6-2-1" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Mandar um link localhost para alguÃ©m nÃ£o funciona: no computador da pessoa, localhost Ã© o computador dela.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ o erro mais comum de quem comeÃ§a; para outros abrirem, Ã© preciso publicar.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Mandar um link localhost para alguêÂ©m nêÂ£o funciona: no computador da pessoa, localhost êÂ© o computador dela.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° o erro mais comum de quem comeêÂ§a; para outros abrirem, êÂ© preciso publicar.</p></div>
               <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Link local, compartilhar, publicar.</p></div>
             </div>
           </div>
@@ -443,86 +443,86 @@
     </div>
 
     <!-- ===== MODULO 2.2 ===== -->
-    <div id="modulo-2-2" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+    <div id="modulo-2-2" data-ARCKHê-module="2-2" data-ARCKHê-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
       <figure class="rounded-t-xl overflow-hidden border-b border-blue-500/30">
-        <img src="assets/img/modulo-2-2.png" alt="IlustraÃ§Ã£o: um galho principal de Ã¡rvore com um ramo paralelo que se separa, cresce e volta a se juntar ao galho." class="w-full h-auto" loading="lazy" width="1536" height="640">
+        <img src="assets/img/modulo-2-2.png" alt="IlustraêÂ§êÂ£o: um galho principal de êÂ¡rvore com um ramo paralelo que se separa, cresce e volta a se juntar ao galho." class="w-full h-auto" loading="lazy" width="1536" height="640">
       </figure>
       <div class="p-6 border-b border-dark-600">
         <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.2</span><span class="text-xs text-neutral-500">~30 min</span></div>
-        <h3 class="text-2xl font-bold mb-2">ðŸŒ¿ Worktrees: cÃ³pias para testar sem medo</h3>
-        <p class="text-neutral-400 text-sm">A cÃ³pia paralela do projeto para experimentar mudanÃ§as arriscadas e sÃ³ juntar ao original o que deu certo.</p>
-        <div data-ARCKHÉ-meter="modulo:2-2" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 2.2">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-          <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+        <h3 class="text-2xl font-bold mb-2">ê°Å¸ÅÂ¿ Worktrees: cêÂ³pias para testar sem medo</h3>
+        <p class="text-neutral-400 text-sm">A cêÂ³pia paralela do projeto para experimentar mudanêÂ§as arriscadas e sêÂ³ juntar ao original o que deu certo.</p>
+        <div data-ARCKHê-meter="modulo:2-2" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 2.2">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+          <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
         </div>
       </div>
       <div class="divide-y divide-dark-600">
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t1-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-            <span class="text-lg">ðŸ§¨</span>
+            <span class="text-lg">ê°Å¸Â§Â¨</span>
             <div><span class="font-medium">Entenda o risco de mexer no original</span><span class="text-neutral-500 text-sm ml-2">- e se der errado?</span></div>
           </button>
           <div id="t1-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">MudanÃ§a grande feita direto no projeto original pode estragar o que estava funcionando.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">MudanêÂ§a grande feita direto no projeto original pode estragar o que estava funcionando.</p></div>
               <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o risco mostra por que vale ter um lugar separado para testar.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Original, mudanÃ§a arriscada, desfazer.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Original, mudanêÂ§a arriscada, desfazer.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t2-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-            <span class="text-lg">ðŸŒ¿</span>
-            <div><span class="font-medium">Veja o que Ã© uma worktree</span><span class="text-neutral-500 text-sm ml-2">- cÃ³pia de trabalho paralela</span></div>
+            <span class="text-lg">ê°Å¸ÅÂ¿</span>
+            <div><span class="font-medium">Veja o que êÂ© uma worktree</span><span class="text-neutral-500 text-sm ml-2">- cêÂ³pia de trabalho paralela</span></div>
           </button>
           <div id="t2-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Worktree Ã© uma cÃ³pia de trabalho paralela do projeto, criada pelo Git, onde vocÃª testa sem tocar no original.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">DÃ¡ liberdade para experimentar sabendo que o original fica intacto.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Worktree, Git, cÃ³pia paralela.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Worktree êÂ© uma cêÂ³pia de trabalho paralela do projeto, criada pelo Git, onde vocêÂª testa sem tocar no original.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">DêÂ¡ liberdade para experimentar sabendo que o original fica intacto.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Worktree, Git, cêÂ³pia paralela.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t3-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-            <span class="text-lg">ðŸŒ³</span>
-            <div><span class="font-medium">ConheÃ§a branch e main sem medo</span><span class="text-neutral-500 text-sm ml-2">- linha principal e linhas paralelas</span></div>
+            <span class="text-lg">ê°Å¸ÅÂ³</span>
+            <div><span class="font-medium">ConheêÂ§a branch e main sem medo</span><span class="text-neutral-500 text-sm ml-2">- linha principal e linhas paralelas</span></div>
           </button>
           <div id="t3-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Branch Ã© uma linha paralela de mudanÃ§as; main Ã© a linha principal do projeto.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Esses nomes aparecem na interface e assustam quem nÃ£o sabe o que significam.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Branch, main, histÃ³rico de versÃµes.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Branch êÂ© uma linha paralela de mudanêÂ§as; main êÂ© a linha principal do projeto.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Esses nomes aparecem na interface e assustam quem nêÂ£o sabe o que significam.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Branch, main, histêÂ³rico de versêÂµes.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t4-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-            <span class="text-lg">âž•</span>
+            <span class="text-lg">ê¢Å¾â¢</span>
             <div><span class="font-medium">Crie uma worktree no Codex</span><span class="text-neutral-500 text-sm ml-2">- no app ou no terminal</span></div>
           </button>
           <div id="t4-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Escolher a opÃ§Ã£o de trabalhar numa nova worktree no app, ou abrir com codex --worktree no terminal.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um clique ou um comando: o Codex cuida da parte tÃ©cnica.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Nova worktree, codex --worktree, sessÃ£o paralela.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Escolher a opêÂ§êÂ£o de trabalhar numa nova worktree no app, ou abrir com codex --worktree no terminal.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um clique ou um comando: o Codex cuida da parte têÂ©cnica.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Nova worktree, codex --worktree, sessêÂ£o paralela.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t5-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-            <span class="text-lg">ðŸ”€</span>
+            <span class="text-lg">ê°Å¸ââ¬</span>
             <div><span class="font-medium">Junte o resultado de volta</span><span class="text-neutral-500 text-sm ml-2">- merge</span></div>
           </button>
           <div id="t5-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Quando o teste deu certo, juntar as mudanÃ§as ao projeto principal; quando deu errado, descartar a cÃ³pia.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A worktree sÃ³ vale a pena se vocÃª souber fechar o ciclo.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Quando o teste deu certo, juntar as mudanêÂ§as ao projeto principal; quando deu errado, descartar a cêÂ³pia.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A worktree sêÂ³ vale a pena se vocêÂª souber fechar o ciclo.</p></div>
               <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Merge, juntar, descartar.</p></div>
             </div>
           </div>
@@ -530,14 +530,14 @@
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t6-2-2" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-            <span class="text-lg">ðŸ™…</span>
-            <div><span class="font-medium">Saiba quando vocÃª nÃ£o precisa disso</span><span class="text-neutral-500 text-sm ml-2">- escritÃ³rio quase nunca</span></div>
+            <span class="text-lg">ê°Å¸â¢â¦</span>
+            <div><span class="font-medium">Saiba quando vocêÂª nêÂ£o precisa disso</span><span class="text-neutral-500 text-sm ml-2">- escritêÂ³rio quase nunca</span></div>
           </button>
           <div id="t6-2-2" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Para trabalho de escritÃ³rio quase nunca precisa; o Codex Ã s vezes cria worktrees sozinho.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Para trabalho de escritêÂ³rio quase nunca precisa; o Codex êÂ s vezes cria worktrees sozinho.</p></div>
               <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Evita complicar o simples e evita susto quando aparecer "main" na tela.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Quando usar, software com equipe, worktree automÃ¡tica.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Quando usar, software com equipe, worktree automêÂ¡tica.</p></div>
             </div>
           </div>
         </div>
@@ -549,30 +549,30 @@
     </div>
 
     <!-- ===== MODULO 2.3 ===== -->
-    <div id="modulo-2-3" data-ARCKHÉ-module="2-3" data-ARCKHÉ-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+    <div id="modulo-2-3" data-ARCKHê-module="2-3" data-ARCKHê-track="2" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
       <figure class="rounded-t-xl overflow-hidden border-b border-blue-500/30">
-        <img src="assets/img/modulo-2-3.png" alt="IlustraÃ§Ã£o: duas pastas com engrenagens, uma dentro do projeto e outra na pasta do usuÃ¡rio, ligadas a um arquivo de configuraÃ§Ã£o." class="w-full h-auto" loading="lazy" width="1536" height="640">
+        <img src="assets/img/modulo-2-3.png" alt="IlustraêÂ§êÂ£o: duas pastas com engrenagens, uma dentro do projeto e outra na pasta do usuêÂ¡rio, ligadas a um arquivo de configuraêÂ§êÂ£o." class="w-full h-auto" loading="lazy" width="1536" height="640">
       </figure>
       <div class="p-6 border-b border-dark-600">
         <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.3</span><span class="text-xs text-neutral-500">~30 min</span></div>
-        <h3 class="text-2xl font-bold mb-2">âš™ï¸ A pasta .codex: configuraÃ§Ãµes</h3>
-        <p class="text-neutral-400 text-sm">Onde ficam as configuraÃ§Ãµes do Codex, a diferenÃ§a entre as do projeto e as suas, e como mudar sem editar Ã  mÃ£o.</p>
-        <div data-ARCKHÉ-meter="modulo:2-3" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 2.3">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-          <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+        <h3 class="text-2xl font-bold mb-2">ê¢Å¡â¢ê¯Â¸Â A pasta .codex: configuraêÂ§êÂµes</h3>
+        <p class="text-neutral-400 text-sm">Onde ficam as configuraêÂ§êÂµes do Codex, a diferenêÂ§a entre as do projeto e as suas, e como mudar sem editar êÂ  mêÂ£o.</p>
+        <div data-ARCKHê-meter="modulo:2-3" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 2.3">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+          <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
         </div>
       </div>
       <div class="divide-y divide-dark-600">
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t1-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-            <span class="text-lg">ðŸ”¦</span>
+            <span class="text-lg">ê°Å¸âÂ¦</span>
             <div><span class="font-medium">Encontre a pasta .codex</span><span class="text-neutral-500 text-sm ml-2">- pasta oculta</span></div>
           </button>
           <div id="t1-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Pasta com ponto no comeÃ§o do nome fica oculta; Ã© preciso mandar o sistema mostrar arquivos ocultos.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem isso vocÃª nÃ£o acha as configuraÃ§Ãµes nem entende de onde vem um comportamento.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Pasta com ponto no comeêÂ§o do nome fica oculta; êÂ© preciso mandar o sistema mostrar arquivos ocultos.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem isso vocêÂª nêÂ£o acha as configuraêÂ§êÂµes nem entende de onde vem um comportamento.</p></div>
               <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pasta oculta, ponto no nome, mostrar ocultos.</p></div>
             </div>
           </div>
@@ -580,70 +580,70 @@
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t2-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-            <span class="text-lg">ðŸ˜ï¸</span>
-            <div><span class="font-medium">Separe projeto de usuÃ¡rio</span><span class="text-neutral-500 text-sm ml-2">- dois lugares</span></div>
+            <span class="text-lg">ê°Å¸ÂËê¯Â¸Â</span>
+            <div><span class="font-medium">Separe projeto de usuêÂ¡rio</span><span class="text-neutral-500 text-sm ml-2">- dois lugares</span></div>
           </button>
           <div id="t2-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O .codex dentro do projeto vale sÃ³ ali; o ~/.codex na sua pasta de usuÃ¡rio vale para todos os projetos.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ a ideia mais importante da trilha e reaparece nas skills.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Projeto, usuÃ¡rio, global, escopo.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O .codex dentro do projeto vale sêÂ³ ali; o ~/.codex na sua pasta de usuêÂ¡rio vale para todos os projetos.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° a ideia mais importante da trilha e reaparece nas skills.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Projeto, usuêÂ¡rio, global, escopo.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t3-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-            <span class="text-lg">ðŸ“ƒ</span>
+            <span class="text-lg">ê°Å¸âÆ</span>
             <div><span class="font-medium">Leia o config.toml sem medo</span><span class="text-neutral-500 text-sm ml-2">- chave = valor</span></div>
           </button>
           <div id="t3-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O config.toml Ã© um arquivo de texto com linhas de chave e valor, como model e model_reasoning_effort.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ler a configuraÃ§Ã£o tira o mistÃ©rio de por que o Codex age de certo jeito.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">config.toml, chave, valor, modelo padrÃ£o.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O config.toml êÂ© um arquivo de texto com linhas de chave e valor, como model e model_reasoning_effort.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ler a configuraêÂ§êÂ£o tira o mistêÂ©rio de por que o Codex age de certo jeito.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">config.toml, chave, valor, modelo padrêÂ£o.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t4-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-            <span class="text-lg">ðŸ—„ï¸</span>
-            <div><span class="font-medium">Saiba o que fica na pasta global</span><span class="text-neutral-500 text-sm ml-2">- login, memÃ³rias, histÃ³rico</span></div>
+            <span class="text-lg">ê°Å¸ââê¯Â¸Â</span>
+            <div><span class="font-medium">Saiba o que fica na pasta global</span><span class="text-neutral-500 text-sm ml-2">- login, memêÂ³rias, histêÂ³rico</span></div>
           </button>
           <div id="t4-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O ~/.codex guarda config.toml, memÃ³rias, histÃ³rico de sessÃµes, automaÃ§Ãµes e o login.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber o que tem lÃ¡ mostra o que Ã© seu e o que nÃ£o pode ser compartilhado.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pasta global, memÃ³rias, sessÃµes, auth.json.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O ~/.codex guarda config.toml, memêÂ³rias, histêÂ³rico de sessêÂµes, automaêÂ§êÂµes e o login.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber o que tem lêÂ¡ mostra o que êÂ© seu e o que nêÂ£o pode ser compartilhado.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pasta global, memêÂ³rias, sessêÂµes, auth.json.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t5-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-            <span class="text-lg">ðŸ—£ï¸</span>
-            <div><span class="font-medium">PeÃ§a ao Codex para ajustar a configuraÃ§Ã£o</span><span class="text-neutral-500 text-sm ml-2">- sem editar Ã  mÃ£o</span></div>
+            <span class="text-lg">ê°Å¸âÂ£ê¯Â¸Â</span>
+            <div><span class="font-medium">PeêÂ§a ao Codex para ajustar a configuraêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- sem editar êÂ  mêÂ£o</span></div>
           </button>
           <div id="t5-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Pedir em portuguÃªs: "deixe o esforÃ§o padrÃ£o em medium neste projeto" ou "isso vai no projeto ou no global?".</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ele consulta a prÃ³pria documentaÃ§Ã£o e erra menos do que uma ediÃ§Ã£o manual.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pedido em linguagem natural, ajuste, documentaÃ§Ã£o.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Pedir em portuguêÂªs: "deixe o esforêÂ§o padrêÂ£o em medium neste projeto" ou "isso vai no projeto ou no global?".</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ele consulta a prêÂ³pria documentaêÂ§êÂ£o e erra menos do que uma ediêÂ§êÂ£o manual.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pedido em linguagem natural, ajuste, documentaêÂ§êÂ£o.</p></div>
             </div>
           </div>
         </div>
         <div class="topic-item">
           <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t6-2-3" class="w-full px-6 py-4 flex items-center justify-start space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-            <span class="text-lg">ðŸ”’</span>
-            <div><span class="font-medium">Proteja o que nÃ£o deve sair da mÃ¡quina</span><span class="text-neutral-500 text-sm ml-2">- nunca compartilhe ~/.codex</span></div>
+            <span class="text-lg">ê°Å¸ââ</span>
+            <div><span class="font-medium">Proteja o que nêÂ£o deve sair da mêÂ¡quina</span><span class="text-neutral-500 text-sm ml-2">- nunca compartilhe ~/.codex</span></div>
           </button>
           <div id="t6-2-3" class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">NÃ£o copiar, enviar nem publicar a pasta de usuÃ¡rio do Codex, que tem login e histÃ³rico.</p></div>
-              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem tem esses arquivos tem acesso Ã  sua conta.</p></div>
-              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">SeguranÃ§a, login, histÃ³rico, dados pessoais.</p></div>
+              <div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">NêÂ£o copiar, enviar nem publicar a pasta de usuêÂ¡rio do Codex, que tem login e histêÂ³rico.</p></div>
+              <div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem tem esses arquivos tem acesso êÂ  sua conta.</p></div>
+              <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">SeguranêÂ§a, login, histêÂ³rico, dados pessoais.</p></div>
             </div>
           </div>
         </div>
@@ -655,8 +655,8 @@
     </div>
 
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="../trilha1/index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Trilha anterior</a>
-      <a href="../trilha3/index.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrÃ³xima trilha: Controle e personalizaÃ§Ã£o â†’</a>
+      <a href="../trilha1/index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Trilha anterior</a>
+      <a href="../trilha3/index.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrêÂ³xima trilha: Controle e personalizaêÂ§êÂ£o ê¢â â</a>
     </div>
   </main>
 
@@ -667,31 +667,31 @@
         <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span id="modal-2-1-title" class="font-semibold">Local, nuvem e celular</span></div>
         <button onclick="closeModal()" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" aria-label="Fechar">&times;</button>
       </div>
-      <iframe src="modulo-2-1.html" title="MÃ³dulo 2.1" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
+      <iframe src="modulo-2-1.html" title="MêÂ³dulo 2.1" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
     </div>
   </div>
   <div id="modal-2-2" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" role="dialog" aria-modal="true" aria-labelledby="modal-2-2-title" onclick="if(event.target === this) closeModal()">
     <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
       <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-        <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span id="modal-2-2-title" class="font-semibold">Worktrees: cÃ³pias para testar sem medo</span></div>
+        <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span id="modal-2-2-title" class="font-semibold">Worktrees: cêÂ³pias para testar sem medo</span></div>
         <button onclick="closeModal()" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" aria-label="Fechar">&times;</button>
       </div>
-      <iframe src="modulo-2-2.html" title="MÃ³dulo 2.2" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
+      <iframe src="modulo-2-2.html" title="MêÂ³dulo 2.2" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
     </div>
   </div>
   <div id="modal-2-3" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" role="dialog" aria-modal="true" aria-labelledby="modal-2-3-title" onclick="if(event.target === this) closeModal()">
     <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
       <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-        <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.3</span><span id="modal-2-3-title" class="font-semibold">A pasta .codex: configuraÃ§Ãµes</span></div>
+        <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.3</span><span id="modal-2-3-title" class="font-semibold">A pasta .codex: configuraêÂ§êÂµes</span></div>
         <button onclick="closeModal()" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" aria-label="Fechar">&times;</button>
       </div>
-      <iframe src="modulo-2-3.html" title="MÃ³dulo 2.3" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
+      <iframe src="modulo-2-3.html" title="MêÂ³dulo 2.3" loading="lazy" class="flex-1 w-full rounded-b-xl"></iframe>
     </div>
   </div>
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -704,7 +704,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -725,7 +725,7 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

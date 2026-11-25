@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Gera a imagem de abertura de cada mÃ³dulo (1536Ã—640) no ARCKHÉimg local (flux2-klein).
+"""Gera a imagem de abertura de cada mê³dulo (1536ê—640) no ARCKHÉimg local (flux2-klein).
 Uso: python3 scripts/gerar-imagens.py [1-1 2-3 ...]   (sem argumento: todas que faltam)
-SÃ³ fala com http://localhost:8000 (servidor local, sem API externa)."""
+Sê³ fala com http://localhost:8000 (servidor local, sem API externa)."""
 import base64, json, sys, urllib.request
 from pathlib import Path
 

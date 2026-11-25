@@ -6,26 +6,26 @@
 </div>
 
 
-Curso gratuito do [ARCKHÉ AI](https://ARCKHÉ AI) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local Ã— nuvem, worktrees, a pasta .codex, modelos, esforÃ§o, permissÃµes, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada tÃ³pico tem uma ilustraÃ§Ã£o.
+Curso gratuito do [ARCKHê AI](https://ARCKHê AI) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local êâ nuvem, worktrees, a pasta .codex, modelos, esforêÂ§o, permissêÂµes, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada têÂ³pico tem uma ilustraêÂ§êÂ£o.
 
 **Abrir o curso:** https://linnoff88-dev.github.io/
 
-| Trilha | MÃ³dulos |
+| Trilha | MêÂ³dulos |
 |---|---|
-| 1 Â· Fundamentos | Projetos Â· AGENTS.md Â· O ciclo do agente Â· /goal |
-| 2 Â· Ambientes | Local, nuvem e celular Â· Worktrees Â· A pasta .codex |
-| 3 Â· Controle | Modelos Â· EsforÃ§o e modo rÃ¡pido Â· PermissÃµes Â· Skills Â· A pasta .agents Â· Plugins |
-| 4 Â· Ferramentas e escala | Navegador Â· Sites Â· Subagentes Â· Tarefas agendadas Â· Modo de voz |
+| 1 êÂ· Fundamentos | Projetos êÂ· AGENTS.md êÂ· O ciclo do agente êÂ· /goal |
+| 2 êÂ· Ambientes | Local, nuvem e celular êÂ· Worktrees êÂ· A pasta .codex |
+| 3 êÂ· Controle | Modelos êÂ· EsforêÂ§o e modo rêÂ¡pido êÂ· PermissêÂµes êÂ· Skills êÂ· A pasta .agents êÂ· Plugins |
+| 4 êÂ· Ferramentas e escala | Navegador êÂ· Sites êÂ· Subagentes êÂ· Tarefas agendadas êÂ· Modo de voz |
 
-Formato `formato-curso-v2` (HTML + Tailwind CDN + JS, sem build). Progresso, dÃºvidas e notas ficam sÃ³ no navegador.
+Formato `formato-curso-v2` (HTML + Tailwind CDN + JS, sem build). Progresso, dêÂºvidas e notas ficam sêÂ³ no navegador.
 
-ManutenÃ§Ã£o: edite `context/corpos/`, rode `python3 scripts/montar.py` e `python3 scripts/lint.py`.
+ManutenêÂ§êÂ£o: edite `context/corpos/`, rode `python3 scripts/montar.py` e `python3 scripts/lint.py`.
 
-## Mais no ARCKHÉ AI
+## Mais no ARCKHê AI
 
-- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+- [Ficha deste curso](https://www.ARCKHê AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHê AI/cursos/)
 
 ---
 

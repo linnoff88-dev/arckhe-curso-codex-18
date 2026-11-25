@@ -3,43 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="cx18">
-  <title>/goal: um objetivo atÃ© o fim | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocÃª â€” projetos, regras, ciclo do agente, modelos, permissÃµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="ARCKHê-course" content="cx18">
+  <title>/goal: um objetivo atêÂ© o fim | Codex: os 18 conceitos</title>
+  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,8 +63,8 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
-  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocÃª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atÃ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cÃ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraÃ§Ãµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forÃ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforÃ§o e modo rÃ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissÃµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizÃ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocÃª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
+  <script type="application/json" data-ARCKHê-manifest>
+  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
   <style>
@@ -155,7 +155,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -171,28 +171,28 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ðŸ§­</span>
+            <span class="text-2xl">ê°Å¸Â§Â­</span>
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -207,40 +207,40 @@
           <a href="../trilha4/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
-            <span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
+          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+            <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparÃªncia">
-              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
-              <div class="ARCKHÉ-segment" aria-label="Tema">
-                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
+              <div class="ARCKHê-segment" aria-label="Tema">
+                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
+              <div class="ARCKHê-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
+              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="68">MÃ©dio</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
+              <div class="ARCKHê-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+              <div class="ARCKHê-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -253,63 +253,63 @@
     </div>
   </nav>
 
-  <nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+  <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-emerald-400">InÃ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-emerald-400">InêÂ­cio</a><span>/</span>
       <a href="index.html" class="hover:text-emerald-400">Trilha 1</a><span>/</span>
-      <span class="text-emerald-400">MÃ³dulo 1.4</span>
+      <span class="text-emerald-400">MêÂ³dulo 1.4</span>
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
+  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="1-4" data-ARCKHê-track="1">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 1.4 Â· CONCEITO 4 DE 18</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ /goal: um objetivo atÃ© o fim</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Com o <code>/goal</code>, vocÃª nÃ£o dÃ¡ um pedido: dÃ¡ um objetivo. O Codex tenta, encontra obstÃ¡culos, muda de caminho e sÃ³ para quando chega lÃ¡ ou quando vocÃª interrompe.</p>
+      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.4 êÂ· CONCEITO 4 DE 18</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å½Â¯ /goal: um objetivo atêÂ© o fim</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">Com o <code>/goal</code>, vocêÂª nêÂ£o dêÂ¡ um pedido: dêÂ¡ um objetivo. O Codex tenta, encontra obstêÂ¡culos, muda de caminho e sêÂ³ para quando chega lêÂ¡ ou quando vocêÂª interrompe.</p>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHÉ-meter="modulo:1-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 1.4">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+      <div data-ARCKHê-meter="modulo:1-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 1.4">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
     <figure class="rounded-2xl overflow-hidden border border-emerald-500/30">
-      <img src="assets/img/modulo-1-4.png" alt="IlustraÃ§Ã£o: um caminho sobe em degraus atÃ© uma bandeira no alto, com alguns desvios ao redor de obstÃ¡culos. O caminho mostra o /goal: o agente persegue um objetivo claro, contorna o que trava e sÃ³ para quando chega Ã  bandeira." class="w-full h-auto" loading="lazy" width="1536" height="640">
+      <img src="assets/img/modulo-1-4.png" alt="IlustraêÂ§êÂ£o: um caminho sobe em degraus atêÂ© uma bandeira no alto, com alguns desvios ao redor de obstêÂ¡culos. O caminho mostra o /goal: o agente persegue um objetivo claro, contorna o que trava e sêÂ³ para quando chega êÂ  bandeira." class="w-full h-auto" loading="lazy" width="1536" height="640">
     </figure>
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
+  <main id="conteudo" class="min-w-0" data-ARCKHê-module="1-4" data-ARCKHê-track="1">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHÉ-topic="modulo-1-4#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHê-topic="modulo-1-4#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Entenda o que muda com um objetivo</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Num pedido comum, o Codex faz o ciclo do mÃ³dulo anterior e responde. Se bater num obstÃ¡culo, costuma parar e perguntar: "nÃ£o achei o arquivo, o que faÃ§o?". VocÃª volta, explica, ele continua.</p>
-      <p data-ARCKHÉ-block="m1-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Com o <code>/goal</code> Ã© diferente. VocÃª define um <strong class="text-emerald-400">objetivo</strong>, e ele persegue esse objetivo atÃ© o fim: tenta, confere, ajusta, tenta outro caminho. SÃ³ para quando chega lÃ¡, ou quando vocÃª manda parar.</p>
+      <p data-ARCKHê-block="m1-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Num pedido comum, o Codex faz o ciclo do mêÂ³dulo anterior e responde. Se bater num obstêÂ¡culo, costuma parar e perguntar: "nêÂ£o achei o arquivo, o que faêÂ§o?". VocêÂª volta, explica, ele continua.</p>
+      <p data-ARCKHê-block="m1-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Com o <code>/goal</code> êÂ© diferente. VocêÂª define um <strong class="text-emerald-400">objetivo</strong>, e ele persegue esse objetivo atêÂ© o fim: tenta, confere, ajusta, tenta outro caminho. SêÂ³ para quando chega lêÂ¡, ou quando vocêÂª manda parar.</p>
 
       <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-        <h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Quatro palavras deste mÃ³dulo</h3>
+        <h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Quatro palavras deste mêÂ³dulo</h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li><strong>/goal</strong> â€” um comando de barra que vocÃª digita na caixa de mensagem, seguido do objetivo. "Barra" porque comeÃ§a com <code>/</code>.</li>
-          <li><strong>Objetivo</strong> â€” o resultado final que vocÃª quer, descrito de um jeito que dÃª para saber se foi atingido.</li>
-          <li><strong>CritÃ©rio de pronto</strong> â€” a frase que diz quando acabou: "30 fontes", "2 pÃ¡ginas", "conferido em captura de tela".</li>
-          <li><strong>Captura de tela</strong> â€” uma foto da tela. O agente pode tirar uma para conferir se o que fez ficou certo.</li>
+          <li><strong>/goal</strong> ê¢â¬â um comando de barra que vocêÂª digita na caixa de mensagem, seguido do objetivo. "Barra" porque comeêÂ§a com <code>/</code>.</li>
+          <li><strong>Objetivo</strong> ê¢â¬â o resultado final que vocêÂª quer, descrito de um jeito que dêÂª para saber se foi atingido.</li>
+          <li><strong>CritêÂ©rio de pronto</strong> ê¢â¬â a frase que diz quando acabou: "30 fontes", "2 pêÂ¡ginas", "conferido em captura de tela".</li>
+          <li><strong>Captura de tela</strong> ê¢â¬â uma foto da tela. O agente pode tirar uma para conferir se o que fez ficou certo.</li>
         </ul>
       </div>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="ComparaÃ§Ã£o em duas faixas. Em cima, pedido comum: o agente anda, bate num obstÃ¡culo e para com um ponto de interrogaÃ§Ã£o, esperando vocÃª. Embaixo, com /goal: o agente bate no mesmo obstÃ¡culo, desvia por outro caminho e chega Ã  bandeira de objetivo cumprido.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="ComparaêÂ§êÂ£o em duas faixas. Em cima, pedido comum: o agente anda, bate num obstêÂ¡culo e para com um ponto de interrogaêÂ§êÂ£o, esperando vocêÂª. Embaixo, com /goal: o agente bate no mesmo obstêÂ¡culo, desvia por outro caminho e chega êÂ  bandeira de objetivo cumprido.">
           <defs>
             <pattern id="m14a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -321,7 +321,7 @@
           <circle cx="60" cy="70" r="9" fill="#38bdf8"/>
           <rect x="345" y="50" width="22" height="40" rx="4" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/>
           <text x="410" y="78" fill="#fca5a5" font-family="Inter,sans-serif" font-size="22">?</text>
-          <text x="440" y="76" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">para e espera vocÃª</text>
+          <text x="440" y="76" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">para e espera vocêÂª</text>
           <line x1="20" y1="125" x2="780" y2="125" stroke="#374151" stroke-width="1.5" stroke-dasharray="4 6"/>
           <text x="30" y="155" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">Com /goal</text>
           <circle cx="60" cy="200" r="9" fill="#38bdf8"/>
@@ -334,93 +334,93 @@
           <text x="690" y="250" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">objetivo cumprido</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco vermelho Ã© o mesmo obstÃ¡culo nas duas faixas. Em cima, o agente para e devolve a decisÃ£o para vocÃª. Embaixo, ele procura outra saÃ­da sozinho e sÃ³ termina na bandeira.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco vermelho êÂ© o mesmo obstêÂ¡culo nas duas faixas. Em cima, o agente para e devolve a decisêÂ£o para vocêÂª. Embaixo, ele procura outra saêÂ­da sozinho e sêÂ³ termina na bandeira.</p>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Pedido Ã© um passo; objetivo Ã© o destino</h3>
-        <p class="text-neutral-300 text-sm">"Leia estes artigos" Ã© um passo. "ReÃºna 30 fontes confiÃ¡veis e entregue um relatÃ³rio de 2 pÃ¡ginas" Ã© um destino. O /goal brilha quando hÃ¡ vÃ¡rios passos entre vocÃª e o resultado.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Pedido êÂ© um passo; objetivo êÂ© o destino</h3>
+        <p class="text-neutral-300 text-sm">"Leia estes artigos" êÂ© um passo. "ReêÂºna 30 fontes confiêÂ¡veis e entregue um relatêÂ³rio de 2 pêÂ¡ginas" êÂ© um destino. O /goal brilha quando hêÂ¡ vêÂ¡rios passos entre vocêÂª e o resultado.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHÉ-topic="modulo-1-4#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHê-topic="modulo-1-4#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold flex-1">Escreva um objetivo verificÃ¡vel</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Escreva um objetivo verificêÂ¡vel</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O agente precisa saber quando acabou. Por isso o melhor objetivo Ã© <strong class="text-emerald-400">verificÃ¡vel</strong>: tem nÃºmero, formato ou uma conferÃªncia que dÃ¡ para fazer.</p>
-      <p data-ARCKHÉ-block="m1-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreveu: "reÃºna 30 fontes sobre retenÃ§Ã£o de talentos e escreva um relatÃ³rio de 2 pÃ¡ginas". O Rui: "crie 1 capa e 18 cartÃµes de produto para as promoÃ§Ãµes e confira cada um em captura de tela antes de terminar". Os dois sabem exatamente o que vÃ£o receber.</p>
+      <p data-ARCKHê-block="m1-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O agente precisa saber quando acabou. Por isso o melhor objetivo êÂ© <strong class="text-emerald-400">verificêÂ¡vel</strong>: tem nêÂºmero, formato ou uma conferêÂªncia que dêÂ¡ para fazer.</p>
+      <p data-ARCKHê-block="m1-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreveu: "reêÂºna 30 fontes sobre retenêÂ§êÂ£o de talentos e escreva um relatêÂ³rio de 2 pêÂ¡ginas". O Rui: "crie 1 capa e 18 cartêÂµes de produto para as promoêÂ§êÂµes e confira cada um em captura de tela antes de terminar". Os dois sabem exatamente o que vêÂ£o receber.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Checklist de um objetivo verificÃ¡vel, o do Rui. TrÃªs itens com caixas de marcaÃ§Ã£o: 1 capa criada, 18 cartÃµes criados e cada um conferido em captura de tela. Um contador mostra 18 de 18. Ao lado, um selo verde: dÃ¡ para saber que acabou.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Checklist de um objetivo verificêÂ¡vel, o do Rui. TrêÂªs itens com caixas de marcaêÂ§êÂ£o: 1 capa criada, 18 cartêÂµes criados e cada um conferido em captura de tela. Um contador mostra 18 de 18. Ao lado, um selo verde: dêÂ¡ para saber que acabou.">
           <defs>
             <pattern id="m14b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m14b-grid)"/>
           <rect x="40" y="20" width="460" height="220" rx="14" fill="#111827" stroke="#34d399" stroke-width="2"/>
-          <text x="60" y="48" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">/goal do Rui: promoÃ§Ãµes da semana</text>
+          <text x="60" y="48" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">/goal do Rui: promoêÂ§êÂµes da semana</text>
           <g font-family="Inter,sans-serif" font-size="13" fill="#e5e7eb">
-            <rect x="62" y="72" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="89" fill="#34d399">âœ“</text><text x="98" y="89">1 capa criada</text>
-            <rect x="62" y="112" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="129" fill="#34d399">âœ“</text><text x="98" y="129">18 cartÃµes de produto criados</text>
-            <rect x="62" y="152" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="169" fill="#34d399">âœ“</text><text x="98" y="169">cada cartÃ£o conferido em captura de tela</text>
+            <rect x="62" y="72" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="89" fill="#34d399">ê¢Åâ</text><text x="98" y="89">1 capa criada</text>
+            <rect x="62" y="112" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="129" fill="#34d399">ê¢Åâ</text><text x="98" y="129">18 cartêÂµes de produto criados</text>
+            <rect x="62" y="152" width="22" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="66" y="169" fill="#34d399">ê¢Åâ</text><text x="98" y="169">cada cartêÂ£o conferido em captura de tela</text>
           </g>
           <rect x="62" y="192" width="420" height="14" rx="7" fill="#1f2937"/>
           <rect x="62" y="192" width="420" height="14" rx="7" fill="#34d399" opacity="0.8"/>
           <text x="272" y="228" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">18 de 18 conferidos</text>
           <g filter="url(#m14b-glow)"><circle cx="640" cy="130" r="80" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
           <text x="640" y="122" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="15" font-weight="700">PRONTO</text>
-          <text x="640" y="145" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">dÃ¡ para contar</text>
+          <text x="640" y="145" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">dêÂ¡ para contar</text>
           <text x="640" y="162" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">e conferir</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada linha do quadro Ã© uma parte do objetivo que dÃ¡ para marcar. Quando todas estÃ£o marcadas, o agente sabe que terminou, e vocÃª sabe o que conferir. Sem nÃºmero nem conferÃªncia, nÃ£o existe selo de "pronto".</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada linha do quadro êÂ© uma parte do objetivo que dêÂ¡ para marcar. Quando todas estêÂ£o marcadas, o agente sabe que terminou, e vocêÂª sabe o que conferir. Sem nêÂºmero nem conferêÂªncia, nêÂ£o existe selo de "pronto".</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">âœ— Objetivo vago</h3>
+          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Objetivo vago</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ— "Melhore meus posts"</li>
-            <li>âœ— "FaÃ§a um relatÃ³rio bom sobre RH"</li>
-            <li>âœ— "Arrume o catÃ¡logo da loja"</li>
-            <li>âœ— "Pesquise bastante"</li>
+            <li>ê¢Åâ "Melhore meus posts"</li>
+            <li>ê¢Åâ "FaêÂ§a um relatêÂ³rio bom sobre RH"</li>
+            <li>ê¢Åâ "Arrume o catêÂ¡logo da loja"</li>
+            <li>ê¢Åâ "Pesquise bastante"</li>
           </ul>
         </div>
         <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-          <h3 class="font-semibold text-emerald-400 mb-3">âœ“ Objetivo verificÃ¡vel</h3>
+          <h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ Objetivo verificêÂ¡vel</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ "Reescreva os 5 Ãºltimos posts seguindo <code>linkedin/estilo.md</code>"</li>
-            <li>âœ“ "RelatÃ³rio de 2 pÃ¡ginas com 30 fontes listadas no fim"</li>
-            <li>âœ“ "Todo produto do catÃ¡logo com preÃ§o e foto"</li>
-            <li>âœ“ "Pare quando tiver 10 exemplos diferentes"</li>
+            <li>ê¢Åâ "Reescreva os 5 êÂºltimos posts seguindo <code>linkedin/estilo.md</code>"</li>
+            <li>ê¢Åâ "RelatêÂ³rio de 2 pêÂ¡ginas com 30 fontes listadas no fim"</li>
+            <li>ê¢Åâ "Todo produto do catêÂ¡logo com preêÂ§o e foto"</li>
+            <li>ê¢Åâ "Pare quando tiver 10 exemplos diferentes"</li>
           </ul>
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHÉ-topic="modulo-1-4#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHê-topic="modulo-1-4#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Use objetivos subjetivos com cuidado</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Nem todo objetivo cabe num nÃºmero. "Deixe o texto da pÃ¡gina da loja mais convidativo" Ã© subjetivo. Funciona, mas tem um preÃ§o: <strong class="text-emerald-400">quem decide quando acabou Ã© o agente</strong>, nÃ£o vocÃª.</p>
-      <p data-ARCKHÉ-block="m1-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A saÃ­da Ã© transformar o gosto em critÃ©rios. Em vez de "atÃ© ficar bom", escreva o que "bom" quer dizer para vocÃª: frases curtas, preÃ§o visÃ­vel, um convite claro para visitar a loja.</p>
+      <p data-ARCKHê-block="m1-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Nem todo objetivo cabe num nêÂºmero. "Deixe o texto da pêÂ¡gina da loja mais convidativo" êÂ© subjetivo. Funciona, mas tem um preêÂ§o: <strong class="text-emerald-400">quem decide quando acabou êÂ© o agente</strong>, nêÂ£o vocêÂª.</p>
+      <p data-ARCKHê-block="m1-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A saêÂ­da êÂ© transformar o gosto em critêÂ©rios. Em vez de "atêÂ© ficar bom", escreva o que "bom" quer dizer para vocêÂª: frases curtas, preêÂ§o visêÂ­vel, um convite claro para visitar a loja.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Uma rÃ©gua horizontal que vai de subjetivo, Ã  esquerda, em vermelho, atÃ© verificÃ¡vel, Ã  direita, em verde. TrÃªs marcas sobre a rÃ©gua: atÃ© ficar satisfeito, perto do subjetivo; mais convidativo, com trÃªs critÃ©rios, no meio; e 18 cartÃµes conferidos em captura de tela, no verificÃ¡vel. Uma seta mostra que acrescentar critÃ©rios empurra o objetivo para a direita.">
+        <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Uma rêÂ©gua horizontal que vai de subjetivo, êÂ  esquerda, em vermelho, atêÂ© verificêÂ¡vel, êÂ  direita, em verde. TrêÂªs marcas sobre a rêÂ©gua: atêÂ© ficar satisfeito, perto do subjetivo; mais convidativo, com trêÂªs critêÂ©rios, no meio; e 18 cartêÂµes conferidos em captura de tela, no verificêÂ¡vel. Uma seta mostra que acrescentar critêÂ©rios empurra o objetivo para a direita.">
           <defs>
             <pattern id="m14c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <linearGradient id="m14c-scale" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f87171"/><stop offset="0.5" stop-color="#fbbf24"/><stop offset="1" stop-color="#34d399"/></linearGradient>
@@ -429,72 +429,72 @@
           <rect x="0" y="0" width="800" height="230" fill="url(#m14c-grid)"/>
           <rect x="60" y="100" width="680" height="16" rx="8" fill="url(#m14c-scale)" opacity="0.85"/>
           <text x="60" y="145" fill="#fca5a5" font-family="Inter,sans-serif" font-size="12">subjetivo</text>
-          <text x="740" y="145" text-anchor="end" fill="#34d399" font-family="Inter,sans-serif" font-size="12">verificÃ¡vel</text>
+          <text x="740" y="145" text-anchor="end" fill="#34d399" font-family="Inter,sans-serif" font-size="12">verificêÂ¡vel</text>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <line x1="130" y1="92" x2="130" y2="124" stroke="#e5e7eb" stroke-width="2"/>
-            <rect x="40" y="40" width="180" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="130" y="64" fill="#fca5a5">"atÃ© ficar satisfeito"</text>
+            <rect x="40" y="40" width="180" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="130" y="64" fill="#fca5a5">"atêÂ© ficar satisfeito"</text>
             <line x1="400" y1="92" x2="400" y2="124" stroke="#e5e7eb" stroke-width="2"/>
-            <rect x="290" y="40" width="220" height="40" rx="10" fill="#2a2410" stroke="#fbbf24"/><text x="400" y="58" fill="#fde68a">"mais convidativo" +</text><text x="400" y="73" fill="#fde68a">3 critÃ©rios escritos</text>
+            <rect x="290" y="40" width="220" height="40" rx="10" fill="#2a2410" stroke="#fbbf24"/><text x="400" y="58" fill="#fde68a">"mais convidativo" +</text><text x="400" y="73" fill="#fde68a">3 critêÂ©rios escritos</text>
             <line x1="670" y1="92" x2="670" y2="124" stroke="#e5e7eb" stroke-width="2"/>
-            <rect x="580" y="40" width="180" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="670" y="58" fill="#a7f3d0">18 cartÃµes conferidos</text><text x="670" y="73" fill="#a7f3d0">em captura de tela</text>
+            <rect x="580" y="40" width="180" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="670" y="58" fill="#a7f3d0">18 cartêÂµes conferidos</text><text x="670" y="73" fill="#a7f3d0">em captura de tela</text>
           </g>
           <path d="M160,185 L 620,185" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m14c-arrow)"/>
-          <text x="390" y="210" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12">cada critÃ©rio escrito empurra o objetivo para a direita</text>
+          <text x="390" y="210" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12">cada critêÂ©rio escrito empurra o objetivo para a direita</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> quanto mais Ã  esquerda, mais o agente decide sozinho quando parar. Quanto mais Ã  direita, mais vocÃª controla o resultado. VocÃª nÃ£o precisa chegar ao verde sempre, mas cada critÃ©rio escrito ajuda.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> quanto mais êÂ  esquerda, mais o agente decide sozinho quando parar. Quanto mais êÂ  direita, mais vocêÂª controla o resultado. VocêÂª nêÂ£o precisa chegar ao verde sempre, mas cada critêÂ©rio escrito ajuda.</p>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> PeÃ§a que ele mostre os critÃ©rios antes</h3>
-        <p class="text-neutral-300 text-sm">Num objetivo subjetivo, comece com: "antes de comeÃ§ar, liste os critÃ©rios que vocÃª vai usar para decidir que terminou". VocÃª ajusta a lista em um minuto e evita uma hora de trabalho no rumo errado.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> PeêÂ§a que ele mostre os critêÂ©rios antes</h3>
+        <p class="text-neutral-300 text-sm">Num objetivo subjetivo, comece com: "antes de comeêÂ§ar, liste os critêÂ©rios que vocêÂª vai usar para decidir que terminou". VocêÂª ajusta a lista em um minuto e evita uma hora de trabalho no rumo errado.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHÉ-topic="modulo-1-4#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHê-topic="modulo-1-4#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Rode seu primeiro /goal</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Comece com um objetivo pequeno, sem risco e fÃ¡cil de conferir. A Paula escolheu organizar a pesquisa de um post: nada Ã© enviado a ninguÃ©m, e o resultado fica num arquivo da pasta.</p>
-      <p data-ARCKHÉ-block="m1-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Siga os passos abaixo no seu projeto. Por dentro, o agente vai girar um laÃ§o de <strong class="text-emerald-400">tentar â†’ conferir â†’ ajustar</strong> atÃ© bater o critÃ©rio.</p>
+      <p data-ARCKHê-block="m1-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Comece com um objetivo pequeno, sem risco e fêÂ¡cil de conferir. A Paula escolheu organizar a pesquisa de um post: nada êÂ© enviado a ninguêÂ©m, e o resultado fica num arquivo da pasta.</p>
+      <p data-ARCKHê-block="m1-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Siga os passos abaixo no seu projeto. Por dentro, o agente vai girar um laêÂ§o de <strong class="text-emerald-400">tentar ê¢â â conferir ê¢â â ajustar</strong> atêÂ© bater o critêÂ©rio.</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abra uma conversa nova no projeto</h4><p class="text-neutral-300 text-sm">Confira na barra lateral que o projeto certo estÃ¡ ativo. O AGENTS.md dele vale tambÃ©m durante o objetivo.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abra uma conversa nova no projeto</h4><p class="text-neutral-300 text-sm">Confira na barra lateral que o projeto certo estêÂ¡ ativo. O AGENTS.md dele vale tambêÂ©m durante o objetivo.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Digite /goal e o objetivo</h4><p class="text-neutral-300 text-sm">Escreva <code>/goal</code> na caixa de mensagem, seguido do objetivo com o critÃ©rio de pronto e o que ele NÃƒO pode fazer.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Digite /goal e o objetivo</h4><p class="text-neutral-300 text-sm">Escreva <code>/goal</code> na caixa de mensagem, seguido do objetivo com o critêÂ©rio de pronto e o que ele NêÆO pode fazer.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Deixe trabalhar</h4><p class="text-neutral-300 text-sm">Ele vai fazer vÃ¡rias voltas do ciclo. VocÃª pode acompanhar pelo registro ou ir cuidar de outra coisa.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Deixe trabalhar</h4><p class="text-neutral-300 text-sm">Ele vai fazer vêÂ¡rias voltas do ciclo. VocêÂª pode acompanhar pelo registro ou ir cuidar de outra coisa.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Confira contra o critÃ©rio</h4><p class="text-neutral-300 text-sm">Quando ele disser que terminou, abra o arquivo e confira item por item. O critÃ©rio que vocÃª escreveu vira a sua lista de conferÃªncia.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Confira contra o critêÂ©rio</h4><p class="text-neutral-300 text-sm">Quando ele disser que terminou, abra o arquivo e confira item por item. O critêÂ©rio que vocêÂª escreveu vira a sua lista de conferêÂªncia.</p></div>
         </div>
       </div>
 
       <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ’¬ Copia e cola no Codex: seu primeiro objetivo</span></div>
+        <div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ê°Å¸âÂ¬ Copia e cola no Codex: seu primeiro objetivo</span></div>
         <div class="p-5">
-          <p class="text-neutral-300 text-sm mb-3"><strong class="text-emerald-400">Objetivo:</strong> rodar um /goal sem risco, com critÃ©rio de pronto que dÃ¡ para contar.</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">/goal Monte o arquivo pesquisa/&lt;tema&gt;.md com 10 ideias de post sobre &lt;tema&gt;, cada uma com tÃ­tulo, uma frase de explicaÃ§Ã£o e um exemplo do dia a dia. Antes de terminar, confira que sÃ£o 10 ideias diferentes e que nenhuma repete outra. NÃ£o apague nem altere nenhum outro arquivo da pasta.</pre>
+          <p class="text-neutral-300 text-sm mb-3"><strong class="text-emerald-400">Objetivo:</strong> rodar um /goal sem risco, com critêÂ©rio de pronto que dêÂ¡ para contar.</p>
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">/goal Monte o arquivo pesquisa/&lt;tema&gt;.md com 10 ideias de post sobre &lt;tema&gt;, cada uma com têÂ­tulo, uma frase de explicaêÂ§êÂ£o e um exemplo do dia a dia. Antes de terminar, confira que sêÂ£o 10 ideias diferentes e que nenhuma repete outra. NêÂ£o apague nem altere nenhum outro arquivo da pasta.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra o arquivo criado e conte as ideias. TÃªm de ser 10, cada uma com tÃ­tulo, frase e exemplo. No registro, procure o momento em que ele conferiu a lista antes de encerrar.</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra o arquivo criado e conte as ideias. TêÂªm de ser 10, cada uma com têÂ­tulo, frase e exemplo. No registro, procure o momento em que ele conferiu a lista antes de encerrar.</div>
       </div>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="LaÃ§o de trÃªs etapas em volta do critÃ©rio de pronto: tentar, conferir e ajustar. Da etapa conferir sai uma seta verde para fora do laÃ§o, marcada como bateu o critÃ©rio, que leva ao arquivo final com 10 ideias. Se nÃ£o bateu, a seta volta para ajustar.">
+        <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="LaêÂ§o de trêÂªs etapas em volta do critêÂ©rio de pronto: tentar, conferir e ajustar. Da etapa conferir sai uma seta verde para fora do laêÂ§o, marcada como bateu o critêÂ©rio, que leva ao arquivo final com 10 ideias. Se nêÂ£o bateu, a seta volta para ajustar.">
           <defs>
             <pattern id="m14d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -503,7 +503,7 @@
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m14d-grid)"/>
           <rect x="185" y="95" width="150" height="50" rx="12" fill="#111827" stroke="#9ca3af" stroke-dasharray="4 4"/>
-          <text x="260" y="117" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="11">critÃ©rio de pronto</text>
+          <text x="260" y="117" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="11">critêÂ©rio de pronto</text>
           <text x="260" y="134" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">10 ideias diferentes</text>
           <g font-family="Inter,sans-serif" font-size="13" text-anchor="middle">
             <rect x="190" y="15" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="260" y="42" fill="#bae6fd">1. tentar</text>
@@ -515,94 +515,94 @@
             <path class="wf-flow" d="M438,144 C 430,175 400,198 334,202" marker-end="url(#m14d-arrow)"/>
             <path class="wf-flow" d="M188,202 C 120,190 110,60 186,40" marker-end="url(#m14d-arrow)"/>
           </g>
-          <text x="470" y="180" fill="#fca5a5" font-family="Inter,sans-serif" font-size="10">nÃ£o bateu</text>
+          <text x="470" y="180" fill="#fca5a5" font-family="Inter,sans-serif" font-size="10">nêÂ£o bateu</text>
           <path d="M512,120 L 590,120" stroke="#34d399" stroke-width="2.5" marker-end="url(#m14d-arrowg)"/>
           <text x="551" y="108" text-anchor="middle" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="10">bateu</text>
           <g filter="url(#m14d-glow)"><rect x="600" y="85" width="170" height="70" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
-          <text x="685" y="115" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">ðŸ“„ arquivo final</text>
+          <text x="685" y="115" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">ê°Å¸ââ arquivo final</text>
           <text x="685" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">10 ideias conferidas</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o laÃ§o azul gira em volta do critÃ©rio tracejado. A cada volta, a etapa "conferir" compara o resultado com o critÃ©rio. SÃ³ quando bate, a seta verde leva ao arquivo final.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o laêÂ§o azul gira em volta do critêÂ©rio tracejado. A cada volta, a etapa "conferir" compara o resultado com o critêÂ©rio. SêÂ³ quando bate, a seta verde leva ao arquivo final.</p>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHÉ-topic="modulo-1-4#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHê-topic="modulo-1-4#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Saia do caminho sem perder o controle</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Os modelos atuais rendem mais quando recebem o objetivo e ficam livres para escolher o caminho. Interromper a cada passo com "agora faÃ§a assim" costuma atrapalhar: ele perde o fio e recomeÃ§a.</p>
-      <p data-ARCKHÉ-block="m1-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Sair do caminho nÃ£o Ã© largar de mÃ£o. O controle fica <strong class="text-emerald-400">no comeÃ§o e no fim</strong>: no comeÃ§o, vocÃª escreve o critÃ©rio e os limites; no fim, vocÃª confere. No meio, se algo sair muito do rumo, dÃ¡ para parar a qualquer momento pelo botÃ£o de interromper perto da caixa de mensagem (o nome do botÃ£o pode mudar entre versÃµes).</p>
+      <p data-ARCKHê-block="m1-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Os modelos atuais rendem mais quando recebem o objetivo e ficam livres para escolher o caminho. Interromper a cada passo com "agora faêÂ§a assim" costuma atrapalhar: ele perde o fio e recomeêÂ§a.</p>
+      <p data-ARCKHê-block="m1-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Sair do caminho nêÂ£o êÂ© largar de mêÂ£o. O controle fica <strong class="text-emerald-400">no comeêÂ§o e no fim</strong>: no comeêÂ§o, vocêÂª escreve o critêÂ©rio e os limites; no fim, vocêÂª confere. No meio, se algo sair muito do rumo, dêÂ¡ para parar a qualquer momento pelo botêÂ£o de interromper perto da caixa de mensagem (o nome do botêÂ£o pode mudar entre versêÂµes).</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Escada de cinco degraus subindo atÃ© uma bandeira. No primeiro degrau, vocÃª escreve critÃ©rio e limites, em verde. Nos trÃªs degraus do meio, o agente sobe sozinho, em azul, com um botÃ£o de parar sempre disponÃ­vel ao lado. No Ãºltimo, vocÃª confere o resultado, em verde. A bandeira no topo marca o objetivo cumprido.">
+        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Escada de cinco degraus subindo atêÂ© uma bandeira. No primeiro degrau, vocêÂª escreve critêÂ©rio e limites, em verde. Nos trêÂªs degraus do meio, o agente sobe sozinho, em azul, com um botêÂ£o de parar sempre disponêÂ­vel ao lado. No êÂºltimo, vocêÂª confere o resultado, em verde. A bandeira no topo marca o objetivo cumprido.">
           <defs>
             <pattern id="m14e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m14e-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect x="30" y="195" width="130" height="40" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="95" y="213" fill="#a7f3d0">vocÃª: critÃ©rio</text><text x="95" y="227" fill="#a7f3d0">e limites</text>
+            <rect x="30" y="195" width="130" height="40" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="95" y="213" fill="#a7f3d0">vocêÂª: critêÂ©rio</text><text x="95" y="227" fill="#a7f3d0">e limites</text>
             <rect x="160" y="160" width="130" height="75" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="225" y="182" fill="#bae6fd">agente</text>
             <rect x="290" y="125" width="130" height="110" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="355" y="147" fill="#bae6fd">agente</text>
             <rect x="420" y="90" width="130" height="145" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="485" y="112" fill="#bae6fd">agente</text>
-            <rect x="550" y="55" width="130" height="180" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="615" y="75" fill="#a7f3d0">vocÃª: confere</text>
+            <rect x="550" y="55" width="130" height="180" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="615" y="75" fill="#a7f3d0">vocêÂª: confere</text>
           </g>
           <line x1="720" y1="55" x2="720" y2="5" stroke="#9ca3af" stroke-width="3"/>
           <g filter="url(#m14e-glow)"><path d="M720,5 L765,18 L720,31 Z" fill="#34d399"/></g>
           <rect x="300" y="20" width="150" height="34" rx="17" fill="#2a0f0f" stroke="#f87171" stroke-width="1.8"/>
-          <text x="375" y="42" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">â¹ parar (sempre Ã  mÃ£o)</text>
+          <text x="375" y="42" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">ê¢ÂÂ¹ parar (sempre êÂ  mêÂ£o)</text>
           <text x="355" y="215" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">sem microgerenciar</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> os degraus verdes sÃ£o seus, os azuis sÃ£o do agente. VocÃª atua no primeiro e no Ãºltimo. O botÃ£o vermelho fica acima da escada inteira: Ã© o freio de emergÃªncia, nÃ£o o volante.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> os degraus verdes sêÂ£o seus, os azuis sêÂ£o do agente. VocêÂª atua no primeiro e no êÂºltimo. O botêÂ£o vermelho fica acima da escada inteira: êÂ© o freio de emergêÂªncia, nêÂ£o o volante.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-          <h3 class="font-semibold text-emerald-400 mb-3">âœ“ Controle que funciona</h3>
+          <h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ Controle que funciona</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ CritÃ©rio de pronto escrito antes</li>
-            <li>âœ“ Lista do que ele NÃƒO pode fazer</li>
-            <li>âœ“ Espiar o registro de vez em quando</li>
-            <li>âœ“ Conferir item por item no fim</li>
+            <li>ê¢Åâ CritêÂ©rio de pronto escrito antes</li>
+            <li>ê¢Åâ Lista do que ele NêÆO pode fazer</li>
+            <li>ê¢Åâ Espiar o registro de vez em quando</li>
+            <li>ê¢Åâ Conferir item por item no fim</li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">âœ— Microgerenciar</h3>
+          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Microgerenciar</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ— Mandar uma ordem nova a cada minuto</li>
-            <li>âœ— Mudar o objetivo no meio do caminho</li>
-            <li>âœ— Interromper sÃ³ porque o caminho Ã© diferente do seu</li>
-            <li>âœ— Aceitar o "terminei" sem conferir</li>
+            <li>ê¢Åâ Mandar uma ordem nova a cada minuto</li>
+            <li>ê¢Åâ Mudar o objetivo no meio do caminho</li>
+            <li>ê¢Åâ Interromper sêÂ³ porque o caminho êÂ© diferente do seu</li>
+            <li>ê¢Åâ Aceitar o "terminei" sem conferir</li>
           </ul>
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHÉ-topic="modulo-1-4#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHê-topic="modulo-1-4#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold flex-1">Saiba quando nÃ£o usar /goal</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Saiba quando nêÂ£o usar /goal</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Um agente que nÃ£o para atÃ© cumprir o objetivo Ã© Ã³timo para pesquisa e organizaÃ§Ã£o. Para algumas tarefas, Ã© exatamente o que vocÃª nÃ£o quer. Quanto mais ele insiste, maior o estrago se o caminho for errado.</p>
-      <p data-ARCKHÉ-block="m1-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">TrÃªs sinais de alerta: <strong class="text-emerald-400">risco</strong> (dinheiro, apagar arquivos, enviar e-mail a cliente), <strong class="text-emerald-400">objetivo vago</strong> e <strong class="text-emerald-400">nenhum jeito de conferir</strong>. Com qualquer um deles, prefira pedidos comuns, passo a passo.</p>
+      <p data-ARCKHê-block="m1-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Um agente que nêÂ£o para atêÂ© cumprir o objetivo êÂ© êÂ³timo para pesquisa e organizaêÂ§êÂ£o. Para algumas tarefas, êÂ© exatamente o que vocêÂª nêÂ£o quer. Quanto mais ele insiste, maior o estrago se o caminho for errado.</p>
+      <p data-ARCKHê-block="m1-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">TrêÂªs sinais de alerta: <strong class="text-emerald-400">risco</strong> (dinheiro, apagar arquivos, enviar e-mail a cliente), <strong class="text-emerald-400">objetivo vago</strong> e <strong class="text-emerald-400">nenhum jeito de conferir</strong>. Com qualquer um deles, prefira pedidos comuns, passo a passo.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="Ãrvore de decisÃ£o com trÃªs perguntas em sequÃªncia. Primeira: envolve dinheiro, apagar ou enviar algo? Se sim, pedido passo a passo. Segunda: o objetivo Ã© claro? Se nÃ£o, escreva critÃ©rios primeiro. Terceira: dÃ¡ para conferir o resultado? Se nÃ£o, pedido passo a passo. Se passar pelas trÃªs, use /goal, em verde.">
+        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="êÂrvore de decisêÂ£o com trêÂªs perguntas em sequêÂªncia. Primeira: envolve dinheiro, apagar ou enviar algo? Se sim, pedido passo a passo. Segunda: o objetivo êÂ© claro? Se nêÂ£o, escreva critêÂ©rios primeiro. Terceira: dêÂ¡ para conferir o resultado? Se nêÂ£o, pedido passo a passo. Se passar pelas trêÂªs, use /goal, em verde.">
           <defs>
             <pattern id="m14f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -611,13 +611,13 @@
           <rect x="0" y="0" width="800" height="270" fill="url(#m14f-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <rect x="20" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="120" y="54" fill="#bae6fd">1. envolve dinheiro,</text><text x="120" y="70" fill="#bae6fd">apagar ou enviar?</text>
-            <rect x="290" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="390" y="54" fill="#bae6fd">2. o objetivo</text><text x="390" y="70" fill="#bae6fd">Ã© claro?</text>
-            <rect x="560" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="660" y="54" fill="#bae6fd">3. dÃ¡ para conferir</text><text x="660" y="70" fill="#bae6fd">o resultado?</text>
+            <rect x="290" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="390" y="54" fill="#bae6fd">2. o objetivo</text><text x="390" y="70" fill="#bae6fd">êÂ© claro?</text>
+            <rect x="560" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="660" y="54" fill="#bae6fd">3. dêÂ¡ para conferir</text><text x="660" y="70" fill="#bae6fd">o resultado?</text>
             <rect x="20" y="170" width="200" height="50" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="120" y="200" fill="#fca5a5">pedido passo a passo</text>
-            <rect x="290" y="170" width="200" height="50" rx="12" fill="#2a2410" stroke="#fbbf24" stroke-width="2"/><text x="390" y="200" fill="#fde68a">escreva critÃ©rios primeiro</text>
+            <rect x="290" y="170" width="200" height="50" rx="12" fill="#2a2410" stroke="#fbbf24" stroke-width="2"/><text x="390" y="200" fill="#fde68a">escreva critêÂ©rios primeiro</text>
             <rect x="560" y="170" width="200" height="50" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="660" y="200" fill="#fca5a5">pedido passo a passo</text>
-            <text x="135" y="130" fill="#fca5a5">sim</text><text x="405" y="130" fill="#fde68a">nÃ£o</text><text x="675" y="130" fill="#fca5a5">nÃ£o</text>
-            <text x="255" y="50" fill="#6ee7b7">nÃ£o</text><text x="525" y="50" fill="#6ee7b7">sim</text>
+            <text x="135" y="130" fill="#fca5a5">sim</text><text x="405" y="130" fill="#fde68a">nêÂ£o</text><text x="675" y="130" fill="#fca5a5">nêÂ£o</text>
+            <text x="255" y="50" fill="#6ee7b7">nêÂ£o</text><text x="525" y="50" fill="#6ee7b7">sim</text>
           </g>
           <g stroke="#38bdf8" stroke-width="2" fill="none">
             <line x1="120" y1="88" x2="120" y2="166" marker-end="url(#m14f-arrow)"/>
@@ -629,37 +629,37 @@
           <path d="M762,58 C 790,58 790,245 700,245" stroke="#34d399" stroke-width="2.5" fill="none" marker-end="url(#m14f-arrow)"/>
           <text x="775" y="150" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="11" text-anchor="end">sim</text>
           <g filter="url(#m14f-glow)"><rect x="540" y="228" width="155" height="34" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
-          <text x="617" y="250" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">ðŸŽ¯ use /goal</text>
+          <text x="617" y="250" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">ê°Å¸Å½Â¯ use /goal</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> siga as perguntas da esquerda para a direita. Qualquer saÃ­da para baixo tira vocÃª do /goal: vermelho pede passo a passo, amarelo pede critÃ©rios antes. SÃ³ quem passa pelas trÃªs chega ao quadro verde.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> siga as perguntas da esquerda para a direita. Qualquer saêÂ­da para baixo tira vocêÂª do /goal: vermelho pede passo a passo, amarelo pede critêÂ©rios antes. SêÂ³ quem passa pelas trêÂªs chega ao quadro verde.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
-          <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Tarefa</th><th class="px-4 py-3 font-semibold">/goal?</th><th class="px-4 py-3 font-semibold">Por quÃª</th></tr></thead>
+          <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Tarefa</th><th class="px-4 py-3 font-semibold">/goal?</th><th class="px-4 py-3 font-semibold">Por quêÂª</th></tr></thead>
           <tbody class="divide-y divide-dark-600">
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Pesquisa de 30 fontes para um relatÃ³rio</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">Muitos passos, fÃ¡cil de contar</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">18 cartÃµes de promoÃ§Ã£o conferidos</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">CritÃ©rio claro, nada sai da pasta</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Responder todos os e-mails de clientes</td><td class="px-4 py-3 text-neutral-300">NÃ£o</td><td class="px-4 py-3 text-neutral-300">Envio a cliente: revise um por um</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Limpar arquivos antigos da pasta</td><td class="px-4 py-3 text-neutral-300">NÃ£o</td><td class="px-4 py-3 text-neutral-300">Apagar Ã© difÃ­cil de desfazer</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Atualizar preÃ§os na planilha da loja</td><td class="px-4 py-3 text-neutral-300">NÃ£o</td><td class="px-4 py-3 text-neutral-300">Mexe com dinheiro: confirme cada mudanÃ§a</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Pesquisa de 30 fontes para um relatêÂ³rio</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">Muitos passos, fêÂ¡cil de contar</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">18 cartêÂµes de promoêÂ§êÂ£o conferidos</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">CritêÂ©rio claro, nada sai da pasta</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Responder todos os e-mails de clientes</td><td class="px-4 py-3 text-neutral-300">NêÂ£o</td><td class="px-4 py-3 text-neutral-300">Envio a cliente: revise um por um</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Limpar arquivos antigos da pasta</td><td class="px-4 py-3 text-neutral-300">NêÂ£o</td><td class="px-4 py-3 text-neutral-300">Apagar êÂ© difêÂ­cil de desfazer</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Atualizar preêÂ§os na planilha da loja</td><td class="px-4 py-3 text-neutral-300">NêÂ£o</td><td class="px-4 py-3 text-neutral-300">Mexe com dinheiro: confirme cada mudanêÂ§a</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> as tarefas com "Sim" sÃ³ criam coisas novas dentro da pasta. As com "NÃ£o" mudam algo que jÃ¡ existe ou chegam a outras pessoas. Essa Ã© a linha que separa os dois mundos.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> as tarefas com "Sim" sêÂ³ criam coisas novas dentro da pasta. As com "NêÂ£o" mudam algo que jêÂ¡ existe ou chegam a outras pessoas. Essa êÂ© a linha que separa os dois mundos.</p>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-1-4#q1">
-        <p class="font-medium mb-4">Teste rÃ¡pido (opcional): qual destes Ã© o melhor uso do /goal?</p>
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-1-4#q1">
+        <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): qual destes êÂ© o melhor uso do /goal?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Responda e envie os e-mails de todos os clientes atÃ© a caixa ficar vazia."</button>
-          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Melhore o catÃ¡logo da loja atÃ© ficar bom."</button>
-          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Crie 18 cartÃµes de promoÃ§Ã£o e confira cada um em captura de tela antes de terminar. NÃ£o altere outros arquivos."</button>
+          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Responda e envie os e-mails de todos os clientes atêÂ© a caixa ficar vazia."</button>
+          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Melhore o catêÂ¡logo da loja atêÂ© ficar bom."</button>
+          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">"Crie 18 cartêÂµes de promoêÂ§êÂ£o e confira cada um em captura de tela antes de terminar. NêÂ£o altere outros arquivos."</button>
         </div>
-        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -667,36 +667,36 @@
     <!-- ===================== RESUMO ===================== -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">/goal persegue um destino</strong><span class="text-neutral-400"> â€” tenta, confere e ajusta atÃ© chegar.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Objetivo verificÃ¡vel</strong><span class="text-neutral-400"> â€” nÃºmero, formato ou conferÃªncia.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Subjetivo com critÃ©rios</strong><span class="text-neutral-400"> â€” senÃ£o ele decide quando parar.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Controle no comeÃ§o e no fim</strong><span class="text-neutral-400"> â€” limites antes, conferÃªncia depois.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Risco, vagueza ou sem conferÃªncia</strong><span class="text-neutral-400"> â€” nada de /goal.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">/goal persegue um destino</strong><span class="text-neutral-400"> ê¢â¬â tenta, confere e ajusta atêÂ© chegar.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Objetivo verificêÂ¡vel</strong><span class="text-neutral-400"> ê¢â¬â nêÂºmero, formato ou conferêÂªncia.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Subjetivo com critêÂ©rios</strong><span class="text-neutral-400"> ê¢â¬â senêÂ£o ele decide quando parar.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Controle no comeêÂ§o e no fim</strong><span class="text-neutral-400"> ê¢â¬â limites antes, conferêÂªncia depois.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Risco, vagueza ou sem conferêÂªncia</strong><span class="text-neutral-400"> ê¢â¬â nada de /goal.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-emerald-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-          <p class="text-neutral-300">2.1 â€” Local, nuvem e celular</p>
+          <h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+          <p class="text-neutral-300">2.1 ê¢â¬â Local, nuvem e celular</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a trilha</a>
-          <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Trilha 2 â†’</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a trilha</a>
+          <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Trilha 2 ê¢â â</a>
         </div>
       </div>
     </section>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeÃ§Ã£o 1 de 6</span></p>
+    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-emerald-400">1. O que muda</a></li>
-        <li><a href="#topico-2" class="text-neutral-400 hover:text-emerald-400">2. VerificÃ¡vel</a></li>
+        <li><a href="#topico-2" class="text-neutral-400 hover:text-emerald-400">2. VerificêÂ¡vel</a></li>
         <li><a href="#topico-3" class="text-neutral-400 hover:text-emerald-400">3. Subjetivo</a></li>
         <li><a href="#topico-4" class="text-neutral-400 hover:text-emerald-400">4. Primeiro /goal</a></li>
         <li><a href="#topico-5" class="text-neutral-400 hover:text-emerald-400">5. Sair do caminho</a></li>
-        <li><a href="#topico-6" class="text-neutral-400 hover:text-emerald-400">6. Quando nÃ£o usar</a></li>
+        <li><a href="#topico-6" class="text-neutral-400 hover:text-emerald-400">6. Quando nêÂ£o usar</a></li>
       </ol>
     </nav>
   </aside>
@@ -704,7 +704,7 @@
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -717,7 +717,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -738,16 +738,16 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-1-4#q1', { answer: 2, explain: {
-          '0': 'NÃ£o. Enviar e-mail a cliente Ã© aÃ§Ã£o de risco: cada resposta merece a sua revisÃ£o antes de sair.',
-          '1': 'NÃ£o. "AtÃ© ficar bom" Ã© vago: o agente decide sozinho quando parar, e vocÃª nÃ£o tem como conferir.',
-          '2': 'Isso. Tem nÃºmero, tem conferÃªncia, tem limite e nada sai da pasta. Ã‰ o objetivo ideal para o /goal.'
+        ARCKHê.registerCheck('modulo-1-4#q1', { answer: 2, explain: {
+          '0': 'NêÂ£o. Enviar e-mail a cliente êÂ© aêÂ§êÂ£o de risco: cada resposta merece a sua revisêÂ£o antes de sair.',
+          '1': 'NêÂ£o. "AtêÂ© ficar bom" êÂ© vago: o agente decide sozinho quando parar, e vocêÂª nêÂ£o tem como conferir.',
+          '2': 'Isso. Tem nêÂºmero, tem conferêÂªncia, tem limite e nada sai da pasta. êâ° o objetivo ideal para o /goal.'
         } });
       }
     });

@@ -3,43 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="cx18">
+  <meta name="ARCKHê-course" content="cx18">
   <title>A pasta .agents e a vinda do Claude Code | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocÃª â€” projetos, regras, ciclo do agente, modelos, permissÃµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,8 +63,8 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
-  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocÃª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atÃ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cÃ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraÃ§Ãµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forÃ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforÃ§o e modo rÃ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissÃµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizÃ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocÃª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
+  <script type="application/json" data-ARCKHê-manifest>
+  {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
   <style>
@@ -155,7 +155,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -171,28 +171,28 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ðŸ§­</span>
+            <span class="text-2xl">ê°Å¸Â§Â­</span>
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -207,40 +207,40 @@
           <a href="../trilha4/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
-            <span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
+          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+            <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparÃªncia">
-              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+              <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
-              <div class="ARCKHÉ-segment" aria-label="Tema">
-                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
+              <div class="ARCKHê-segment" aria-label="Tema">
+                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
+              <div class="ARCKHê-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
+              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="68">MÃ©dio</button>
-                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
+              <div class="ARCKHê-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+              <div class="ARCKHê-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -253,62 +253,62 @@
     </div>
   </nav>
 
-  <nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+  <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-purple-400">InÃ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a><span>/</span>
       <a href="index.html" class="hover:text-purple-400">Trilha 3</a><span>/</span>
-      <span class="text-purple-400">MÃ³dulo 3.5</span>
+      <span class="text-purple-400">MêÂ³dulo 3.5</span>
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-5" data-ARCKHÉ-track="3">
+  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-5" data-ARCKHê-track="3">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.5 Â· CONCEITO 12 DE 18</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§³ A pasta .agents e a vinda do Claude Code</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">As skills moram numa pasta chamada .agents, no projeto ou no seu usuÃ¡rio. Entender esse endereÃ§o permite organizar sua biblioteca de receitas e trazer para o Codex um projeto que vocÃª montou em outro agente, como o Claude Code.</p>
+      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.5 êÂ· CONCEITO 12 DE 18</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â³ A pasta .agents e a vinda do Claude Code</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">As skills moram numa pasta chamada .agents, no projeto ou no seu usuêÂ¡rio. Entender esse endereêÂ§o permite organizar sua biblioteca de receitas e trazer para o Codex um projeto que vocêÂª montou em outro agente, como o Claude Code.</p>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Organizar</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHÉ-meter="modulo:3-5" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 3.5">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+      <div data-ARCKHê-meter="modulo:3-5" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 3.5">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
+        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
     <figure class="rounded-2xl overflow-hidden border border-purple-500/30">
-      <img src="assets/img/modulo-3-5.png" alt="IlustraÃ§Ã£o: uma mala aberta com pastas e arquivos de receitas sendo levada de um computador para outro. Ã‰ a mudanÃ§a de um projeto entre agentes: as regras e as skills vÃ£o junto, em arquivos simples, e servem no novo lugar." class="w-full h-auto" loading="lazy" width="1536" height="640">
+      <img src="assets/img/modulo-3-5.png" alt="IlustraêÂ§êÂ£o: uma mala aberta com pastas e arquivos de receitas sendo levada de um computador para outro. êâ° a mudanêÂ§a de um projeto entre agentes: as regras e as skills vêÂ£o junto, em arquivos simples, e servem no novo lugar." class="w-full h-auto" loading="lazy" width="1536" height="640">
     </figure>
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="3-5" data-ARCKHÉ-track="3">
+  <main id="conteudo" class="min-w-0" data-ARCKHê-module="3-5" data-ARCKHê-track="3">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHÉ-topic="modulo-3-5#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHê-topic="modulo-3-5#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Encontre a pasta .agents</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">No mÃ³dulo anterior, a skill da Paula foi salva em <code>.agents/skills/descricao-post/SKILL.md</code>. Esse caminho tem lÃ³gica: a pasta <strong class="text-purple-400">.agents</strong> guarda as skills, e dentro dela cada skill tem a sua prÃ³pria pasta.</p>
-      <p data-ARCKHÉ-block="m3-5-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Ã‰ o mesmo desenho da pasta <code>.codex</code> que vocÃª viu na Trilha 2: <code>.codex</code> guarda configuraÃ§Ãµes, <code>.agents</code> guarda receitas. As duas comeÃ§am com ponto, e Ã© por isso que Ã s vezes "somem" da vista.</p>
+      <p data-ARCKHê-block="m3-5-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">No mêÂ³dulo anterior, a skill da Paula foi salva em <code>.agents/skills/descricao-post/SKILL.md</code>. Esse caminho tem lêÂ³gica: a pasta <strong class="text-purple-400">.agents</strong> guarda as skills, e dentro dela cada skill tem a sua prêÂ³pria pasta.</p>
+      <p data-ARCKHê-block="m3-5-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">êâ° o mesmo desenho da pasta <code>.codex</code> que vocêÂª viu na Trilha 2: <code>.codex</code> guarda configuraêÂ§êÂµes, <code>.agents</code> guarda receitas. As duas comeêÂ§am com ponto, e êÂ© por isso que êÂ s vezes "somem" da vista.</p>
 
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Pasta com ponto e "raiz"</h3>
+        <h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Pasta com ponto e "raiz"</h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li><strong>Pasta oculta</strong> â€” pasta cujo nome comeÃ§a com ponto (<code>.agents</code>). O sistema esconde por padrÃ£o. No Mac, aperte Command + Shift + ponto no Finder; no Windows, ative "Itens ocultos" no menu Exibir do Explorador.</li>
-          <li><strong>Raiz do projeto</strong> â€” o primeiro nÃ­vel da pasta do projeto, onde ficam o AGENTS.md e as pastas <code>.agents</code> e <code>.codex</code>.</li>
-          <li><strong>UsuÃ¡rio</strong> â€” a sua pasta pessoal no computador (o sÃ­mbolo <code>~</code> Ã© o atalho para ela).</li>
+          <li><strong>Pasta oculta</strong> ê¢â¬â pasta cujo nome comeêÂ§a com ponto (<code>.agents</code>). O sistema esconde por padrêÂ£o. No Mac, aperte Command + Shift + ponto no Finder; no Windows, ative "Itens ocultos" no menu Exibir do Explorador.</li>
+          <li><strong>Raiz do projeto</strong> ê¢â¬â o primeiro nêÂ­vel da pasta do projeto, onde ficam o AGENTS.md e as pastas <code>.agents</code> e <code>.codex</code>.</li>
+          <li><strong>UsuêÂ¡rio</strong> ê¢â¬â a sua pasta pessoal no computador (o sêÂ­mbolo <code>~</code> êÂ© o atalho para ela).</li>
         </ul>
       </div>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 280" class="w-full h-auto" role="img" aria-label="Ãrvore de arquivos do projeto paula-escritorio. Na raiz: AGENTS.md, a pasta .codex com config.toml e a pasta .agents, destacada. Dentro de .agents, a pasta skills com trÃªs skills, cada uma com seu SKILL.md. Um olho riscado lembra que pastas com ponto ficam ocultas.">
+        <svg viewBox="0 0 800 280" class="w-full h-auto" role="img" aria-label="êÂrvore de arquivos do projeto paula-escritorio. Na raiz: AGENTS.md, a pasta .codex com config.toml e a pasta .agents, destacada. Dentro de .agents, a pasta skills com trêÂªs skills, cada uma com seu SKILL.md. Um olho riscado lembra que pastas com ponto ficam ocultas.">
           <defs>
             <pattern id="m35a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -316,122 +316,122 @@
           <rect x="0" y="0" width="800" height="280" fill="url(#m35a-grid)"/>
           <rect x="40" y="20" width="480" height="240" rx="14" fill="#111827" stroke="#6b7280" stroke-width="2"/>
           <g font-family="ui-monospace,monospace" font-size="12" fill="#d1d5db">
-            <text x="60" y="50">ðŸ“ paula-escritorio/</text>
-            <text x="85" y="76">ðŸ“œ AGENTS.md</text>
-            <text x="85" y="100" fill="#7dd3fc">ðŸ“ .codex/  â†’ config.toml</text>
+            <text x="60" y="50">ê°Å¸âÂ paula-escritorio/</text>
+            <text x="85" y="76">ê°Å¸âÅ AGENTS.md</text>
+            <text x="85" y="100" fill="#7dd3fc">ê°Å¸âÂ .codex/  ê¢â â config.toml</text>
           </g>
           <g filter="url(#m35a-glow)"><rect x="78" y="112" width="420" height="138" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
           <g font-family="ui-monospace,monospace" font-size="12" fill="#e9d5ff">
-            <text x="90" y="134" fill="#c084fc">ðŸ“ .agents/</text>
-            <text x="115" y="158">ðŸ“ skills/</text>
-            <text x="140" y="182">ðŸ“ descricao-post/     ðŸ“„ SKILL.md</text>
-            <text x="140" y="206">ðŸ“ resposta-candidato/ ðŸ“„ SKILL.md</text>
-            <text x="140" y="230">ðŸ“ proposta-cliente/   ðŸ“„ SKILL.md</text>
+            <text x="90" y="134" fill="#c084fc">ê°Å¸âÂ .agents/</text>
+            <text x="115" y="158">ê°Å¸âÂ skills/</text>
+            <text x="140" y="182">ê°Å¸âÂ descricao-post/     ê°Å¸ââ SKILL.md</text>
+            <text x="140" y="206">ê°Å¸âÂ resposta-candidato/ ê°Å¸ââ SKILL.md</text>
+            <text x="140" y="230">ê°Å¸âÂ proposta-cliente/   ê°Å¸ââ SKILL.md</text>
           </g>
           <circle cx="650" cy="110" r="44" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
           <ellipse cx="650" cy="110" rx="26" ry="14" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="650" cy="110" r="6" fill="#38bdf8"/>
           <line x1="620" y1="135" x2="680" y2="85" stroke="#f87171" stroke-width="3"/>
-          <text x="650" y="185" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">comeÃ§a com ponto =</text>
-          <text x="650" y="203" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">oculta por padrÃ£o</text>
+          <text x="650" y="185" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">comeêÂ§a com ponto =</text>
+          <text x="650" y="203" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">oculta por padrêÂ£o</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco roxo Ã© a pasta <code>.agents</code>. Repare no padrÃ£o: uma pasta por skill, e dentro de cada uma o mesmo arquivo <code>SKILL.md</code>. O olho riscado lembra por que vocÃª talvez nÃ£o a veja de primeira.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco roxo êÂ© a pasta <code>.agents</code>. Repare no padrêÂ£o: uma pasta por skill, e dentro de cada uma o mesmo arquivo <code>SKILL.md</code>. O olho riscado lembra por que vocêÂª talvez nêÂ£o a veja de primeira.</p>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> NÃ£o achou? PeÃ§a ao Codex</h3>
-        <p class="text-neutral-300 text-sm">Pergunte "liste as pastas que comeÃ§am com ponto neste projeto e o que hÃ¡ dentro de .agents". Ele mostra o caminho completo, sem vocÃª mexer nas opÃ§Ãµes do sistema.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> NêÂ£o achou? PeêÂ§a ao Codex</h3>
+        <p class="text-neutral-300 text-sm">Pergunte "liste as pastas que comeêÂ§am com ponto neste projeto e o que hêÂ¡ dentro de .agents". Ele mostra o caminho completo, sem vocêÂª mexer nas opêÂ§êÂµes do sistema.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHÉ-topic="modulo-3-5#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHê-topic="modulo-3-5#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">Separe skills do projeto e skills globais</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem dois endereÃ§os para skills. Dentro do projeto (<code>.agents/skills/</code>), a skill sÃ³ vale ali. Na sua pasta de usuÃ¡rio (<code>~/.agents/skills/</code>), ela vale em <strong class="text-purple-400">todos os projetos</strong>: Ã© uma skill global.</p>
-      <p data-ARCKHÉ-block="m3-5-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A pergunta que decide Ã© simples: "eu usaria esta receita em outro projeto?". A skill de promoÃ§Ã£o da loja Ã© do <code>loja-rui</code>. JÃ¡ uma skill que revisa ortografia e deixa o texto mais claro serve para qualquer coisa que o Rui escreva: vai para o usuÃ¡rio.</p>
+      <p data-ARCKHê-block="m3-5-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem dois endereêÂ§os para skills. Dentro do projeto (<code>.agents/skills/</code>), a skill sêÂ³ vale ali. Na sua pasta de usuêÂ¡rio (<code>~/.agents/skills/</code>), ela vale em <strong class="text-purple-400">todos os projetos</strong>: êÂ© uma skill global.</p>
+      <p data-ARCKHê-block="m3-5-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A pergunta que decide êÂ© simples: "eu usaria esta receita em outro projeto?". A skill de promoêÂ§êÂ£o da loja êÂ© do <code>loja-rui</code>. JêÂ¡ uma skill que revisa ortografia e deixa o texto mais claro serve para qualquer coisa que o Rui escreva: vai para o usuêÂ¡rio.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="Ãrvore de dois nÃ­veis. No alto, a pasta do usuÃ¡rio com .agents/skills e duas skills globais: revisar-texto e resumo-reuniao, ligadas por linhas a todos os projetos. Embaixo, dois projetos, loja-rui e paula-escritorio, cada um com suas prÃ³prias skills que sÃ³ valem ali.">
+        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="êÂrvore de dois nêÂ­veis. No alto, a pasta do usuêÂ¡rio com .agents/skills e duas skills globais: revisar-texto e resumo-reuniao, ligadas por linhas a todos os projetos. Embaixo, dois projetos, loja-rui e paula-escritorio, cada um com suas prêÂ³prias skills que sêÂ³ valem ali.">
           <defs>
             <pattern id="m35b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m35b-grid)"/>
           <g filter="url(#m35b-glow)"><rect x="230" y="20" width="340" height="80" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
-          <text x="400" y="45" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-weight="600" font-size="13">usuÃ¡rio Â· ~/.agents/skills/ (globais)</text>
-          <text x="400" y="70" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace,monospace" font-size="12">revisar-texto Â· resumo-reuniao</text>
+          <text x="400" y="45" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-weight="600" font-size="13">usuêÂ¡rio êÂ· ~/.agents/skills/ (globais)</text>
+          <text x="400" y="70" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace,monospace" font-size="12">revisar-texto êÂ· resumo-reuniao</text>
           <text x="400" y="88" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">valem em todos os projetos</text>
           <g stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 5"><line class="wf-flow" x1="320" y1="102" x2="200" y2="150"/><line class="wf-flow" x1="480" y1="102" x2="600" y2="150"/></g>
           <rect x="60" y="150" width="280" height="100" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/>
           <text x="200" y="175" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="13">loja-rui/.agents/skills/</text>
           <text x="200" y="202" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">promocao-semana</text>
           <text x="200" y="222" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">atualizar-catalogo</text>
-          <text x="200" y="242" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">sÃ³ valem na loja</text>
+          <text x="200" y="242" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">sêÂ³ valem na loja</text>
           <rect x="460" y="150" width="280" height="100" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/>
           <text x="600" y="175" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="13">paula-escritorio/.agents/skills/</text>
           <text x="600" y="202" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">resposta-candidato</text>
           <text x="600" y="222" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">proposta-cliente</text>
-          <text x="600" y="242" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">sÃ³ valem no escritÃ³rio</text>
+          <text x="600" y="242" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">sêÂ³ valem no escritêÂ³rio</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco azul de cima Ã© o usuÃ¡rio, e as linhas tracejadas mostram que as skills dele chegam a todos os projetos. Os blocos roxos de baixo sÃ£o as skills de cada projeto, que nÃ£o "vazam" para o vizinho.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o bloco azul de cima êÂ© o usuêÂ¡rio, e as linhas tracejadas mostram que as skills dele chegam a todos os projetos. Os blocos roxos de baixo sêÂ£o as skills de cada projeto, que nêÂ£o "vazam" para o vizinho.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-          <h3 class="font-semibold text-purple-400 mb-3">âœ“ No projeto</h3>
+          <h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ No projeto</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ Usa arquivos daquele projeto (estoque, clientes)</li>
-            <li>âœ“ Tem regras de um negÃ³cio especÃ­fico</li>
-            <li>âœ“ Vai junto se vocÃª mandar a pasta para alguÃ©m</li>
-            <li>âœ“ Ex.: <code>promocao-semana</code>, <code>proposta-cliente</code></li>
+            <li>ê¢Åâ Usa arquivos daquele projeto (estoque, clientes)</li>
+            <li>ê¢Åâ Tem regras de um negêÂ³cio especêÂ­fico</li>
+            <li>ê¢Åâ Vai junto se vocêÂª mandar a pasta para alguêÂ©m</li>
+            <li>ê¢Åâ Ex.: <code>promocao-semana</code>, <code>proposta-cliente</code></li>
           </ul>
         </div>
         <div class="bg-dark-800 rounded-xl p-6 border border-sky-500/30">
-          <h3 class="font-semibold text-sky-400 mb-3">âœ“ No usuÃ¡rio (global)</h3>
+          <h3 class="font-semibold text-sky-400 mb-3">ê¢Åâ No usuêÂ¡rio (global)</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ Serve para qualquer trabalho seu</li>
-            <li>âœ“ NÃ£o depende de arquivo de um projeto</li>
-            <li>âœ“ Reflete o seu jeito pessoal, nÃ£o o de um cliente</li>
-            <li>âœ“ Ex.: <code>revisar-texto</code>, <code>resumo-reuniao</code></li>
+            <li>ê¢Åâ Serve para qualquer trabalho seu</li>
+            <li>ê¢Åâ NêÂ£o depende de arquivo de um projeto</li>
+            <li>ê¢Åâ Reflete o seu jeito pessoal, nêÂ£o o de um cliente</li>
+            <li>ê¢Åâ Ex.: <code>revisar-texto</code>, <code>resumo-reuniao</code></li>
           </ul>
         </div>
       </div>
 
       <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30 mb-6">
-        <h3 class="font-semibold text-red-400 mb-3">âœ— Sinais de skill no lugar errado</h3>
+        <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Sinais de skill no lugar errado</h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li>âœ— Skill global que cita "a planilha de estoque": em outro projeto, essa planilha nÃ£o existe</li>
-          <li>âœ— A mesma skill copiada em cinco projetos: ela deveria ser global</li>
-          <li>âœ— Duas skills com o mesmo nome, uma global e outra no projeto, fazendo coisas diferentes</li>
+          <li>ê¢Åâ Skill global que cita "a planilha de estoque": em outro projeto, essa planilha nêÂ£o existe</li>
+          <li>ê¢Åâ A mesma skill copiada em cinco projetos: ela deveria ser global</li>
+          <li>ê¢Åâ Duas skills com o mesmo nome, uma global e outra no projeto, fazendo coisas diferentes</li>
         </ul>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHÉ-topic="modulo-3-5#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHê-topic="modulo-3-5#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold flex-1">FaÃ§a a skill usar outros arquivos</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">FaêÂ§a a skill usar outros arquivos</h2>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Uma skill nÃ£o precisa carregar tudo dentro do <code>SKILL.md</code>. Ela pode <strong class="text-purple-400">apontar para outros arquivos</strong>: um guia de voz, um modelo de proposta, uma planilha, atÃ© outra skill. O Codex abre esses arquivos sÃ³ quando a receita manda.</p>
-      <p data-ARCKHÉ-block="m3-5-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">Isso deixa a receita curta e fÃ¡cil de manter. Quando a Paula muda o modelo de proposta, ela edita um arquivo sÃ³, e a skill passa a usar a versÃ£o nova sem ninguÃ©m tocar nela.</p>
+      <p data-ARCKHê-block="m3-5-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Uma skill nêÂ£o precisa carregar tudo dentro do <code>SKILL.md</code>. Ela pode <strong class="text-purple-400">apontar para outros arquivos</strong>: um guia de voz, um modelo de proposta, uma planilha, atêÂ© outra skill. O Codex abre esses arquivos sêÂ³ quando a receita manda.</p>
+      <p data-ARCKHê-block="m3-5-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">Isso deixa a receita curta e fêÂ¡cil de manter. Quando a Paula muda o modelo de proposta, ela edita um arquivo sêÂ³, e a skill passa a usar a versêÂ£o nova sem ninguêÂ©m tocar nela.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Estrela de referÃªncias. No centro, o SKILL.md da skill proposta-cliente. Quatro raios ligam o centro a quatro arquivos: guia-de-voz.md, modelo-proposta.md, a tabela de precos.csv e a skill resposta-candidato. Cada raio tem a palavra lÃª quando precisa.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Estrela de referêÂªncias. No centro, o SKILL.md da skill proposta-cliente. Quatro raios ligam o centro a quatro arquivos: guia-de-voz.md, modelo-proposta.md, a tabela de precos.csv e a skill resposta-candidato. Cada raio tem a palavra lêÂª quando precisa.">
           <defs>
             <pattern id="m35c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -439,13 +439,13 @@
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m35c-grid)"/>
           <g filter="url(#m35c-glow)"><rect x="300" y="95" width="200" height="70" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g>
-          <text x="400" y="125" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="13">ðŸ“„ SKILL.md</text>
+          <text x="400" y="125" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸ââ SKILL.md</text>
           <text x="400" y="146" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">proposta-cliente</text>
           <g font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">
-            <rect x="40" y="25" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="140" y="52" fill="#bae6fd">ðŸ—£ï¸ guia-de-voz.md</text>
-            <rect x="560" y="25" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="660" y="52" fill="#bae6fd">ðŸ“ modelo-proposta.md</text>
-            <rect x="40" y="190" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="140" y="217" fill="#bae6fd">ðŸ“Š precos.csv</text>
-            <rect x="560" y="190" width="200" height="44" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="660" y="217" fill="#e9d5ff">ðŸ³ outra skill</text>
+            <rect x="40" y="25" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="140" y="52" fill="#bae6fd">ê°Å¸âÂ£ê¯Â¸Â guia-de-voz.md</text>
+            <rect x="560" y="25" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="660" y="52" fill="#bae6fd">ê°Å¸âÂ modelo-proposta.md</text>
+            <rect x="40" y="190" width="200" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="140" y="217" fill="#bae6fd">ê°Å¸âÅ  precos.csv</text>
+            <rect x="560" y="190" width="200" height="44" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="660" y="217" fill="#e9d5ff">ê°Å¸ÂÂ³ outra skill</text>
           </g>
           <g stroke="#38bdf8" stroke-width="2" fill="none">
             <path class="wf-flow" d="M300,110 L242,60" marker-end="url(#m35c-arrow)"/>
@@ -453,13 +453,13 @@
             <path class="wf-flow" d="M300,150 L242,200" marker-end="url(#m35c-arrow)"/>
             <path class="wf-flow" d="M500,150 L558,200" marker-end="url(#m35c-arrow)"/>
           </g>
-          <text x="400" y="200" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">abre cada arquivo sÃ³ quando precisa</text>
+          <text x="400" y="200" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">abre cada arquivo sêÂ³ quando precisa</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o centro roxo Ã© a receita, curta. Os quatro cantos sÃ£o materiais que ela consulta. Mudar um canto nÃ£o exige reescrever o centro, e o mesmo guia de voz pode servir a vÃ¡rias skills.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o centro roxo êÂ© a receita, curta. Os quatro cantos sêÂ£o materiais que ela consulta. Mudar um canto nêÂ£o exige reescrever o centro, e o mesmo guia de voz pode servir a vêÂ¡rias skills.</p>
 
       <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸ“„ Copia e cola: skill que aponta para outros arquivos</span></div>
+        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸ââ Copia e cola: skill que aponta para outros arquivos</span></div>
         <div class="p-5">
           <p class="text-neutral-300 text-sm mb-3"><strong class="text-purple-400">Objetivo:</strong> uma skill curta que usa materiais guardados em outros arquivos do projeto. Salve em <code>.agents/skills/proposta-cliente/SKILL.md</code>.</p>
           <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">---
@@ -470,35 +470,35 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
 # Antes de escrever, leia
 - O tom de voz em linkedin/guia-de-voz.md
 - A estrutura em modelos/modelo-proposta.md
-- Os valores em propostas/precos.csv (nunca invente preÃ§o)
+- Os valores em propostas/precos.csv (nunca invente preêÂ§o)
 
 # Passos
 1. Leia a ficha do cliente em clientes/.
-2. Preencha o modelo com o problema e a soluÃ§Ã£o do cliente.
-3. Use sÃ³ valores da tabela de preÃ§os.
-4. Salve em propostas/ com a data no comeÃ§o do nome.</pre>
+2. Preencha o modelo com o problema e a soluêÂ§êÂ£o do cliente.
+3. Use sêÂ³ valores da tabela de preêÂ§os.
+4. Salve em propostas/ com a data no comeêÂ§o do nome.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> peÃ§a uma proposta e, no fim, pergunte "quais arquivos vocÃª abriu para fazer isso?". A resposta tem de citar os trÃªs arquivos da seÃ§Ã£o "Antes de escrever, leia".</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> peêÂ§a uma proposta e, no fim, pergunte "quais arquivos vocêÂª abriu para fazer isso?". A resposta tem de citar os trêÂªs arquivos da seêÂ§êÂ£o "Antes de escrever, leia".</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHÉ-topic="modulo-3-5#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHê-topic="modulo-3-5#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Traga seu projeto do Claude Code</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Muita gente comeÃ§a em outro agente, como o Claude Code, e depois quer usar o Codex tambÃ©m. A boa notÃ­cia: as ideias sÃ£o as mesmas, sÃ³ mudam os nomes dos arquivos. LÃ¡ existe o <code>CLAUDE.md</code> e a pasta <code>.claude</code>; aqui, o <code>AGENTS.md</code> e as pastas <code>.agents</code> e <code>.codex</code>.</p>
-      <p data-ARCKHÉ-block="m3-5-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">A mudanÃ§a Ã© como uma mala: vocÃª leva as regras, as receitas e as configuraÃ§Ãµes. E o jeito mais simples de fazer a mala Ã© pedir ao prÃ³prio Codex: <strong class="text-purple-400">"analise este projeto, que eu montei no Claude Code, e deixe-o pronto para o Codex"</strong>.</p>
+      <p data-ARCKHê-block="m3-5-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Muita gente comeêÂ§a em outro agente, como o Claude Code, e depois quer usar o Codex tambêÂ©m. A boa notêÂ­cia: as ideias sêÂ£o as mesmas, sêÂ³ mudam os nomes dos arquivos. LêÂ¡ existe o <code>CLAUDE.md</code> e a pasta <code>.claude</code>; aqui, o <code>AGENTS.md</code> e as pastas <code>.agents</code> e <code>.codex</code>.</p>
+      <p data-ARCKHê-block="m3-5-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">A mudanêÂ§a êÂ© como uma mala: vocêÂª leva as regras, as receitas e as configuraêÂ§êÂµes. E o jeito mais simples de fazer a mala êÂ© pedir ao prêÂ³prio Codex: <strong class="text-purple-400">"analise este projeto, que eu montei no Claude Code, e deixe-o pronto para o Codex"</strong>.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Mala de mudanÃ§a entre dois agentes. Ã€ esquerda, os arquivos do Claude Code: CLAUDE.md, as skills na pasta .claude e as configuraÃ§Ãµes. No meio, uma mala. Ã€ direita, os equivalentes no Codex: AGENTS.md, .agents/skills e .codex. Setas ligam cada item ao seu par.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Mala de mudanêÂ§a entre dois agentes. êâ¬ esquerda, os arquivos do Claude Code: CLAUDE.md, as skills na pasta .claude e as configuraêÂ§êÂµes. No meio, uma mala. êâ¬ direita, os equivalentes no Codex: AGENTS.md, .agents/skills e .codex. Setas ligam cada item ao seu par.">
           <defs>
             <pattern id="m35d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -510,7 +510,7 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
           <g font-family="ui-monospace,monospace" font-size="12" text-anchor="middle">
             <rect x="40" y="50" width="200" height="44" rx="10" fill="#1f1a0b" stroke="#fbbf24" stroke-width="1.8"/><text x="140" y="77" fill="#fde68a">CLAUDE.md</text>
             <rect x="40" y="115" width="200" height="44" rx="10" fill="#1f1a0b" stroke="#fbbf24" stroke-width="1.8"/><text x="140" y="142" fill="#fde68a">skills em .claude/</text>
-            <rect x="40" y="180" width="200" height="44" rx="10" fill="#1f1a0b" stroke="#fbbf24" stroke-width="1.8"/><text x="140" y="207" fill="#fde68a">configuraÃ§Ãµes</text>
+            <rect x="40" y="180" width="200" height="44" rx="10" fill="#1f1a0b" stroke="#fbbf24" stroke-width="1.8"/><text x="140" y="207" fill="#fde68a">configuraêÂ§êÂµes</text>
             <rect x="560" y="50" width="200" height="44" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="660" y="77" fill="#e9d5ff">AGENTS.md</text>
             <rect x="560" y="115" width="200" height="44" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="660" y="142" fill="#e9d5ff">.agents/skills/</text>
             <rect x="560" y="180" width="200" height="44" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="660" y="207" fill="#e9d5ff">.codex/config.toml</text>
@@ -519,7 +519,7 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
             <rect x="335" y="90" width="130" height="100" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2.5"/>
             <path d="M370,90 L370,72 L430,72 L430,90" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
           </g>
-          <text x="400" y="135" text-anchor="middle" font-size="26">ðŸ§³</text>
+          <text x="400" y="135" text-anchor="middle" font-size="26">ê°Å¸Â§Â³</text>
           <text x="400" y="170" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="11">o Codex faz a mala</text>
           <g stroke="#38bdf8" stroke-width="2" fill="none">
             <line class="wf-flow" x1="242" y1="72" x2="333" y2="115" marker-end="url(#m35d-arrow)"/>
@@ -531,12 +531,12 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada caixa amarela da esquerda tem um par roxo Ã  direita, na mesma altura. Regras viram regras, receitas viram receitas, configuraÃ§Ãµes viram configuraÃ§Ãµes. A mala do meio Ã© o pedido que vocÃª faz ao Codex.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada caixa amarela da esquerda tem um par roxo êÂ  direita, na mesma altura. Regras viram regras, receitas viram receitas, configuraêÂ§êÂµes viram configuraêÂ§êÂµes. A mala do meio êÂ© o pedido que vocêÂª faz ao Codex.</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">FaÃ§a uma cÃ³pia de seguranÃ§a</h4><p class="text-neutral-300 text-sm">Antes de tudo, copie a pasta do projeto para outro lugar, ou use uma worktree (mÃ³dulo 2.2). Se algo sair errado, o original estÃ¡ intacto.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">FaêÂ§a uma cêÂ³pia de seguranêÂ§a</h4><p class="text-neutral-300 text-sm">Antes de tudo, copie a pasta do projeto para outro lugar, ou use uma worktree (mêÂ³dulo 2.2). Se algo sair errado, o original estêÂ¡ intacto.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
@@ -544,41 +544,41 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">PeÃ§a o plano de migraÃ§Ã£o</h4><p class="text-neutral-300 text-sm">Use o pedido do quadro abaixo. Ele lista o que vai copiar, adaptar ou deixar como estÃ¡, e espera o seu "pode fazer".</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">PeêÂ§a o plano de migraêÂ§êÂ£o</h4><p class="text-neutral-300 text-sm">Use o pedido do quadro abaixo. Ele lista o que vai copiar, adaptar ou deixar como estêÂ¡, e espera o seu "pode fazer".</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Teste uma tarefa de sempre</h4><p class="text-neutral-300 text-sm">PeÃ§a algo que vocÃª fazia toda semana no outro agente. Se sair no mesmo padrÃ£o, a mudanÃ§a deu certo.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Teste uma tarefa de sempre</h4><p class="text-neutral-300 text-sm">PeêÂ§a algo que vocêÂª fazia toda semana no outro agente. Se sair no mesmo padrêÂ£o, a mudanêÂ§a deu certo.</p></div>
         </div>
       </div>
 
       <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸ’¬ Copia e cola no Codex: a mudanÃ§a do Claude Code</span></div>
+        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸âÂ¬ Copia e cola no Codex: a mudanêÂ§a do Claude Code</span></div>
         <div class="p-5">
-          <p class="text-neutral-300 text-sm mb-3"><strong class="text-purple-400">Objetivo:</strong> deixar pronto para o Codex um projeto montado no Claude Code, sem perder nada do que jÃ¡ funciona.</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Este projeto foi montado no Claude Code. Analise o CLAUDE.md, a pasta .claude e o resto da estrutura e deixe tudo pronto para o Codex: crie o AGENTS.md com as mesmas regras (mantenha o CLAUDE.md, os dois podem conviver), copie as skills para .agents/skills/ e me diga quais configuraÃ§Ãµes precisam ser adaptadas para .codex. Primeiro me mostre o plano em forma de lista. NÃ£o apague nada.</pre>
+          <p class="text-neutral-300 text-sm mb-3"><strong class="text-purple-400">Objetivo:</strong> deixar pronto para o Codex um projeto montado no Claude Code, sem perder nada do que jêÂ¡ funciona.</p>
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Este projeto foi montado no Claude Code. Analise o CLAUDE.md, a pasta .claude e o resto da estrutura e deixe tudo pronto para o Codex: crie o AGENTS.md com as mesmas regras (mantenha o CLAUDE.md, os dois podem conviver), copie as skills para .agents/skills/ e me diga quais configuraêÂ§êÂµes precisam ser adaptadas para .codex. Primeiro me mostre o plano em forma de lista. NêÂ£o apague nada.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> depois de aplicar, o projeto tem <code>AGENTS.md</code> e <code>CLAUDE.md</code> lado a lado, e a pasta <code>.agents/skills/</code> tem o mesmo nÃºmero de skills que havia antes. Pergunte "que skills vocÃª tem disponÃ­veis neste projeto?" e confira a lista.</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> depois de aplicar, o projeto tem <code>AGENTS.md</code> e <code>CLAUDE.md</code> lado a lado, e a pasta <code>.agents/skills/</code> tem o mesmo nêÂºmero de skills que havia antes. Pergunte "que skills vocêÂª tem disponêÂ­veis neste projeto?" e confira a lista.</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHÉ-topic="modulo-3-5#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHê-topic="modulo-3-5#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Mantenha um projeto que serve a qualquer agente</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Repare no que a mudanÃ§a mostrou: o valor do projeto nÃ£o estava na ferramenta, estava nos <strong class="text-purple-400">arquivos</strong>. Regras, receitas, modelos, histÃ³rico. Tudo em texto simples, numa pasta sua.</p>
-      <p data-ARCKHÉ-block="m3-5-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Isso Ã© liberdade. Se amanhÃ£ surgir um agente melhor, a Paula abre a mesma pasta nele e continua de onde parou. Ferramentas vÃªm e vÃ£o; a pasta bem organizada fica.</p>
+      <p data-ARCKHê-block="m3-5-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Repare no que a mudanêÂ§a mostrou: o valor do projeto nêÂ£o estava na ferramenta, estava nos <strong class="text-purple-400">arquivos</strong>. Regras, receitas, modelos, histêÂ³rico. Tudo em texto simples, numa pasta sua.</p>
+      <p data-ARCKHê-block="m3-5-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Isso êÂ© liberdade. Se amanhêÂ£ surgir um agente melhor, a Paula abre a mesma pasta nele e continua de onde parou. Ferramentas vêÂªm e vêÂ£o; a pasta bem organizada fica.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Pasta no centro como um nÃºcleo. Em volta, em Ã³rbita, trÃªs agentes: Codex, Claude Code e um terceiro marcado como o prÃ³ximo agente. Todos ligados Ã  mesma pasta, que contÃ©m regras, skills, modelos e histÃ³rico em texto simples.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Pasta no centro como um nêÂºcleo. Em volta, em êÂ³rbita, trêÂªs agentes: Codex, Claude Code e um terceiro marcado como o prêÂ³ximo agente. Todos ligados êÂ  mesma pasta, que contêÂ©m regras, skills, modelos e histêÂ³rico em texto simples.">
           <defs>
             <pattern id="m35e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -586,65 +586,65 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
           <rect x="0" y="0" width="800" height="260" fill="url(#m35e-grid)"/>
           <ellipse cx="400" cy="130" rx="300" ry="100" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6"/>
           <g filter="url(#m35e-glow)"><rect x="310" y="80" width="180" height="100" rx="16" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g>
-          <text x="400" y="110" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="14">ðŸ“ sua pasta</text>
-          <text x="400" y="132" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11">regras Â· skills</text>
-          <text x="400" y="150" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11">modelos Â· histÃ³rico</text>
+          <text x="400" y="110" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="14">ê°Å¸âÂ sua pasta</text>
+          <text x="400" y="132" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11">regras êÂ· skills</text>
+          <text x="400" y="150" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11">modelos êÂ· histêÂ³rico</text>
           <text x="400" y="168" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">texto simples</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <circle cx="110" cy="130" r="40" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="110" y="135" fill="#bae6fd">Codex</text>
             <circle cx="690" cy="130" r="40" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="690" y="128" fill="#bae6fd">Claude</text><text x="690" y="144" fill="#bae6fd">Code</text>
             <circle cx="400" cy="232" r="24" fill="#111827" stroke="#6b7280" stroke-width="2" stroke-dasharray="4 3"/><text x="400" y="237" fill="#9ca3af" font-size="14">?</text>
-            <text x="470" y="245" fill="#9ca3af" font-size="11">o prÃ³ximo agente</text>
+            <text x="470" y="245" fill="#9ca3af" font-size="11">o prêÂ³ximo agente</text>
           </g>
           <g stroke="#38bdf8" stroke-width="2"><line class="wf-flow" x1="152" y1="130" x2="306" y2="130"/><line class="wf-flow" x1="648" y1="130" x2="494" y2="130"/><line class="wf-flow" x1="400" y1="206" x2="400" y2="184" stroke-dasharray="4 4"/></g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a pasta roxa Ã© o centro fixo. Os agentes giram em volta e se ligam a ela. O cÃ­rculo pontilhado de baixo Ã© o agente que ainda nem existe: quando chegar, ele tambÃ©m vai ler a mesma pasta.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a pasta roxa êÂ© o centro fixo. Os agentes giram em volta e se ligam a ela. O cêÂ­rculo pontilhado de baixo êÂ© o agente que ainda nem existe: quando chegar, ele tambêÂ©m vai ler a mesma pasta.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-          <h3 class="font-semibold text-purple-400 mb-3">âœ“ Projeto que viaja bem</h3>
+          <h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ Projeto que viaja bem</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ“ Regras em arquivo de texto na raiz</li>
-            <li>âœ“ Skills em pastas, uma por receita</li>
-            <li>âœ“ Modelos e exemplos como arquivos, nÃ£o sÃ³ na conversa</li>
-            <li>âœ“ DecisÃµes importantes anotadas num arquivo</li>
+            <li>ê¢Åâ Regras em arquivo de texto na raiz</li>
+            <li>ê¢Åâ Skills em pastas, uma por receita</li>
+            <li>ê¢Åâ Modelos e exemplos como arquivos, nêÂ£o sêÂ³ na conversa</li>
+            <li>ê¢Åâ DecisêÂµes importantes anotadas num arquivo</li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">âœ— Projeto preso a uma ferramenta</h3>
+          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Projeto preso a uma ferramenta</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>âœ— Regras sÃ³ ditas na conversa, nunca salvas</li>
-            <li>âœ— O "jeito certo" mora sÃ³ na sua cabeÃ§a</li>
-            <li>âœ— Duas versÃµes das regras que se contradizem</li>
-            <li>âœ— Tudo depende de um recurso que sÃ³ um app tem</li>
+            <li>ê¢Åâ Regras sêÂ³ ditas na conversa, nunca salvas</li>
+            <li>ê¢Åâ O "jeito certo" mora sêÂ³ na sua cabeêÂ§a</li>
+            <li>ê¢Åâ Duas versêÂµes das regras que se contradizem</li>
+            <li>ê¢Åâ Tudo depende de um recurso que sêÂ³ um app tem</li>
           </ul>
         </div>
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Uma fonte sÃ³ para as regras</h3>
-        <p class="text-neutral-300 text-sm">Se vocÃª mantÃ©m <code>CLAUDE.md</code> e <code>AGENTS.md</code> juntos, escolha um deles como o principal e peÃ§a ao agente para manter o outro igual. Duas versÃµes que divergem viram dois agentes com regras diferentes no mesmo projeto.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Uma fonte sêÂ³ para as regras</h3>
+        <p class="text-neutral-300 text-sm">Se vocêÂª mantêÂ©m <code>CLAUDE.md</code> e <code>AGENTS.md</code> juntos, escolha um deles como o principal e peêÂ§a ao agente para manter o outro igual. Duas versêÂµes que divergem viram dois agentes com regras diferentes no mesmo projeto.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHÉ-topic="modulo-3-5#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHê-topic="modulo-3-5#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Organize sua biblioteca de skills</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m3-5-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Depois de alguns meses, o Rui tinha 23 skills. Algumas Ã³timas, outras esquecidas, duas fazendo quase a mesma coisa. O Codex comeÃ§ou a escolher a receita errada de vez em quando.</p>
-      <p data-ARCKHÉ-block="m3-5-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">Biblioteca de skills Ã© como a prateleira de temperos: rende quando estÃ¡ <strong class="text-purple-400">etiquetada, sem repetiÃ§Ã£o e sem vidro vazio</strong>. Uma faxina a cada mÃªs resolve.</p>
+      <p data-ARCKHê-block="m3-5-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Depois de alguns meses, o Rui tinha 23 skills. Algumas êÂ³timas, outras esquecidas, duas fazendo quase a mesma coisa. O Codex comeêÂ§ou a escolher a receita errada de vez em quando.</p>
+      <p data-ARCKHê-block="m3-5-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">Biblioteca de skills êÂ© como a prateleira de temperos: rende quando estêÂ¡ <strong class="text-purple-400">etiquetada, sem repetiêÂ§êÂ£o e sem vidro vazio</strong>. Uma faxina a cada mêÂªs resolve.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Duas prateleiras. Na de cima, bagunÃ§ada: potes sem etiqueta, dois potes iguais chamados promo e promo2, e um pote vazio esquecido. Na de baixo, organizada: potes etiquetados com nomes claros, agrupados em loja e geral, e cada um com a data da Ãºltima revisÃ£o.">
+        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Duas prateleiras. Na de cima, bagunêÂ§ada: potes sem etiqueta, dois potes iguais chamados promo e promo2, e um pote vazio esquecido. Na de baixo, organizada: potes etiquetados com nomes claros, agrupados em loja e geral, e cada um com a data da êÂºltima revisêÂ£o.">
           <defs>
             <pattern id="m35f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m35f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -670,42 +670,42 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> em cima, nomes que nÃ£o dizem nada, receitas repetidas e uma vazia confundem o Codex. Embaixo, menos potes, todos com nome claro; os roxos sÃ£o do projeto e os azuis sÃ£o globais.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> em cima, nomes que nêÂ£o dizem nada, receitas repetidas e uma vazia confundem o Codex. Embaixo, menos potes, todos com nome claro; os roxos sêÂ£o do projeto e os azuis sêÂ£o globais.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
-          <thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">HÃ¡bito</th><th class="px-4 py-3 font-semibold">Por quÃª</th><th class="px-4 py-3 font-semibold">Exemplo</th></tr></thead>
+          <thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">HêÂ¡bito</th><th class="px-4 py-3 font-semibold">Por quêÂª</th><th class="px-4 py-3 font-semibold">Exemplo</th></tr></thead>
           <tbody class="divide-y divide-dark-600">
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nome que diz o que faz</td><td class="px-4 py-3 text-neutral-300">VocÃª e o Codex entendem sem abrir</td><td class="px-4 py-3 text-neutral-300"><code>promocao-semana</code>, nÃ£o <code>promo2</code></td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nome que diz o que faz</td><td class="px-4 py-3 text-neutral-300">VocêÂª e o Codex entendem sem abrir</td><td class="px-4 py-3 text-neutral-300"><code>promocao-semana</code>, nêÂ£o <code>promo2</code></td></tr>
             <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Uma pasta por skill</td><td class="px-4 py-3 text-neutral-300">Cada receita com seus arquivos de apoio</td><td class="px-4 py-3 text-neutral-300"><code>.agents/skills/promocao-semana/</code></td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Juntar as parecidas</td><td class="px-4 py-3 text-neutral-300">Evita que ele escolha a errada</td><td class="px-4 py-3 text-neutral-300"><code>promo</code> + <code>promo2</code> viram uma sÃ³</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Apagar as que nÃ£o usa</td><td class="px-4 py-3 text-neutral-300">Menos ruÃ­do na hora de escolher</td><td class="px-4 py-3 text-neutral-300">a de teste do primeiro dia</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Juntar as parecidas</td><td class="px-4 py-3 text-neutral-300">Evita que ele escolha a errada</td><td class="px-4 py-3 text-neutral-300"><code>promo</code> + <code>promo2</code> viram uma sêÂ³</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Apagar as que nêÂ£o usa</td><td class="px-4 py-3 text-neutral-300">Menos ruêÂ­do na hora de escolher</td><td class="px-4 py-3 text-neutral-300">a de teste do primeiro dia</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o terceiro hÃ¡bito Ã© o que mais melhora as escolhas do Codex. Duas skills parecidas fazem ele hesitar.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o terceiro hêÂ¡bito êÂ© o que mais melhora as escolhas do Codex. Duas skills parecidas fazem ele hesitar.</p>
 
       <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸ’¬ Copia e cola no Codex: a faxina do mÃªs</span></div>
+        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸âÂ¬ Copia e cola no Codex: a faxina do mêÂªs</span></div>
         <div class="p-5">
-          <p class="text-neutral-300 text-sm mb-3"><strong class="text-purple-400">Objetivo:</strong> receber um diagnÃ³stico da sua biblioteca antes de mexer em qualquer skill.</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Liste todas as skills deste projeto e as globais do meu usuÃ¡rio. Para cada uma, diga: o que faz, se o nome Ã© claro, se hÃ¡ outra parecida e se deveria estar no projeto ou no usuÃ¡rio. Termine com uma proposta de faxina (juntar, renomear, mover, apagar). NÃ£o altere nada atÃ© eu aprovar.</pre>
+          <p class="text-neutral-300 text-sm mb-3"><strong class="text-purple-400">Objetivo:</strong> receber um diagnêÂ³stico da sua biblioteca antes de mexer em qualquer skill.</p>
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Liste todas as skills deste projeto e as globais do meu usuêÂ¡rio. Para cada uma, diga: o que faz, se o nome êÂ© claro, se hêÂ¡ outra parecida e se deveria estar no projeto ou no usuêÂ¡rio. Termine com uma proposta de faxina (juntar, renomear, mover, apagar). NêÂ£o altere nada atêÂ© eu aprovar.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a lista tem de bater com as pastas que vocÃª vÃª em <code>.agents/skills/</code> e em <code>~/.agents/skills/</code>. Nenhuma pasta muda atÃ© vocÃª responder "pode aplicar".</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a lista tem de bater com as pastas que vocêÂª vêÂª em <code>.agents/skills/</code> e em <code>~/.agents/skills/</code>. Nenhuma pasta muda atêÂ© vocêÂª responder "pode aplicar".</div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-5#q1">
-        <p class="font-medium mb-4">Teste rÃ¡pido (opcional): o Rui quer uma skill de revisÃ£o de texto que sirva para tudo o que ele escreve, em qualquer projeto. Onde ela deve ficar?</p>
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-3-5#q1">
+        <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): o Rui quer uma skill de revisêÂ£o de texto que sirva para tudo o que ele escreve, em qualquer projeto. Onde ela deve ficar?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copiada dentro de <code>.agents/skills/</code> de cada projeto.</button>
-          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Dentro do AGENTS.md do projeto da loja.</button>
-          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Na pasta do usuÃ¡rio, em <code>~/.agents/skills/</code>, como skill global.</button>
+          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copiada dentro de <code>.agents/skills/</code> de cada projeto.</button>
+          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Dentro do AGENTS.md do projeto da loja.</button>
+          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Na pasta do usuêÂ¡rio, em <code>~/.agents/skills/</code>, como skill global.</button>
         </div>
-        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -713,32 +713,32 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
     <!-- ===================== RESUMO ===================== -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">.agents guarda as skills</strong><span class="text-neutral-400"> â€” uma pasta por receita, cada uma com seu SKILL.md.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Projeto ou usuÃ¡rio</strong><span class="text-neutral-400"> â€” "eu usaria em outro projeto?" decide.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Skill aponta para arquivos</strong><span class="text-neutral-400"> â€” receita curta, materiais Ã  parte.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Do Claude Code para o Codex</strong><span class="text-neutral-400"> â€” CLAUDE.md vira AGENTS.md; peÃ§a a mala ao Codex.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">O valor estÃ¡ na pasta</strong><span class="text-neutral-400"> â€” e a biblioteca pede faxina mensal.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">.agents guarda as skills</strong><span class="text-neutral-400"> ê¢â¬â uma pasta por receita, cada uma com seu SKILL.md.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Projeto ou usuêÂ¡rio</strong><span class="text-neutral-400"> ê¢â¬â "eu usaria em outro projeto?" decide.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Skill aponta para arquivos</strong><span class="text-neutral-400"> ê¢â¬â receita curta, materiais êÂ  parte.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Do Claude Code para o Codex</strong><span class="text-neutral-400"> ê¢â¬â CLAUDE.md vira AGENTS.md; peêÂ§a a mala ao Codex.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">O valor estêÂ¡ na pasta</strong><span class="text-neutral-400"> ê¢â¬â e a biblioteca pede faxina mensal.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-          <p class="text-neutral-300">3.6 â€” Plugins: conecte seus aplicativos</p>
+          <h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+          <p class="text-neutral-300">3.6 ê¢â¬â Plugins: conecte seus aplicativos</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a trilha</a>
-          <a href="modulo-3-6.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">MÃ³dulo 3.6 â†’</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a trilha</a>
+          <a href="modulo-3-6.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">MêÂ³dulo 3.6 ê¢â â</a>
         </div>
       </div>
     </section>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeÃ§Ã£o 1 de 6</span></p>
+    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-purple-400">1. A pasta .agents</a></li>
-        <li><a href="#topico-2" class="text-neutral-400 hover:text-purple-400">2. Projeto Ã— global</a></li>
+        <li><a href="#topico-2" class="text-neutral-400 hover:text-purple-400">2. Projeto êâ global</a></li>
         <li><a href="#topico-3" class="text-neutral-400 hover:text-purple-400">3. Outros arquivos</a></li>
         <li><a href="#topico-4" class="text-neutral-400 hover:text-purple-400">4. Vindo do Claude Code</a></li>
         <li><a href="#topico-5" class="text-neutral-400 hover:text-purple-400">5. Qualquer agente</a></li>
@@ -750,7 +750,7 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -763,7 +763,7 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -784,16 +784,16 @@ description: Use quando eu pedir uma proposta comercial para um cliente de consu
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-3-5#q1', { answer: 2, explain: {
-          '0': 'Funciona, mas dÃ¡ trabalho: cada melhoria teria de ser repetida em todas as cÃ³pias. Skill que serve a tudo Ã© global.',
-          '1': 'NÃ£o. O AGENTS.md guarda as regras do projeto, nÃ£o receitas. E ficaria preso sÃ³ Ã  loja.',
-          '2': 'Isso. Na pasta do usuÃ¡rio, a skill vale em todos os projetos, e vocÃª melhora num lugar sÃ³.'
+        ARCKHê.registerCheck('modulo-3-5#q1', { answer: 2, explain: {
+          '0': 'Funciona, mas dêÂ¡ trabalho: cada melhoria teria de ser repetida em todas as cêÂ³pias. Skill que serve a tudo êÂ© global.',
+          '1': 'NêÂ£o. O AGENTS.md guarda as regras do projeto, nêÂ£o receitas. E ficaria preso sêÂ³ êÂ  loja.',
+          '2': 'Isso. Na pasta do usuêÂ¡rio, a skill vale em todos os projetos, e vocêÂª melhora num lugar sêÂ³.'
         } });
       }
     });
