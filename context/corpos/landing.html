@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Codex: os 18 conceitos essenciais | ARCKHê AI -->
   <!-- HERO -->
   <header class="bg-gradient-to-br from-amber-900/20 via-dark-800 to-dark-900 border-b border-dark-600">
@@ -20,7 +48,7 @@
       <div class="mt-10 lg:mt-0 rounded-2xl border border-primary/30 bg-dark-900/40 p-3 overflow-hidden">
         <svg viewBox="0 0 460 380" class="w-full h-auto" role="img" aria-label="Os 18 conceitos do curso em quatro quadros coloridos ao redor de um nêÂºcleo chamado Codex. Verde, Fundamentos: projeto, AGENTS.md, ciclo do agente e /goal. Azul, Ambientes: local, nuvem e celular, worktrees e pasta .codex. Roxo, Controle: modelos, esforêÂ§o, permissêÂµes, skills, pasta .agents e plugins. êâmbar, Ferramentas e escala: navegador, sites, subagentes, tarefas agendadas e modo de voz.">
           <defs>
-            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#FACC15" opacity="0.10"/></pattern>
+            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.10"/></pattern>
             <filter id="lp-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="460" height="380" fill="url(#lp-grid)"/>
@@ -34,11 +62,11 @@
             <rect x="8" y="202" width="214" height="170" rx="14" fill="#0b1830" stroke="#60a5fa" stroke-width="2"/>
             <text x="22" y="226" fill="#60a5fa" font-weight="600" font-size="12">T2 êÂ· Ambientes</text>
             <text x="22" y="262" fill="#bfdbfe">ê¢ËÂê¯Â¸Â 5 local, nuvem, celular</text><text x="22" y="286" fill="#bfdbfe">ê°Å¸ÅÂ¿ 6 worktrees</text><text x="22" y="310" fill="#bfdbfe">ê¢Å¡â¢ê¯Â¸Â 7 pasta .codex</text>
-            <rect x="238" y="202" width="214" height="170" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/>
-            <text x="262" y="226" fill="#fbbf24" font-weight="600" font-size="12">T4 êÂ· Ferramentas</text>
-            <text x="270" y="256" fill="#fde68a">ê°Å¸ÅÂ 14 navegador</text><text x="270" y="280" fill="#fde68a">ê°Å¸Å¡â¬ 15 sites</text><text x="270" y="304" fill="#fde68a">ê°Å¸ÂÂ 16 subagentes</text><text x="270" y="328" fill="#fde68a">ê¢ÂÂ° 17 agendadas</text><text x="270" y="352" fill="#fde68a">ê°Å¸Å½â¢ê¯Â¸Â 18 modo de voz</text>
+            <rect x="238" y="202" width="214" height="170" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/>
+            <text x="262" y="226" fill="#AA85B1" font-weight="600" font-size="12">T4 êÂ· Ferramentas</text>
+            <text x="270" y="256" fill="#AA85B1">ê°Å¸ÅÂ 14 navegador</text><text x="270" y="280" fill="#AA85B1">ê°Å¸Å¡â¬ 15 sites</text><text x="270" y="304" fill="#AA85B1">ê°Å¸ÂÂ 16 subagentes</text><text x="270" y="328" fill="#AA85B1">ê¢ÂÂ° 17 agendadas</text><text x="270" y="352" fill="#AA85B1">ê°Å¸Å½â¢ê¯Â¸Â 18 modo de voz</text>
           </g>
-          <g filter="url(#lp-glow)"><circle cx="230" cy="190" r="36" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2.5"/></g>
+          <g filter="url(#lp-glow)"><circle cx="230" cy="190" r="36" fill="#0b1f2e" stroke="#697B93" stroke-width="2.5"/></g>
           <text x="230" y="188" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="700" font-size="13">Codex</text>
           <text x="230" y="204" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="9">18 peêÂ§as</text>
         </svg>

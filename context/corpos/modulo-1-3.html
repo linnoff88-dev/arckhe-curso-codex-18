@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: O ciclo do agente -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -61,18 +89,18 @@
             <filter id="m13a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m13a-grid)"/>
-          <circle cx="400" cy="135" r="100" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6"/>
+          <circle cx="400" cy="135" r="100" fill="#0b1f2e" stroke="#697B93" stroke-width="2" stroke-dasharray="8 6"/>
           <text x="400" y="55" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" font-weight="600">Codex (harness)</text>
           <g filter="url(#m13a-glow)"><circle cx="400" cy="140" r="48" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
           <text x="400" y="138" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">ê°Å¸Â§Â  modelo</text>
           <text x="400" y="156" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10">pensa e escreve</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="60" y="40" width="170" height="44" rx="10" fill="#111827" stroke="#38bdf8"/><text x="145" y="67" fill="#bae6fd">ê°Å¸ââ ler arquivo</text>
-            <rect x="60" y="186" width="170" height="44" rx="10" fill="#111827" stroke="#38bdf8"/><text x="145" y="213" fill="#bae6fd">ê¢ÅÂê¯Â¸Â escrever arquivo</text>
-            <rect x="570" y="40" width="170" height="44" rx="10" fill="#111827" stroke="#38bdf8"/><text x="655" y="67" fill="#bae6fd">ê¢ÅÂ¨ê¯Â¸Â rodar comando</text>
-            <rect x="570" y="186" width="170" height="44" rx="10" fill="#111827" stroke="#38bdf8"/><text x="655" y="213" fill="#bae6fd">ê°Å¸ÅÂ navegar</text>
+            <rect x="60" y="40" width="170" height="44" rx="10" fill="#111827" stroke="#697B93"/><text x="145" y="67" fill="#bae6fd">ê°Å¸ââ ler arquivo</text>
+            <rect x="60" y="186" width="170" height="44" rx="10" fill="#111827" stroke="#697B93"/><text x="145" y="213" fill="#bae6fd">ê¢ÅÂê¯Â¸Â escrever arquivo</text>
+            <rect x="570" y="40" width="170" height="44" rx="10" fill="#111827" stroke="#697B93"/><text x="655" y="67" fill="#bae6fd">ê¢ÅÂ¨ê¯Â¸Â rodar comando</text>
+            <rect x="570" y="186" width="170" height="44" rx="10" fill="#111827" stroke="#697B93"/><text x="655" y="213" fill="#bae6fd">ê°Å¸ÅÂ navegar</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2"><line class="wf-flow" x1="232" y1="70" x2="318" y2="95"/><line class="wf-flow" x1="232" y1="200" x2="318" y2="180"/><line class="wf-flow" x1="568" y1="70" x2="482" y2="95"/><line class="wf-flow" x1="568" y1="200" x2="482" y2="180"/></g>
+          <g stroke="#697B93" stroke-width="2"><line class="wf-flow" x1="232" y1="70" x2="318" y2="95"/><line class="wf-flow" x1="232" y1="200" x2="318" y2="180"/><line class="wf-flow" x1="568" y1="70" x2="482" y2="95"/><line class="wf-flow" x1="568" y1="200" x2="482" y2="180"/></g>
         </svg>
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o cêÂ­rculo verde êÂ© o modelo, que sêÂ³ pensa. O anel tracejado azul êÂ© o Codex, que liga o modelo êÂ s quatro ferramentas dos cantos. Sem o anel, o modelo seria sêÂ³ um chat.</p>
@@ -124,19 +152,19 @@
           <defs>
             <pattern id="m13b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m13b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m13b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m13b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m13b-arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m13b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="13" text-anchor="middle">
             <g filter="url(#m13b-glow)"><circle cx="280" cy="60" r="40" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
             <text x="280" y="58" fill="#34d399" font-weight="600">ê°Å¸Â§Â  pensar</text><text x="280" y="75" fill="#a7f3d0" font-size="10">o que falta?</text>
-            <circle cx="420" cy="200" r="40" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <circle cx="420" cy="200" r="40" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="420" y="198" fill="#bae6fd">ê°Å¸âºÂ ê¯Â¸Â agir</text><text x="420" y="215" fill="#7dd3fc" font-size="10">usa ferramenta</text>
-            <circle cx="140" cy="200" r="40" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <circle cx="140" cy="200" r="40" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="140" y="198" fill="#bae6fd">ê°Å¸ââ¬ olhar</text><text x="140" y="215" fill="#7dd3fc" font-size="10">o resultado</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path class="wf-flow" d="M315,80 C 360,110 390,140 405,160" marker-end="url(#m13b-arrow)"/>
             <path class="wf-flow" d="M380,212 C 300,240 260,240 182,212" marker-end="url(#m13b-arrow)"/>
             <path class="wf-flow" d="M150,160 C 170,120 200,90 242,72" marker-end="url(#m13b-arrow)"/>
@@ -193,7 +221,7 @@
             <filter id="m13c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="290" fill="url(#m13c-grid)"/>
-          <rect x="40" y="15" width="720" height="260" rx="14" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="40" y="15" width="720" height="260" rx="14" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
           <rect x="40" y="15" width="150" height="260" rx="14" fill="#0b1f2e"/>
           <text x="115" y="42" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="11" font-weight="600">Projetos</text>
           <rect x="52" y="55" width="126" height="26" rx="6" fill="#064e3b" stroke="#34d399"/><text x="115" y="73" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10">paula-escritorio</text>
@@ -209,7 +237,7 @@
           <rect x="215" y="168" width="520" height="52" rx="10" fill="#111827" stroke="#374151"/>
           <text x="232" y="190" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">OlêÂ¡, Marina! Retomo a proposta de 25/09ê¢â¬Â¦</text>
           <text x="232" y="208" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">(resposta)</text>
-          <rect x="215" y="232" width="520" height="30" rx="10" fill="#111827" stroke="#38bdf8"/>
+          <rect x="215" y="232" width="520" height="30" rx="10" fill="#111827" stroke="#697B93"/>
           <text x="232" y="252" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">mensagemê¢â¬Â¦</text>
         </svg>
       </div>
@@ -248,7 +276,7 @@
             <filter id="m13d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m13d-grid)"/>
-          <line x1="40" y1="110" x2="760" y2="110" stroke="#38bdf8" stroke-width="2" opacity="0.5"/>
+          <line x1="40" y1="110" x2="760" y2="110" stroke="#697B93" stroke-width="2" opacity="0.5"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <circle cx="100" cy="110" r="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="100" y="114" fill="#fca5a5">ê¢Åâ</text>
             <text x="100" y="80" fill="#fca5a5" font-family="ui-monospace,monospace">site/index.html</text>
@@ -256,16 +284,16 @@
             <text x="245" y="80" fill="#fca5a5" font-family="ui-monospace,monospace">catalogo.md</text>
             <g filter="url(#m13d-glow)"><circle cx="390" cy="110" r="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g><text x="390" y="114" fill="#34d399">ê¢Åâ</text>
             <text x="390" y="80" fill="#a7f3d0" font-family="ui-monospace,monospace">estoque.csv</text>
-            <circle cx="535" cy="110" r="12" fill="#2a2410" stroke="#fbbf24" stroke-width="2"/><text x="535" y="114" fill="#fde68a">?</text>
-            <text x="535" y="80" fill="#fde68a" font-family="ui-monospace,monospace">precos-fornecedor.csv</text>
-            <circle cx="690" cy="110" r="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="690" y="114" fill="#bae6fd">ê¢â¬Â¦</text>
+            <circle cx="535" cy="110" r="12" fill="#2a2410" stroke="#AA85B1" stroke-width="2"/><text x="535" y="114" fill="#AA85B1">?</text>
+            <text x="535" y="80" fill="#AA85B1" font-family="ui-monospace,monospace">precos-fornecedor.csv</text>
+            <circle cx="690" cy="110" r="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="690" y="114" fill="#bae6fd">ê¢â¬Â¦</text>
             <text x="690" y="80" fill="#bae6fd">resposta parcial</text>
           </g>
           <rect x="60" y="150" width="230" height="64" rx="10" fill="#111827" stroke="#f87171" stroke-opacity="0.6"/>
           <text x="175" y="176" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">2 tentativas erradas</text>
           <text x="175" y="196" text-anchor="middle" fill="#d1d5db" font-family="Inter,sans-serif" font-size="11">ê¢â â falta linha no mapa de rotas</text>
-          <rect x="430" y="150" width="230" height="64" rx="10" fill="#111827" stroke="#fbbf24" stroke-opacity="0.6"/>
-          <text x="545" y="176" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11">arquivo nêÂ£o existe</text>
+          <rect x="430" y="150" width="230" height="64" rx="10" fill="#111827" stroke="#AA85B1" stroke-opacity="0.6"/>
+          <text x="545" y="176" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11">arquivo nêÂ£o existe</text>
           <text x="545" y="196" text-anchor="middle" fill="#d1d5db" font-family="Inter,sans-serif" font-size="11">ê¢â â falta salvar na pasta</text>
         </svg>
       </div>
@@ -312,7 +340,7 @@
         <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="ComparaêÂ§êÂ£o lado a lado. êâ¬ esquerda, um quadro de regras, o AGENTS.md, com frases no imperativo sobre como trabalhar e o rêÂ³tulo muda pouco. êâ¬ direita, um caderno de memêÂ³rias com fatos datados, como a Paula prefere reuniêÂµes êÂ s terêÂ§as, e o rêÂ³tulo cresce todo dia. As duas fontes chegam juntas ao pensamento do agente.">
           <defs>
             <pattern id="m13e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="m13e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m13e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m13e-grid)"/>
           <rect x="30" y="20" width="300" height="160" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
@@ -323,8 +351,8 @@
             <text x="50" y="124">ê¢â¬Â¢ Tom cordial, sem jargêÂ£o</text>
           </g>
           <text x="180" y="162" text-anchor="middle" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="10">como trabalhar êÂ· muda pouco</text>
-          <rect x="470" y="20" width="300" height="160" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
-          <text x="620" y="46" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="600">ê°Å¸ââ MemêÂ³rias</text>
+          <rect x="470" y="20" width="300" height="160" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+          <text x="620" y="46" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="13" font-weight="600">ê°Å¸ââ MemêÂ³rias</text>
           <g font-family="Inter,sans-serif" font-size="11" fill="#bae6fd">
             <text x="490" y="76">ê¢â¬Â¢ Paula prefere reuniêÂµes êÂ s terêÂ§as</text>
             <text x="490" y="100">ê¢â¬Â¢ Acme pediu desconto em setembro</text>
@@ -333,7 +361,7 @@
           <text x="620" y="162" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">fatos lembrados êÂ· cresce todo dia</text>
           <rect x="320" y="200" width="160" height="38" rx="12" fill="#111827" stroke="#9ca3af"/>
           <text x="400" y="224" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">ê°Å¸Â§Â  agente pensa</text>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path d="M180,182 C 200,215 260,220 316,219" marker-end="url(#m13e-arrow)"/>
             <path d="M620,182 C 600,215 540,220 484,219" marker-end="url(#m13e-arrow)"/>
           </g>
@@ -387,10 +415,10 @@
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m13f-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect x="30" y="180" width="160" height="44" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="110" y="200" fill="#bae6fd">volta 1</text><text x="110" y="215" fill="#7dd3fc">lêÂª AGENTS.md</text>
-            <rect x="190" y="140" width="160" height="84" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="270" y="162" fill="#bae6fd">volta 2</text><text x="270" y="177" fill="#7dd3fc" font-family="ui-monospace,monospace">abre estoque.csv</text>
-            <rect x="350" y="100" width="160" height="124" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="430" y="122" fill="#bae6fd">volta 3</text><text x="430" y="137" fill="#7dd3fc">filtra &lt; 10 e ordena</text>
-            <rect x="510" y="60" width="160" height="164" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="590" y="82" fill="#bae6fd">volta 4</text><text x="590" y="97" fill="#7dd3fc">confere a contagem</text>
+            <rect x="30" y="180" width="160" height="44" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="110" y="200" fill="#bae6fd">volta 1</text><text x="110" y="215" fill="#7dd3fc">lêÂª AGENTS.md</text>
+            <rect x="190" y="140" width="160" height="84" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="270" y="162" fill="#bae6fd">volta 2</text><text x="270" y="177" fill="#7dd3fc" font-family="ui-monospace,monospace">abre estoque.csv</text>
+            <rect x="350" y="100" width="160" height="124" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="430" y="122" fill="#bae6fd">volta 3</text><text x="430" y="137" fill="#7dd3fc">filtra &lt; 10 e ordena</text>
+            <rect x="510" y="60" width="160" height="164" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="590" y="82" fill="#bae6fd">volta 4</text><text x="590" y="97" fill="#7dd3fc">confere a contagem</text>
           </g>
           <g filter="url(#m13f-glow)"><rect x="680" y="14" width="100" height="50" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
           <text x="730" y="36" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">ê°Å¸âÂ¬ resposta</text>

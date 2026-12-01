@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Modelos: forêÂ§a e custo -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -58,15 +86,15 @@
           <defs>
             <pattern id="m31a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m31a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m31a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m31a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m31a-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
-            <rect x="60" y="30" width="180" height="100" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="150" y="70" font-size="30">ê°Å¸âºÂµ</text><text x="150" y="98" fill="#bae6fd" font-size="12">leve e rêÂ¡pido</text><text x="150" y="116" fill="#7dd3fc" font-size="11">gasta pouco</text>
+            <rect x="60" y="30" width="180" height="100" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="150" y="70" font-size="30">ê°Å¸âºÂµ</text><text x="150" y="98" fill="#bae6fd" font-size="12">leve e rêÂ¡pido</text><text x="150" y="116" fill="#7dd3fc" font-size="11">gasta pouco</text>
             <rect x="310" y="30" width="180" height="100" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="400" y="70" font-size="30">ê°Å¸âºÂ»</text><text x="400" y="98" fill="#e9d5ff" font-size="12">dia a dia</text><text x="400" y="116" fill="#d8b4fe" font-size="11">equilêÂ­brio</text>
             <g filter="url(#m31a-glow)"><rect x="560" y="30" width="180" height="100" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g><text x="650" y="70" font-size="30">ê°Å¸Å¡âº</text><text x="650" y="98" fill="#e9d5ff" font-size="12">mais forte</text><text x="650" y="116" fill="#d8b4fe" font-size="11">gasta mais</text>
           </g>
-          <line x1="80" y1="175" x2="720" y2="175" stroke="#38bdf8" stroke-width="3" marker-end="url(#m31a-arrow)"/>
+          <line x1="80" y1="175" x2="720" y2="175" stroke="#697B93" stroke-width="3" marker-end="url(#m31a-arrow)"/>
           <g font-family="Inter,sans-serif" font-size="12"><text x="80" y="200" fill="#7dd3fc">menos forêÂ§a êÂ· menos cota</text><text x="720" y="200" text-anchor="end" fill="#d8b4fe">mais forêÂ§a êÂ· mais cota</text></g>
           <g fill="#c084fc"><circle cx="150" cy="175" r="6"/><circle cx="400" cy="175" r="8"/><circle cx="650" cy="175" r="10"/></g>
         </svg>
@@ -118,10 +146,10 @@
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m31b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11">
-            <rect x="40" y="20" width="220" height="160" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect x="40" y="20" width="220" height="160" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="150" y="48" text-anchor="middle" fill="#bae6fd" font-weight="600" font-size="14">GPT-6-Luna</text>
-            <text x="60" y="80" fill="#7dd3fc">forêÂ§a</text><rect x="110" y="70" width="130" height="12" rx="6" fill="#111827"/><rect x="110" y="70" width="45" height="12" rx="6" fill="#38bdf8"/>
-            <text x="60" y="112" fill="#7dd3fc">consumo</text><rect x="110" y="102" width="130" height="12" rx="6" fill="#111827"/><rect x="110" y="102" width="30" height="12" rx="6" fill="#38bdf8"/>
+            <text x="60" y="80" fill="#7dd3fc">forêÂ§a</text><rect x="110" y="70" width="130" height="12" rx="6" fill="#111827"/><rect x="110" y="70" width="45" height="12" rx="6" fill="#697B93"/>
+            <text x="60" y="112" fill="#7dd3fc">consumo</text><rect x="110" y="102" width="130" height="12" rx="6" fill="#111827"/><rect x="110" y="102" width="30" height="12" rx="6" fill="#697B93"/>
             <text x="150" y="155" text-anchor="middle" fill="#bae6fd">rêÂ¡pido êÂ· tarefas fêÂ¡ceis</text>
             <rect x="290" y="20" width="220" height="160" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/>
             <text x="400" y="48" text-anchor="middle" fill="#e9d5ff" font-weight="600" font-size="14">GPT-6.1-Sol</text>
@@ -177,27 +205,27 @@
           <defs>
             <pattern id="m31c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m31c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m31c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m31c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m31c-grid)"/>
           <g font-family="ui-monospace,monospace" font-size="13" text-anchor="middle">
             <rect x="110" y="20" width="70" height="32" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="145" y="41" fill="#e9d5ff">FaêÂ§a</text>
-            <rect x="184" y="20" width="56" height="32" rx="6" fill="#0b1f2e" stroke="#38bdf8"/><text x="212" y="41" fill="#bae6fd"> uma</text>
+            <rect x="184" y="20" width="56" height="32" rx="6" fill="#0b1f2e" stroke="#697B93"/><text x="212" y="41" fill="#bae6fd"> uma</text>
             <rect x="244" y="20" width="70" height="32" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="279" y="41" fill="#e9d5ff"> prop</text>
-            <rect x="318" y="20" width="56" height="32" rx="6" fill="#0b1f2e" stroke="#38bdf8"/><text x="346" y="41" fill="#bae6fd">osta</text>
+            <rect x="318" y="20" width="56" height="32" rx="6" fill="#0b1f2e" stroke="#697B93"/><text x="346" y="41" fill="#bae6fd">osta</text>
             <rect x="378" y="20" width="56" height="32" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="406" y="41" fill="#e9d5ff"> de</text>
-            <rect x="438" y="20" width="70" height="32" rx="6" fill="#0b1f2e" stroke="#38bdf8"/><text x="473" y="41" fill="#bae6fd"> trei</text>
+            <rect x="438" y="20" width="70" height="32" rx="6" fill="#0b1f2e" stroke="#697B93"/><text x="473" y="41" fill="#bae6fd"> trei</text>
             <rect x="512" y="20" width="70" height="32" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="547" y="41" fill="#e9d5ff">namen</text>
-            <rect x="586" y="20" width="40" height="32" rx="6" fill="#0b1f2e" stroke="#38bdf8"/><text x="606" y="41" fill="#bae6fd">to</text>
+            <rect x="586" y="20" width="40" height="32" rx="6" fill="#0b1f2e" stroke="#697B93"/><text x="606" y="41" fill="#bae6fd">to</text>
             <rect x="630" y="20" width="36" height="32" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="648" y="41" fill="#e9d5ff">.</text>
           </g>
           <text x="400" y="74" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">9 tokens (a divisêÂ£o real varia; serve para dar a ideia)</text>
           <g font-family="Inter,sans-serif" font-size="11">
-            <rect x="30" y="110" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8"/><text x="105" y="130" text-anchor="middle" fill="#bae6fd">seu pedido</text>
-            <rect x="30" y="150" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8"/><text x="105" y="170" text-anchor="middle" fill="#bae6fd">AGENTS.md</text>
-            <rect x="30" y="190" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8"/><text x="105" y="210" text-anchor="middle" fill="#bae6fd">PDF de 20 pêÂ¡ginas</text>
+            <rect x="30" y="110" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#697B93"/><text x="105" y="130" text-anchor="middle" fill="#bae6fd">seu pedido</text>
+            <rect x="30" y="150" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#697B93"/><text x="105" y="170" text-anchor="middle" fill="#bae6fd">AGENTS.md</text>
+            <rect x="30" y="190" width="150" height="30" rx="8" fill="#0b1f2e" stroke="#697B93"/><text x="105" y="210" text-anchor="middle" fill="#bae6fd">PDF de 20 pêÂ¡ginas</text>
           </g>
-          <path d="M182,125 L300,155 M182,165 L300,165 M182,205 L300,175" stroke="#38bdf8" stroke-width="2" fill="none"/>
+          <path d="M182,125 L300,155 M182,165 L300,165 M182,205 L300,175" stroke="#697B93" stroke-width="2" fill="none"/>
           <text x="240" y="240" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12">ENTRADA</text>
           <g filter="url(#m31c-glow)"><rect x="305" y="125" width="170" height="80" rx="16" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g>
           <text x="390" y="160" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-weight="600" font-size="14">ê°Å¸Â§Â  modelo</text>
@@ -245,10 +273,10 @@
           <g font-family="Inter,sans-serif" text-anchor="middle"><text x="200" y="205" fill="#d8b4fe" font-size="13">40% da cota usada</text><text x="200" y="228" fill="#9ca3af" font-size="11">renova toda semana êÂ· plano mensal</text></g>
           <line x1="400" y1="40" x2="400" y2="230" stroke="#374151" stroke-width="2" stroke-dasharray="4 6"/>
           <text x="600" y="30" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="14">API (programas)</text>
-          <rect x="470" y="50" width="260" height="140" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="470" y="50" width="260" height="140" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <g font-family="ui-monospace,monospace" font-size="13">
-            <text x="490" y="85" fill="#7dd3fc">entrada</text><rect x="590" y="70" width="120" height="24" rx="5" fill="#111827" stroke="#38bdf8"/><text x="650" y="87" text-anchor="middle" fill="#bae6fd">ê¢âÂ®ê¢âÂ®ê¢âÂ¯ê¢âÂ¯ê¢âÂ¯</text>
-            <text x="490" y="125" fill="#7dd3fc">saêÂ­da</text><rect x="590" y="110" width="120" height="24" rx="5" fill="#111827" stroke="#38bdf8"/><text x="650" y="127" text-anchor="middle" fill="#bae6fd">ê¢âÂ®ê¢âÂ®ê¢âÂ®ê¢âÂ®ê¢âÂ¯</text>
+            <text x="490" y="85" fill="#7dd3fc">entrada</text><rect x="590" y="70" width="120" height="24" rx="5" fill="#111827" stroke="#697B93"/><text x="650" y="87" text-anchor="middle" fill="#bae6fd">ê¢âÂ®ê¢âÂ®ê¢âÂ¯ê¢âÂ¯ê¢âÂ¯</text>
+            <text x="490" y="125" fill="#7dd3fc">saêÂ­da</text><rect x="590" y="110" width="120" height="24" rx="5" fill="#111827" stroke="#697B93"/><text x="650" y="127" text-anchor="middle" fill="#bae6fd">ê¢âÂ®ê¢âÂ®ê¢âÂ®ê¢âÂ®ê¢âÂ¯</text>
           </g>
           <text x="600" y="170" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">cobra por milhêÂ£o de tokens</text>
           <text x="600" y="215" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">bom para automaêÂ§êÂ£o êÂ· caro para uso pessoal</text>
@@ -305,19 +333,19 @@
             <filter id="m31e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m31e-grid)"/>
-          <rect x="40" y="15" width="720" height="240" rx="14" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="40" y="15" width="720" height="240" rx="14" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
           <rect x="40" y="15" width="150" height="240" rx="14" fill="#0b1f2e"/>
           <g font-family="Inter,sans-serif" font-size="11"><text x="115" y="42" text-anchor="middle" fill="#bae6fd" font-weight="600">Projetos</text>
             <rect x="52" y="56" width="126" height="26" rx="6" fill="#1e1233" stroke="#c084fc"/><text x="115" y="74" text-anchor="middle" fill="#e9d5ff">paula-escritorio</text>
             <text x="115" y="104" text-anchor="middle" fill="#6b7280">loja-rui</text></g>
           <g font-family="Inter,sans-serif" font-size="11">
             <rect x="215" y="35" width="420" height="40" rx="10" fill="#1e1233" stroke="#c084fc"/><text x="230" y="52" fill="#d8b4fe" font-size="10">GPT-6-Astra</text><text x="230" y="67" fill="#e9d5ff">Estrutura do treinamento em 4 mêÂ³dulosê¢â¬Â¦</text>
-            <rect x="215" y="85" width="420" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8"/><text x="230" y="102" fill="#7dd3fc" font-size="10">GPT-6-Luna</text><text x="230" y="117" fill="#bae6fd">Rascunho dos 3 e-mails de conviteê¢â¬Â¦</text>
-            <rect x="215" y="200" width="420" height="34" rx="10" fill="#111827" stroke="#38bdf8"/><text x="230" y="221" fill="#7dd3fc">mensagemê¢â¬Â¦</text>
+            <rect x="215" y="85" width="420" height="40" rx="10" fill="#0b1f2e" stroke="#697B93"/><text x="230" y="102" fill="#7dd3fc" font-size="10">GPT-6-Luna</text><text x="230" y="117" fill="#bae6fd">Rascunho dos 3 e-mails de conviteê¢â¬Â¦</text>
+            <rect x="215" y="200" width="420" height="34" rx="10" fill="#111827" stroke="#697B93"/><text x="230" y="221" fill="#7dd3fc">mensagemê¢â¬Â¦</text>
           </g>
           <g filter="url(#m31e-glow)"><rect x="560" y="105" width="185" height="90" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
           <g font-family="Inter,sans-serif" font-size="11"><text x="575" y="127" fill="#d8b4fe">GPT-6-Astra</text><text x="575" y="148" fill="#d8b4fe">GPT-6.1-Sol</text>
-            <rect x="568" y="157" width="170" height="24" rx="6" fill="#38bdf8" opacity="0.25"/><text x="575" y="174" fill="#bae6fd" font-weight="600">ê¢Åâ GPT-6-Luna</text></g>
+            <rect x="568" y="157" width="170" height="24" rx="6" fill="#697B93" opacity="0.25"/><text x="575" y="174" fill="#bae6fd" font-weight="600">ê¢Åâ GPT-6-Luna</text></g>
           <path d="M650,197 L650,215" stroke="#c084fc" stroke-width="2"/><text x="700" y="228" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10">seletor de modelo</text>
         </svg>
       </div>
@@ -376,7 +404,7 @@ codex -m gpt-6-luna</pre>
             <rect x="30" y="105" width="120" height="44" rx="12" fill="#111827" stroke="#9ca3af" stroke-width="2"/><text x="90" y="132" fill="#e5e7eb">ê°Å¸ââ¹ tarefa</text>
             <polygon points="270,82 360,127 270,172 180,127" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="270" y="124" fill="#e9d5ff" font-size="11">curta e</text><text x="270" y="139" fill="#e9d5ff" font-size="11">repetitiva?</text>
             <polygon points="490,132 580,177 490,222 400,177" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="490" y="174" fill="#e9d5ff" font-size="11">difêÂ­cil, longa</text><text x="490" y="189" fill="#e9d5ff" font-size="11">ou jêÂ¡ falhou?</text>
-            <rect x="420" y="25" width="150" height="44" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="495" y="52" fill="#bae6fd">GPT-6-Luna</text>
+            <rect x="420" y="25" width="150" height="44" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="495" y="52" fill="#bae6fd">GPT-6-Luna</text>
             <g filter="url(#m31f-glow)"><rect x="640" y="110" width="140" height="44" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g><text x="710" y="137" fill="#e9d5ff">GPT-6-Astra</text>
             <rect x="640" y="200" width="140" height="44" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="710" y="227" fill="#e9d5ff">GPT-6.1-Sol ê¢Ëâ¦</text>
           </g>

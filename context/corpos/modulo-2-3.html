@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: A pasta .codex: configuraêÂ§êÂµes -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -59,7 +87,7 @@
           <defs>
             <pattern id="m23a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m23a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m23a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m23a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m23a-grid)"/>
           <rect x="40" y="25" width="310" height="200" rx="14" fill="#111827" stroke="#6b7280" stroke-width="2"/>
@@ -72,13 +100,13 @@
             <text x="85" y="169">ê°Å¸âÂ propostas/</text>
             <text x="85" y="196">ê°Å¸âÂ linkedin/</text>
           </g>
-          <line class="wf-flow" x1="358" y1="125" x2="432" y2="125" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m23a-arrow)"/>
+          <line class="wf-flow" x1="358" y1="125" x2="432" y2="125" stroke="#697B93" stroke-width="2.5" marker-end="url(#m23a-arrow)"/>
           <rect x="440" y="25" width="320" height="200" rx="14" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/>
           <text x="460" y="52" fill="#bfdbfe" font-family="Inter,sans-serif" font-weight="600" font-size="12">ocultos: ligado</text>
           <path d="M705,46 q15,-12 30,0 q-15,12 -30,0 z" fill="none" stroke="#60a5fa" stroke-width="1.6"/><circle cx="720" cy="46" r="4" fill="#60a5fa"/>
           <g font-family="ui-monospace,monospace" font-size="12" fill="#bfdbfe">
             <text x="460" y="88">ê°Å¸âÂ paula-escritorio/</text>
-            <g filter="url(#m23a-glow)"><rect x="478" y="96" width="140" height="26" rx="6" fill="#1e3a8a" stroke="#38bdf8" opacity="0.85"/></g>
+            <g filter="url(#m23a-glow)"><rect x="478" y="96" width="140" height="26" rx="6" fill="#1e3a8a" stroke="#697B93" opacity="0.85"/></g>
             <text x="485" y="114" fill="#bae6fd" opacity="0.9">ê¢Å¡â¢ê¯Â¸Â .codex/</text>
             <text x="485" y="142">ê°Å¸âÅ AGENTS.md</text>
             <text x="485" y="169">ê°Å¸âÂ clientes/</text>
@@ -130,7 +158,7 @@
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <rect x="110" y="145" width="180" height="100" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="2"/>
             <text x="200" y="172" fill="#e5e7eb" font-size="12">ê°Å¸âÂ paula-escritorio</text>
-            <rect class="wf-a" x="140" y="188" width="120" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="140" y="188" width="120" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="200" y="206" fill="#bae6fd" font-family="ui-monospace,monospace" font-size="11">.codex/</text>
             <text x="200" y="221" fill="#7dd3fc" font-size="9">sêÂ³ deste projeto</text>
             <rect x="310" y="145" width="180" height="100" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="2"/>
@@ -188,7 +216,7 @@
         <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Arquivo config.toml aberto num editor, com duas linhas: model igual a gpt-6-astra e model_reasoning_effort igual a medium. Etiquetas apontam para cada parte: êÂ  esquerda a chave, o nome da preferêÂªncia; no meio o sinal de igual; êÂ  direita o valor, entre aspas, que êÂ© o que vocêÂª escolheu.">
           <defs>
             <pattern id="m23c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
-            <marker id="m23c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m23c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m23c-grid)"/>
           <rect x="120" y="60" width="560" height="120" rx="12" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/>
@@ -203,7 +231,7 @@
             <text x="200" y="245" text-anchor="middle" fill="#93c5fd">chave: o nome da preferêÂªncia</text>
             <path d="M375,30 L375,105" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#m23c-arrow)"/>
             <text x="375" y="22" text-anchor="middle" fill="#9ca3af">sinal de igual</text>
-            <path d="M560,232 L520,170" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#m23c-arrow)"/>
+            <path d="M560,232 L520,170" stroke="#697B93" stroke-width="1.6" marker-end="url(#m23c-arrow)"/>
             <text x="590" y="245" text-anchor="middle" fill="#7dd3fc">valor: o que vocêÂª escolheu</text>
           </g>
         </svg>
@@ -259,8 +287,8 @@ model_reasoning_effort = "medium"</pre>
             <rect x="220" y="216" width="360" height="30" rx="6" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="236" y="236" fill="#fca5a5">ê°Å¸ââ login (auth.json)</text>
           </g>
           <g font-family="Inter,sans-serif" font-size="11">
-            <line x1="620" y1="73" x2="660" y2="73" stroke="#38bdf8" stroke-width="1.6"/><text x="665" y="77" fill="#7dd3fc">vocêÂª ajusta</text>
-            <line x1="620" y1="153" x2="660" y2="153" stroke="#38bdf8" stroke-width="1.6"/><text x="665" y="150" fill="#7dd3fc">o Codex</text><text x="665" y="164" fill="#7dd3fc">cuida</text>
+            <line x1="620" y1="73" x2="660" y2="73" stroke="#697B93" stroke-width="1.6"/><text x="665" y="77" fill="#7dd3fc">vocêÂª ajusta</text>
+            <line x1="620" y1="153" x2="660" y2="153" stroke="#697B93" stroke-width="1.6"/><text x="665" y="150" fill="#7dd3fc">o Codex</text><text x="665" y="164" fill="#7dd3fc">cuida</text>
             <line x1="620" y1="231" x2="660" y2="231" stroke="#f87171" stroke-width="1.6"/><text x="665" y="228" fill="#fca5a5">nunca</text><text x="665" y="242" fill="#fca5a5">compartilhe</text>
             <text x="100" y="140" text-anchor="middle" fill="#9ca3af">vale para</text><text x="100" y="156" text-anchor="middle" fill="#9ca3af">todos os projetos</text>
           </g>
@@ -303,20 +331,20 @@ model_reasoning_effort = "medium"</pre>
           <defs>
             <pattern id="m23e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m23e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m23e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m23e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m23e-grid)"/>
           <ellipse cx="400" cy="120" rx="250" ry="85" fill="none" stroke="#60a5fa" stroke-width="1.6" stroke-dasharray="5 6" opacity="0.7"/>
           <g filter="url(#m23e-glow)"><rect x="335" y="98" width="130" height="44" rx="10" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/></g>
           <text x="400" y="125" text-anchor="middle" fill="#bfdbfe" font-family="ui-monospace,monospace" font-size="12">config.toml</text>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect x="320" y="14" width="160" height="40" rx="10" fill="#111827" stroke="#38bdf8"/><text x="400" y="38" fill="#bae6fd">1 êÂ· vocêÂª pede</text>
-            <rect x="585" y="70" width="180" height="40" rx="10" fill="#111827" stroke="#38bdf8"/><text x="675" y="94" fill="#bae6fd">2 êÂ· consulta a documentaêÂ§êÂ£o</text>
-            <rect x="545" y="170" width="180" height="40" rx="10" fill="#111827" stroke="#38bdf8"/><text x="635" y="194" fill="#bae6fd">3 êÂ· "projeto ou global?"</text>
-            <rect x="75" y="170" width="180" height="40" rx="10" fill="#111827" stroke="#38bdf8"/><text x="165" y="194" fill="#bae6fd">4 êÂ· mostra o que muda</text>
+            <rect x="320" y="14" width="160" height="40" rx="10" fill="#111827" stroke="#697B93"/><text x="400" y="38" fill="#bae6fd">1 êÂ· vocêÂª pede</text>
+            <rect x="585" y="70" width="180" height="40" rx="10" fill="#111827" stroke="#697B93"/><text x="675" y="94" fill="#bae6fd">2 êÂ· consulta a documentaêÂ§êÂ£o</text>
+            <rect x="545" y="170" width="180" height="40" rx="10" fill="#111827" stroke="#697B93"/><text x="635" y="194" fill="#bae6fd">3 êÂ· "projeto ou global?"</text>
+            <rect x="75" y="170" width="180" height="40" rx="10" fill="#111827" stroke="#697B93"/><text x="165" y="194" fill="#bae6fd">4 êÂ· mostra o que muda</text>
             <rect x="35" y="70" width="180" height="40" rx="10" fill="#0b1f2e" stroke="#60a5fa" stroke-width="2"/><text x="125" y="94" fill="#bfdbfe">5 êÂ· vocêÂª aprova, ele grava</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path class="wf-flow" d="M482,36 C 560,40 620,50 650,68" marker-end="url(#m23e-arrow)"/>
             <path class="wf-flow" d="M680,112 C 680,140 670,155 655,168" marker-end="url(#m23e-arrow)"/>
             <path class="wf-flow" d="M543,192 C 450,215 350,215 258,192" marker-end="url(#m23e-arrow)"/>

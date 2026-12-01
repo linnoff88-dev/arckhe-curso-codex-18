@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 1 êÂ· Fundamentos -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -28,22 +56,22 @@
           <defs>
             <pattern id="t1a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#34d399" opacity="0.12"/></pattern>
             <filter id="t1a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t1a-seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="t1a-seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t1a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="10">
             <g filter="url(#t1a-glow)"><path d="M20 70 h22 l6 8 h34 v52 h-62 z" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
             <text x="51" y="108" text-anchor="middle" fill="#a7f3d0">projeto</text>
             <text x="51" y="150" text-anchor="middle" fill="#34d399" font-weight="600">1 êÂ· pasta</text>
-            <line x1="88" y1="104" x2="112" y2="104" stroke="#38bdf8" stroke-width="2" marker-end="url(#t1a-seta)"/>
+            <line x1="88" y1="104" x2="112" y2="104" stroke="#697B93" stroke-width="2" marker-end="url(#t1a-seta)"/>
             <rect x="116" y="70" width="58" height="66" rx="5" fill="#0e2018" stroke="#34d399" stroke-width="1.8"/>
             <line x1="126" y1="86" x2="164" y2="86" stroke="#34d399" stroke-width="2"/><line x1="126" y1="98" x2="158" y2="98" stroke="#a7f3d0" stroke-width="1.2"/><line x1="126" y1="108" x2="162" y2="108" stroke="#a7f3d0" stroke-width="1.2"/><line x1="126" y1="118" x2="152" y2="118" stroke="#a7f3d0" stroke-width="1.2"/>
             <text x="145" y="150" text-anchor="middle" fill="#34d399" font-weight="600">2 êÂ· AGENTS.md</text>
-            <line x1="178" y1="104" x2="200" y2="104" stroke="#38bdf8" stroke-width="2" marker-end="url(#t1a-seta)"/>
-            <circle cx="240" cy="104" r="32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4" filter="url(#t1a-glow)"/>
+            <line x1="178" y1="104" x2="200" y2="104" stroke="#697B93" stroke-width="2" marker-end="url(#t1a-seta)"/>
+            <circle cx="240" cy="104" r="32" fill="none" stroke="#697B93" stroke-width="2" stroke-dasharray="6 4" filter="url(#t1a-glow)"/>
             <text x="240" y="92" text-anchor="middle" fill="#bae6fd">pensa</text><text x="240" y="107" text-anchor="middle" fill="#bae6fd">age</text><text x="240" y="122" text-anchor="middle" fill="#bae6fd">responde</text>
             <text x="240" y="150" text-anchor="middle" fill="#34d399" font-weight="600">3 êÂ· ciclo</text>
-            <line x1="276" y1="104" x2="296" y2="104" stroke="#38bdf8" stroke-width="2" marker-end="url(#t1a-seta)"/>
+            <line x1="276" y1="104" x2="296" y2="104" stroke="#697B93" stroke-width="2" marker-end="url(#t1a-seta)"/>
             <path d="M300 136 h14 v-12 h14 v-12 h14 v-12 h14" fill="none" stroke="#34d399" stroke-width="2"/>
             <line x1="356" y1="100" x2="356" y2="62" stroke="#34d399" stroke-width="2"/>
             <path d="M356 62 l18 7 l-18 7 z" fill="#34d399" filter="url(#t1a-glow)"/>

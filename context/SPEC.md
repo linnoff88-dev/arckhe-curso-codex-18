@@ -61,7 +61,7 @@ O Codex deixa de ser "um chat" quando vocêÂª dêÂ¡ a ele **uma pasta (p
 
 ## IlustraêÂ§êÂ£o (pedido do usuêÂ¡rio)
 
-- **Todo têÂ³pico tem ê¢â°Â¥1 ilustraêÂ§êÂ£o SVG inline** (6 têÂ³picos = ê¢â°Â¥6 SVGs por mêÂ³dulo), no estilo de `SVG-FUTURISTA.md`: cor da trilha + ciano `#38bdf8`, grid, glow, `role="img"` + `aria-label` que descreve, `class="w-full h-auto"`, seguido de `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> ê¢â¬Â¦</p>`.
+- **Todo têÂ³pico tem ê¢â°Â¥1 ilustraêÂ§êÂ£o SVG inline** (6 têÂ³picos = ê¢â°Â¥6 SVGs por mêÂ³dulo), no estilo de `SVG-FUTURISTA.md`: cor da trilha + ciano `#697B93`, grid, glow, `role="img"` + `aria-label` que descreve, `class="w-full h-auto"`, seguido de `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> ê¢â¬Â¦</p>`.
 - IDs de `<pattern>/<filter>/<marker>` êÂºnicos na pêÂ¡gina: prefixo `m<T><M><letra>-` (ex.: `m31a-grid`, `m31b-glow`).
 - Variar o tipo de desenho: ciclo, fluxo, comparaêÂ§êÂ£o lado a lado, pasta/êÂ¡rvore de arquivos, mock de tela do app (janela com barra lateral e caixa de mensagem), escada, fan-out, linha do tempo, painel de controle (sliders), etc. Nada de desenho repetido.
 - AlêÂ©m dos SVGs, cada mêÂ³dulo tem uma imagem de abertura em `curso/trilhaN/assets/img/modulo-N-M.png` (gerada êÂ  parte pelo orquestrador; o autor sêÂ³ coloca a tag, ver abaixo).

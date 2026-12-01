@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: /goal: um objetivo atêÂ© o fim -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -59,21 +87,21 @@
           <defs>
             <pattern id="m14a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m14a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m14a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m14a-grid)"/>
           <text x="30" y="30" fill="#fca5a5" font-family="Inter,sans-serif" font-size="13" font-weight="600">Pedido comum</text>
-          <line x1="60" y1="70" x2="330" y2="70" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m14a-arrow)"/>
-          <circle cx="60" cy="70" r="9" fill="#38bdf8"/>
+          <line x1="60" y1="70" x2="330" y2="70" stroke="#697B93" stroke-width="2.5" marker-end="url(#m14a-arrow)"/>
+          <circle cx="60" cy="70" r="9" fill="#697B93"/>
           <rect x="345" y="50" width="22" height="40" rx="4" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/>
           <text x="410" y="78" fill="#fca5a5" font-family="Inter,sans-serif" font-size="22">?</text>
           <text x="440" y="76" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">para e espera vocêÂª</text>
           <line x1="20" y1="125" x2="780" y2="125" stroke="#374151" stroke-width="1.5" stroke-dasharray="4 6"/>
           <text x="30" y="155" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600">Com /goal</text>
-          <circle cx="60" cy="200" r="9" fill="#38bdf8"/>
-          <line x1="60" y1="200" x2="320" y2="200" stroke="#38bdf8" stroke-width="2.5"/>
+          <circle cx="60" cy="200" r="9" fill="#697B93"/>
+          <line x1="60" y1="200" x2="320" y2="200" stroke="#697B93" stroke-width="2.5"/>
           <rect x="345" y="180" width="22" height="40" rx="4" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/>
-          <path class="wf-flow" d="M320,200 C 330,160 380,155 400,170 C 420,185 430,200 460,200 L 640,200" stroke="#38bdf8" stroke-width="2.5" fill="none" marker-end="url(#m14a-arrow)"/>
+          <path class="wf-flow" d="M320,200 C 330,160 380,155 400,170 C 420,185 430,200 460,200 L 640,200" stroke="#697B93" stroke-width="2.5" fill="none" marker-end="url(#m14a-arrow)"/>
           <text x="380" y="150" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">outro caminho</text>
           <line x1="680" y1="235" x2="680" y2="165" stroke="#9ca3af" stroke-width="3"/>
           <g filter="url(#m14a-glow)"><path d="M680,165 L730,180 L680,195 Z" fill="#34d399"/></g>
@@ -169,8 +197,8 @@
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Uma rêÂ©gua horizontal que vai de subjetivo, êÂ  esquerda, em vermelho, atêÂ© verificêÂ¡vel, êÂ  direita, em verde. TrêÂªs marcas sobre a rêÂ©gua: atêÂ© ficar satisfeito, perto do subjetivo; mais convidativo, com trêÂªs critêÂ©rios, no meio; e 18 cartêÂµes conferidos em captura de tela, no verificêÂ¡vel. Uma seta mostra que acrescentar critêÂ©rios empurra o objetivo para a direita.">
           <defs>
             <pattern id="m14c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <linearGradient id="m14c-scale" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f87171"/><stop offset="0.5" stop-color="#fbbf24"/><stop offset="1" stop-color="#34d399"/></linearGradient>
-            <marker id="m14c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <linearGradient id="m14c-scale" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f87171"/><stop offset="0.5" stop-color="#AA85B1"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+            <marker id="m14c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m14c-grid)"/>
           <rect x="60" y="100" width="680" height="16" rx="8" fill="url(#m14c-scale)" opacity="0.85"/>
@@ -180,11 +208,11 @@
             <line x1="130" y1="92" x2="130" y2="124" stroke="#e5e7eb" stroke-width="2"/>
             <rect x="40" y="40" width="180" height="40" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="130" y="64" fill="#fca5a5">"atêÂ© ficar satisfeito"</text>
             <line x1="400" y1="92" x2="400" y2="124" stroke="#e5e7eb" stroke-width="2"/>
-            <rect x="290" y="40" width="220" height="40" rx="10" fill="#2a2410" stroke="#fbbf24"/><text x="400" y="58" fill="#fde68a">"mais convidativo" +</text><text x="400" y="73" fill="#fde68a">3 critêÂ©rios escritos</text>
+            <rect x="290" y="40" width="220" height="40" rx="10" fill="#2a2410" stroke="#AA85B1"/><text x="400" y="58" fill="#AA85B1">"mais convidativo" +</text><text x="400" y="73" fill="#AA85B1">3 critêÂ©rios escritos</text>
             <line x1="670" y1="92" x2="670" y2="124" stroke="#e5e7eb" stroke-width="2"/>
             <rect x="580" y="40" width="180" height="40" rx="10" fill="#0e2018" stroke="#34d399"/><text x="670" y="58" fill="#a7f3d0">18 cartêÂµes conferidos</text><text x="670" y="73" fill="#a7f3d0">em captura de tela</text>
           </g>
-          <path d="M160,185 L 620,185" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m14c-arrow)"/>
+          <path d="M160,185 L 620,185" stroke="#697B93" stroke-width="2.5" marker-end="url(#m14c-arrow)"/>
           <text x="390" y="210" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12">cada critêÂ©rio escrito empurra o objetivo para a direita</text>
         </svg>
       </div>
@@ -244,7 +272,7 @@
           <defs>
             <pattern id="m14d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m14d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m14d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m14d-arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m14d-grid)"/>
@@ -252,11 +280,11 @@
           <text x="260" y="117" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="11">critêÂ©rio de pronto</text>
           <text x="260" y="134" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">10 ideias diferentes</text>
           <g font-family="Inter,sans-serif" font-size="13" text-anchor="middle">
-            <rect x="190" y="15" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="260" y="42" fill="#bae6fd">1. tentar</text>
-            <rect x="370" y="98" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="440" y="125" fill="#bae6fd">2. conferir</text>
-            <rect x="190" y="180" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="260" y="207" fill="#bae6fd">3. ajustar</text>
+            <rect x="190" y="15" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="260" y="42" fill="#bae6fd">1. tentar</text>
+            <rect x="370" y="98" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="440" y="125" fill="#bae6fd">2. conferir</text>
+            <rect x="190" y="180" width="140" height="44" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="260" y="207" fill="#bae6fd">3. ajustar</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path class="wf-flow" d="M332,40 C 400,45 430,70 438,94" marker-end="url(#m14d-arrow)"/>
             <path class="wf-flow" d="M438,144 C 430,175 400,198 334,202" marker-end="url(#m14d-arrow)"/>
             <path class="wf-flow" d="M188,202 C 120,190 110,60 186,40" marker-end="url(#m14d-arrow)"/>
@@ -296,9 +324,9 @@
           <rect x="0" y="0" width="800" height="250" fill="url(#m14e-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <rect x="30" y="195" width="130" height="40" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="95" y="213" fill="#a7f3d0">vocêÂª: critêÂ©rio</text><text x="95" y="227" fill="#a7f3d0">e limites</text>
-            <rect x="160" y="160" width="130" height="75" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="225" y="182" fill="#bae6fd">agente</text>
-            <rect x="290" y="125" width="130" height="110" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="355" y="147" fill="#bae6fd">agente</text>
-            <rect x="420" y="90" width="130" height="145" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="485" y="112" fill="#bae6fd">agente</text>
+            <rect x="160" y="160" width="130" height="75" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="225" y="182" fill="#bae6fd">agente</text>
+            <rect x="290" y="125" width="130" height="110" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="355" y="147" fill="#bae6fd">agente</text>
+            <rect x="420" y="90" width="130" height="145" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="485" y="112" fill="#bae6fd">agente</text>
             <rect x="550" y="55" width="130" height="180" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="615" y="75" fill="#a7f3d0">vocêÂª: confere</text>
           </g>
           <line x1="720" y1="55" x2="720" y2="5" stroke="#9ca3af" stroke-width="3"/>
@@ -352,20 +380,20 @@
           <defs>
             <pattern id="m14f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m14f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m14f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m14f-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect x="20" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="120" y="54" fill="#bae6fd">1. envolve dinheiro,</text><text x="120" y="70" fill="#bae6fd">apagar ou enviar?</text>
-            <rect x="290" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="390" y="54" fill="#bae6fd">2. o objetivo</text><text x="390" y="70" fill="#bae6fd">êÂ© claro?</text>
-            <rect x="560" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="660" y="54" fill="#bae6fd">3. dêÂ¡ para conferir</text><text x="660" y="70" fill="#bae6fd">o resultado?</text>
+            <rect x="20" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="120" y="54" fill="#bae6fd">1. envolve dinheiro,</text><text x="120" y="70" fill="#bae6fd">apagar ou enviar?</text>
+            <rect x="290" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="390" y="54" fill="#bae6fd">2. o objetivo</text><text x="390" y="70" fill="#bae6fd">êÂ© claro?</text>
+            <rect x="560" y="30" width="200" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="660" y="54" fill="#bae6fd">3. dêÂ¡ para conferir</text><text x="660" y="70" fill="#bae6fd">o resultado?</text>
             <rect x="20" y="170" width="200" height="50" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="120" y="200" fill="#fca5a5">pedido passo a passo</text>
-            <rect x="290" y="170" width="200" height="50" rx="12" fill="#2a2410" stroke="#fbbf24" stroke-width="2"/><text x="390" y="200" fill="#fde68a">escreva critêÂ©rios primeiro</text>
+            <rect x="290" y="170" width="200" height="50" rx="12" fill="#2a2410" stroke="#AA85B1" stroke-width="2"/><text x="390" y="200" fill="#AA85B1">escreva critêÂ©rios primeiro</text>
             <rect x="560" y="170" width="200" height="50" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="660" y="200" fill="#fca5a5">pedido passo a passo</text>
-            <text x="135" y="130" fill="#fca5a5">sim</text><text x="405" y="130" fill="#fde68a">nêÂ£o</text><text x="675" y="130" fill="#fca5a5">nêÂ£o</text>
+            <text x="135" y="130" fill="#fca5a5">sim</text><text x="405" y="130" fill="#AA85B1">nêÂ£o</text><text x="675" y="130" fill="#fca5a5">nêÂ£o</text>
             <text x="255" y="50" fill="#6ee7b7">nêÂ£o</text><text x="525" y="50" fill="#6ee7b7">sim</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <line x1="120" y1="88" x2="120" y2="166" marker-end="url(#m14f-arrow)"/>
             <line x1="390" y1="88" x2="390" y2="166" marker-end="url(#m14f-arrow)"/>
             <line x1="660" y1="88" x2="660" y2="166" marker-end="url(#m14f-arrow)"/>

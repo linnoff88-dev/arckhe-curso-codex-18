@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Navegador: o Codex usa sites por vocêÂª -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -57,35 +85,35 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 280" class="w-full h-auto" role="img" aria-label="Janela do aplicativo do Codex dividida em trêÂªs partes. êâ¬ esquerda, a barra lateral com os projetos. No meio, a conversa com o pedido entre no portal do fornecedor e baixe os pedidos. êâ¬ direita, uma aba de navegador mostrando um site, com o cursor do agente clicando no botêÂ£o Exportar.">
           <defs>
-            <pattern id="m41a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="280" fill="url(#m41a-grid)"/>
-          <rect x="30" y="20" width="740" height="240" rx="14" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/>
+          <rect x="30" y="20" width="740" height="240" rx="14" fill="#0b1220" stroke="#AA85B1" stroke-width="2"/>
           <rect x="30" y="20" width="120" height="240" rx="14" fill="#2a1d06"/>
-          <text x="90" y="48" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11" font-weight="600">Projetos</text>
-          <rect x="42" y="62" width="96" height="24" rx="6" fill="#3b2a08" stroke="#fbbf24"/><text x="90" y="79" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="10">loja-rui</text>
+          <text x="90" y="48" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11" font-weight="600">Projetos</text>
+          <rect x="42" y="62" width="96" height="24" rx="6" fill="#3b2a08" stroke="#AA85B1"/><text x="90" y="79" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="10">loja-rui</text>
           <text x="90" y="106" text-anchor="middle" fill="#6b7280" font-family="Inter,sans-serif" font-size="10">paula-escritorio</text>
-          <text x="265" y="48" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11" font-weight="600">Conversa</text>
+          <text x="265" y="48" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11" font-weight="600">Conversa</text>
           <rect x="165" y="62" width="200" height="54" rx="10" fill="#111827" stroke="#6b7280"/>
           <text x="175" y="84" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="10">Entre no portal do fornecedor</text>
           <text x="175" y="102" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="10">e baixe os pedidos da semana.</text>
-          <rect x="165" y="128" width="200" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8"/>
+          <rect x="165" y="128" width="200" height="40" rx="10" fill="#0b1f2e" stroke="#697B93"/>
           <text x="175" y="152" fill="#bae6fd" font-family="Inter,sans-serif" font-size="10">Abrindo o portalê¢â¬Â¦ clicando</text>
-          <rect x="165" y="215" width="200" height="30" rx="8" fill="#111827" stroke="#38bdf8"/><text x="175" y="235" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">mensagemê¢â¬Â¦</text>
-          <rect x="385" y="34" width="370" height="212" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.6"/>
+          <rect x="165" y="215" width="200" height="30" rx="8" fill="#111827" stroke="#697B93"/><text x="175" y="235" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">mensagemê¢â¬Â¦</text>
+          <rect x="385" y="34" width="370" height="212" rx="10" fill="#111827" stroke="#697B93" stroke-width="1.6"/>
           <rect x="385" y="34" width="370" height="28" rx="10" fill="#0b1f2e"/>
-          <circle cx="402" cy="48" r="4" fill="#f87171"/><circle cx="416" cy="48" r="4" fill="#fbbf24"/><circle cx="430" cy="48" r="4" fill="#34d399"/>
+          <circle cx="402" cy="48" r="4" fill="#f87171"/><circle cx="416" cy="48" r="4" fill="#AA85B1"/><circle cx="430" cy="48" r="4" fill="#34d399"/>
           <rect x="445" y="40" width="290" height="16" rx="8" fill="#111827"/><text x="455" y="52" fill="#7dd3fc" font-family="ui-monospace,monospace" font-size="9">portal-do-fornecedor êÂ· pedidos</text>
           <g font-family="Inter,sans-serif" font-size="10" fill="#9ca3af">
             <rect x="405" y="78" width="330" height="20" rx="4" fill="#1f2937"/><text x="415" y="92">Pedido 1041 êÂ· cimento êÂ· 40 sacos</text>
             <rect x="405" y="104" width="330" height="20" rx="4" fill="#1f2937"/><text x="415" y="118">Pedido 1042 êÂ· areia êÂ· 6 mêÂ³</text>
             <rect x="405" y="130" width="330" height="20" rx="4" fill="#1f2937"/><text x="415" y="144">Pedido 1043 êÂ· tijolo êÂ· 2 milheiros</text>
           </g>
-          <g filter="url(#m41a-glow)"><rect x="625" y="185" width="110" height="34" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-          <text x="680" y="207" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11" font-weight="600">Exportar</text>
-          <path class="wf-a" d="M668,198 L668,226 L675,219 L681,232 L686,230 L680,217 L690,217 Z" fill="#38bdf8" stroke="#0b1220" stroke-width="1"/>
-          <circle class="wf-a" cx="668" cy="198" r="14" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+          <g filter="url(#m41a-glow)"><rect x="625" y="185" width="110" height="34" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+          <text x="680" y="207" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11" font-weight="600">Exportar</text>
+          <path class="wf-a" d="M668,198 L668,226 L675,219 L681,232 L686,230 L680,217 L690,217 Z" fill="#697B93" stroke="#0b1220" stroke-width="1"/>
+          <circle class="wf-a" cx="668" cy="198" r="14" fill="none" stroke="#697B93" stroke-width="1.5" opacity="0.7"/>
         </svg>
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o pedido êÂ© escrito na conversa (meio), mas a aêÂ§êÂ£o acontece na aba do navegador (direita). O cursor azul êÂ© o agente, nêÂ£o vocêÂª. Ele lêÂª a lista de pedidos e vai atêÂ© o botêÂ£o certo.</p>
@@ -130,29 +158,29 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Linha do tempo. Segunda-feira: vocêÂª digita usuêÂ¡rio e senha no site. A sessêÂ£o vira uma chave guardada no navegador do Codex. TerêÂ§a, quarta e quinta: o agente usa a mesma chave e entra direto, sem pedir senha de novo.">
           <defs>
-            <pattern id="m41b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m41b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m41b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m41b-grid)"/>
-          <rect x="30" y="40" width="190" height="120" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/>
-          <text x="125" y="64" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="12" font-weight="600">segunda êÂ· vocêÂª</text>
+          <rect x="30" y="40" width="190" height="120" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/>
+          <text x="125" y="64" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="12" font-weight="600">segunda êÂ· vocêÂª</text>
           <rect x="50" y="78" width="150" height="22" rx="5" fill="#111827" stroke="#6b7280"/><text x="60" y="93" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">usuêÂ¡rio: rui@loja</text>
           <rect x="50" y="106" width="150" height="22" rx="5" fill="#111827" stroke="#6b7280"/><text x="60" y="121" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">senha: ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢ê¢â¬Â¢</text>
-          <rect x="85" y="134" width="80" height="18" rx="5" fill="#3b2a08" stroke="#fbbf24"/><text x="125" y="147" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="10">Entrar</text>
-          <line x1="225" y1="100" x2="300" y2="100" stroke="#38bdf8" stroke-width="2" marker-end="url(#m41b-arrow)"/>
-          <g filter="url(#m41b-glow)"><circle cx="350" cy="100" r="40" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
+          <rect x="85" y="134" width="80" height="18" rx="5" fill="#3b2a08" stroke="#AA85B1"/><text x="125" y="147" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="10">Entrar</text>
+          <line x1="225" y1="100" x2="300" y2="100" stroke="#697B93" stroke-width="2" marker-end="url(#m41b-arrow)"/>
+          <g filter="url(#m41b-glow)"><circle cx="350" cy="100" r="40" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/></g>
           <text x="350" y="98" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="22">ê°Å¸ââ</text>
           <text x="350" y="120" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">sessêÂ£o salva</text>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path class="wf-flow" d="M392,90 C 450,60 470,55 520,55" marker-end="url(#m41b-arrow)"/>
             <path class="wf-flow" d="M392,100 L 520,105" marker-end="url(#m41b-arrow)"/>
             <path class="wf-flow" d="M392,110 C 450,140 470,155 520,155" marker-end="url(#m41b-arrow)"/>
           </g>
           <g font-family="Inter,sans-serif" font-size="11">
-            <rect class="wf-a" x="525" y="38" width="240" height="34" rx="9" fill="#111827" stroke="#38bdf8"/><text x="540" y="60" fill="#bae6fd">terêÂ§a êÂ· agente entra direto ê¢Åâ</text>
-            <rect class="wf-a" x="525" y="88" width="240" height="34" rx="9" fill="#111827" stroke="#38bdf8"/><text x="540" y="110" fill="#bae6fd">quarta êÂ· agente entra direto ê¢Åâ</text>
-            <rect class="wf-a" x="525" y="138" width="240" height="34" rx="9" fill="#111827" stroke="#38bdf8"/><text x="540" y="160" fill="#bae6fd">quinta êÂ· agente entra direto ê¢Åâ</text>
+            <rect class="wf-a" x="525" y="38" width="240" height="34" rx="9" fill="#111827" stroke="#697B93"/><text x="540" y="60" fill="#bae6fd">terêÂ§a êÂ· agente entra direto ê¢Åâ</text>
+            <rect class="wf-a" x="525" y="88" width="240" height="34" rx="9" fill="#111827" stroke="#697B93"/><text x="540" y="110" fill="#bae6fd">quarta êÂ· agente entra direto ê¢Åâ</text>
+            <rect class="wf-a" x="525" y="138" width="240" height="34" rx="9" fill="#111827" stroke="#697B93"/><text x="540" y="160" fill="#bae6fd">quinta êÂ· agente entra direto ê¢Åâ</text>
           </g>
           <text x="400" y="210" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">se o site derrubar a sessêÂ£o, ele avisa e vocêÂª entra de novo</text>
         </svg>
@@ -202,20 +230,20 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="Fluxo em quatro estaêÂ§êÂµes. Pedido da Paula na conversa. O agente abre a comunidade no navegador. LêÂª e coleta as discussêÂµes da semana. Salva um arquivo de resumo na pasta linkedin do projeto. Uma placa vermelha lateral indica: nêÂ£o publicar, nêÂ£o responder ninguêÂ©m.">
           <defs>
-            <pattern id="m41c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
-            <marker id="m41c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <pattern id="m41c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
+            <marker id="m41c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <filter id="m41c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m41c-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <rect x="20" y="50" width="160" height="70" rx="12" fill="#111827" stroke="#6b7280" stroke-width="2"/><text x="100" y="80" fill="#e5e7eb">ê°Å¸âÂ¬ pedido</text><text x="100" y="100" fill="#9ca3af">"colete as dêÂºvidas"</text>
-            <rect x="215" y="50" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="295" y="80" fill="#bae6fd">ê°Å¸ÅÂ abre a comunidade</text><text x="295" y="100" fill="#7dd3fc">sessêÂ£o jêÂ¡ salva</text>
-            <rect x="410" y="50" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="490" y="80" fill="#bae6fd">ê°Å¸ââ¬ lêÂª e anota</text><text x="490" y="100" fill="#7dd3fc">discussêÂµes da semana</text>
+            <rect x="215" y="50" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="295" y="80" fill="#bae6fd">ê°Å¸ÅÂ abre a comunidade</text><text x="295" y="100" fill="#7dd3fc">sessêÂ£o jêÂ¡ salva</text>
+            <rect x="410" y="50" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="490" y="80" fill="#bae6fd">ê°Å¸ââ¬ lêÂª e anota</text><text x="490" y="100" fill="#7dd3fc">discussêÂµes da semana</text>
           </g>
-          <g filter="url(#m41c-glow)"><rect x="605" y="50" width="175" height="70" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-          <text x="692" y="80" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="11">ê°Å¸ââ linkedin/</text>
-          <text x="692" y="100" text-anchor="middle" fill="#fde68a" font-family="ui-monospace,monospace" font-size="10">duvidas-semana.md</text>
-          <g stroke="#38bdf8" stroke-width="2"><line class="wf-flow" x1="182" y1="85" x2="211" y2="85" marker-end="url(#m41c-arrow)"/><line class="wf-flow" x1="377" y1="85" x2="406" y2="85" marker-end="url(#m41c-arrow)"/><line class="wf-flow" x1="572" y1="85" x2="601" y2="85" marker-end="url(#m41c-arrow)"/></g>
+          <g filter="url(#m41c-glow)"><rect x="605" y="50" width="175" height="70" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+          <text x="692" y="80" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11">ê°Å¸ââ linkedin/</text>
+          <text x="692" y="100" text-anchor="middle" fill="#AA85B1" font-family="ui-monospace,monospace" font-size="10">duvidas-semana.md</text>
+          <g stroke="#697B93" stroke-width="2"><line class="wf-flow" x1="182" y1="85" x2="211" y2="85" marker-end="url(#m41c-arrow)"/><line class="wf-flow" x1="377" y1="85" x2="406" y2="85" marker-end="url(#m41c-arrow)"/><line class="wf-flow" x1="572" y1="85" x2="601" y2="85" marker-end="url(#m41c-arrow)"/></g>
           <rect x="215" y="150" width="355" height="42" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="1.6"/>
           <text x="392" y="176" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">ê¢âºâ dentro do site: nêÂ£o publicar, nêÂ£o curtir, nêÂ£o responder</text>
         </svg>
@@ -259,28 +287,28 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Ciclo da visêÂ£o em quatro passos ao redor de uma tela. Foto da tela, o modelo identifica caixas em volta de botêÂµes e campos, decide clicar em Buscar, executa o clique, e tira nova foto. êâ¬ esquerda, a tela com retêÂ¢ngulos tracejados marcando o campo de busca e o botêÂ£o.">
           <defs>
-            <pattern id="m41d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
-            <marker id="m41d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker>
+            <pattern id="m41d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
+            <marker id="m41d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#AA85B1"/></marker>
             <filter id="m41d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m41d-grid)"/>
-          <rect x="30" y="30" width="330" height="200" rx="12" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="30" y="30" width="330" height="200" rx="12" fill="#111827" stroke="#697B93" stroke-width="2"/>
           <rect x="30" y="30" width="330" height="24" rx="12" fill="#0b1f2e"/>
           <text x="45" y="47" fill="#7dd3fc" font-family="ui-monospace,monospace" font-size="9">o que o agente "vêÂª"</text>
           <rect x="55" y="80" width="200" height="28" rx="5" fill="#1f2937"/><text x="65" y="98" fill="#6b7280" font-family="Inter,sans-serif" font-size="10">Buscar produtoê¢â¬Â¦</text>
-          <rect x="50" y="75" width="210" height="38" rx="6" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5 4"/><text x="55" y="126" fill="#fde68a" font-family="Inter,sans-serif" font-size="9">campo de texto</text>
-          <rect x="270" y="80" width="70" height="28" rx="5" fill="#3b2a08"/><text x="305" y="98" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="10">Buscar</text>
-          <rect x="265" y="75" width="80" height="38" rx="6" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5 4"/><text x="270" y="126" fill="#fde68a" font-family="Inter,sans-serif" font-size="9">botêÂ£o</text>
+          <rect x="50" y="75" width="210" height="38" rx="6" fill="none" stroke="#AA85B1" stroke-width="1.5" stroke-dasharray="5 4"/><text x="55" y="126" fill="#AA85B1" font-family="Inter,sans-serif" font-size="9">campo de texto</text>
+          <rect x="270" y="80" width="70" height="28" rx="5" fill="#3b2a08"/><text x="305" y="98" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="10">Buscar</text>
+          <rect x="265" y="75" width="80" height="38" rx="6" fill="none" stroke="#AA85B1" stroke-width="1.5" stroke-dasharray="5 4"/><text x="270" y="126" fill="#AA85B1" font-family="Inter,sans-serif" font-size="9">botêÂ£o</text>
           <rect x="55" y="145" width="285" height="14" rx="3" fill="#1f2937"/><rect x="55" y="167" width="285" height="14" rx="3" fill="#1f2937"/><rect x="55" y="189" width="200" height="14" rx="3" fill="#1f2937"/>
           <g transform="translate(590,130)">
-            <circle r="78" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.35"/>
+            <circle r="78" fill="none" stroke="#AA85B1" stroke-width="1.2" opacity="0.35"/>
             <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-              <g filter="url(#m41d-glow)"><rect x="-55" y="-108" width="110" height="34" rx="9" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g><text x="0" y="-86" fill="#fde68a">ê°Å¸âÂ¸ foto da tela</text>
-              <rect x="90" y="-17" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="145" y="5" fill="#bae6fd">ê°Å¸Â§Â  o que êÂ© o quêÂª</text>
-              <rect x="-55" y="74" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="0" y="96" fill="#bae6fd">ê°Å¸Å½Â¯ decide o clique</text>
-              <rect x="-200" y="-17" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="-145" y="5" fill="#bae6fd">ê°Å¸âÂ±ê¯Â¸Â clica/digita</text>
+              <g filter="url(#m41d-glow)"><rect x="-55" y="-108" width="110" height="34" rx="9" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g><text x="0" y="-86" fill="#AA85B1">ê°Å¸âÂ¸ foto da tela</text>
+              <rect x="90" y="-17" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="145" y="5" fill="#bae6fd">ê°Å¸Â§Â  o que êÂ© o quêÂª</text>
+              <rect x="-55" y="74" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="0" y="96" fill="#bae6fd">ê°Å¸Å½Â¯ decide o clique</text>
+              <rect x="-200" y="-17" width="110" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="-145" y="5" fill="#bae6fd">ê°Å¸âÂ±ê¯Â¸Â clica/digita</text>
             </g>
-            <g stroke="#fbbf24" stroke-width="2" fill="none">
+            <g stroke="#AA85B1" stroke-width="2" fill="none">
               <path class="wf-flow" d="M58,-80 C 100,-70 120,-50 130,-20" marker-end="url(#m41d-arrow)"/>
               <path class="wf-flow" d="M130,20 C 120,50 100,70 58,82" marker-end="url(#m41d-arrow)"/>
               <path class="wf-flow" d="M-58,82 C -100,70 -120,50 -130,20" marker-end="url(#m41d-arrow)"/>
@@ -331,26 +359,26 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Escada descendente com trêÂªs degraus. Degrau mais alto: plugin, rêÂ¡pido e estêÂ¡vel, primeira escolha. Degrau do meio: API ou MCP, estêÂ¡vel mas precisa configurar. Degrau mais baixo: navegador, funciona em quase todo site, mas êÂ© lento e frêÂ¡gil. Uma seta lateral indica: desêÂ§a sêÂ³ se o degrau de cima nêÂ£o existir.">
           <defs>
-            <pattern id="m41e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m41e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m41e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m41e-grid)"/>
-          <g filter="url(#m41e-glow)"><rect x="60" y="30" width="250" height="60" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-          <text x="185" y="56" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="14" font-weight="600">ê°Å¸Â§Â© 1. Plugin</text>
-          <text x="185" y="76" text-anchor="middle" fill="#fde68a" font-family="Inter,sans-serif" font-size="10">rêÂ¡pido êÂ· estêÂ¡vel êÂ· pronto</text>
-          <rect x="230" y="100" width="250" height="60" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <g filter="url(#m41e-glow)"><rect x="60" y="30" width="250" height="60" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+          <text x="185" y="56" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="14" font-weight="600">ê°Å¸Â§Â© 1. Plugin</text>
+          <text x="185" y="76" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-size="10">rêÂ¡pido êÂ· estêÂ¡vel êÂ· pronto</text>
+          <rect x="230" y="100" width="250" height="60" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="355" y="126" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="14" font-weight="600">ê°Å¸âÅ 2. API ou MCP</text>
           <text x="355" y="146" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10">estêÂ¡vel êÂ· precisa configurar</text>
           <rect x="400" y="170" width="250" height="60" rx="10" fill="#111827" stroke="#9ca3af" stroke-width="2"/>
           <text x="525" y="196" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="600">ê°Å¸ÅÂ 3. Navegador</text>
           <text x="525" y="216" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10">quase todo site êÂ· lento êÂ· frêÂ¡gil</text>
-          <path d="M310,60 L330,60 L330,95" stroke="#38bdf8" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#m41e-arrow)"/>
-          <path d="M480,130 L500,130 L500,165" stroke="#38bdf8" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#m41e-arrow)"/>
+          <path d="M310,60 L330,60 L330,95" stroke="#697B93" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#m41e-arrow)"/>
+          <path d="M480,130 L500,130 L500,165" stroke="#697B93" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#m41e-arrow)"/>
           <text x="335" y="80" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="9">nêÂ£o existe?</text>
           <text x="505" y="150" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="9">nêÂ£o existe?</text>
-          <line x1="720" y1="40" x2="720" y2="220" stroke="#fbbf24" stroke-width="2" marker-end="url(#m41e-arrow)" opacity="0.7"/>
-          <text x="740" y="80" fill="#fde68a" font-family="Inter,sans-serif" font-size="10" transform="rotate(90 740 80)">mais frêÂ¡gil e mais lento</text>
+          <line x1="720" y1="40" x2="720" y2="220" stroke="#AA85B1" stroke-width="2" marker-end="url(#m41e-arrow)" opacity="0.7"/>
+          <text x="740" y="80" fill="#AA85B1" font-family="Inter,sans-serif" font-size="10" transform="rotate(90 740 80)">mais frêÂ¡gil e mais lento</text>
         </svg>
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada degrau abaixo êÂ© mais universal e mais frêÂ¡gil. As setas tracejadas mostram quando descer: sêÂ³ quando o degrau de cima nêÂ£o existe para aquele serviêÂ§o. A seta êÂ  direita lembra o preêÂ§o de descer.</p>
@@ -391,17 +419,17 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="SemêÂ¡foro de aêÂ§êÂµes no navegador. Verde, pode sozinho: ler, buscar, baixar relatêÂ³rio. Amarelo, pergunta antes: preencher formulêÂ¡rio, salvar rascunho. Vermelho, nunca sem vocêÂª: pagar, comprar, enviar, apagar, mudar senha.">
           <defs>
-            <pattern id="m41f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m41f-grid)"/>
           <rect x="40" y="20" width="90" height="190" rx="20" fill="#111827" stroke="#6b7280" stroke-width="2"/>
-          <g filter="url(#m41f-glow)"><circle cx="85" cy="60" r="22" fill="#34d399"/><circle cx="85" cy="115" r="22" fill="#fbbf24"/><circle cx="85" cy="170" r="22" fill="#f87171"/></g>
+          <g filter="url(#m41f-glow)"><circle cx="85" cy="60" r="22" fill="#34d399"/><circle cx="85" cy="115" r="22" fill="#AA85B1"/><circle cx="85" cy="170" r="22" fill="#f87171"/></g>
           <g font-family="Inter,sans-serif" font-size="12">
             <rect x="160" y="38" width="600" height="44" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="1.6"/>
             <text x="178" y="58" fill="#a7f3d0" font-weight="600">Pode sozinho</text><text x="178" y="74" fill="#a7f3d0" font-size="11">ler pêÂ¡ginas êÂ· buscar êÂ· filtrar êÂ· baixar relatêÂ³rio êÂ· copiar para a pasta</text>
-            <rect x="160" y="93" width="600" height="44" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.6"/>
-            <text x="178" y="113" fill="#fde68a" font-weight="600">Pergunta antes</text><text x="178" y="129" fill="#fde68a" font-size="11">preencher formulêÂ¡rio êÂ· salvar rascunho êÂ· mudar filtro de conta</text>
+            <rect x="160" y="93" width="600" height="44" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.6"/>
+            <text x="178" y="113" fill="#AA85B1" font-weight="600">Pergunta antes</text><text x="178" y="129" fill="#AA85B1" font-size="11">preencher formulêÂ¡rio êÂ· salvar rascunho êÂ· mudar filtro de conta</text>
             <rect x="160" y="148" width="600" height="44" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="1.6"/>
             <text x="178" y="168" fill="#fca5a5" font-weight="600">Nunca sem vocêÂª</text><text x="178" y="184" fill="#fca5a5" font-size="11">pagar êÂ· comprar êÂ· enviar mensagem êÂ· publicar êÂ· apagar êÂ· trocar senha</text>
           </g>

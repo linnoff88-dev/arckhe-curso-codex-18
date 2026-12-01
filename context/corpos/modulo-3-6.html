@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Plugins: conecte seus aplicativos -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -61,7 +89,7 @@
             <filter id="m36a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m36a-grid)"/>
-          <g stroke="#38bdf8" stroke-width="2">
+          <g stroke="#697B93" stroke-width="2">
             <line class="wf-flow" x1="400" y1="135" x2="140" y2="55"/><line class="wf-flow" x1="400" y1="135" x2="140" y2="135"/><line class="wf-flow" x1="400" y1="135" x2="140" y2="215"/>
             <line class="wf-flow" x1="400" y1="135" x2="660" y2="55"/><line class="wf-flow" x1="400" y1="135" x2="660" y2="135"/><line class="wf-flow" x1="400" y1="135" x2="660" y2="215"/>
           </g>
@@ -70,12 +98,12 @@
           <text x="400" y="132" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="700" font-size="16">Codex</text>
           <text x="400" y="152" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10">seu projeto</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="50" y="35" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="110" y="60" fill="#bae6fd">ê¢Åâ°ê¯Â¸Â Gmail</text>
-            <rect x="50" y="115" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="110" y="140" fill="#bae6fd">ê°Å¸ââ Drive</text>
-            <rect x="50" y="195" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="110" y="220" fill="#bae6fd">ê°Å¸Ââ¢ GitHub</text>
-            <rect x="630" y="35" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="690" y="60" fill="#bae6fd">ê°Å¸Å½Â¨ Canva</text>
-            <rect x="630" y="115" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="690" y="140" fill="#bae6fd">ê¢Åâ¦ ClickUp</text>
-            <rect x="630" y="195" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="690" y="220" fill="#bae6fd">ê°Å¸âÂ¼ LinkedIn</text>
+            <rect x="50" y="35" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="110" y="60" fill="#bae6fd">ê¢Åâ°ê¯Â¸Â Gmail</text>
+            <rect x="50" y="115" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="110" y="140" fill="#bae6fd">ê°Å¸ââ Drive</text>
+            <rect x="50" y="195" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="110" y="220" fill="#bae6fd">ê°Å¸Ââ¢ GitHub</text>
+            <rect x="630" y="35" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="690" y="60" fill="#bae6fd">ê°Å¸Å½Â¨ Canva</text>
+            <rect x="630" y="115" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="690" y="140" fill="#bae6fd">ê¢Åâ¦ ClickUp</text>
+            <rect x="630" y="195" width="120" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="690" y="220" fill="#bae6fd">ê°Å¸âÂ¼ LinkedIn</text>
           </g>
         </svg>
       </div>
@@ -144,7 +172,7 @@
             <filter id="m36b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m36b-grid)"/>
-          <rect x="40" y="20" width="720" height="230" rx="14" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="40" y="20" width="720" height="230" rx="14" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
           <rect x="40" y="20" width="150" height="230" rx="14" fill="#0b1f2e"/>
           <g font-family="Inter,sans-serif" font-size="11">
             <text x="60" y="50" fill="#bae6fd" font-weight="600">Projetos</text>
@@ -211,10 +239,10 @@ codex plugin add &lt;nome&gt;</pre>
             <text x="252" y="64" fill="#9ca3af" font-weight="600" font-size="11">desenvolvimento</text><text x="252" y="120" font-size="28">ê°Å¸Ââ¢</text><text x="252" y="160" fill="#9ca3af" font-size="11">GitHub</text>
             <g filter="url(#m36c-glow)"><rect x="338" y="40" width="136" height="170" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2.5"/></g>
             <text x="406" y="70" fill="#c084fc" font-weight="600" font-size="12">negêÂ³cios</text><text x="406" y="120" font-size="28">ê¢Åâ¦</text><text x="406" y="160" fill="#e9d5ff" font-size="11">ClickUp</text><text x="406" y="195" fill="#d8b4fe" font-size="10">escolhido</text>
-            <rect x="492" y="40" width="136" height="170" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
-            <text x="560" y="70" fill="#38bdf8" font-weight="600" font-size="12">dados</text><text x="560" y="120" font-size="28">ê°Å¸âÅ </text><text x="560" y="160" fill="#bae6fd" font-size="11">Drive, planilhas</text>
-            <rect x="646" y="40" width="136" height="170" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
-            <text x="714" y="70" fill="#38bdf8" font-weight="600" font-size="12">comunicaêÂ§êÂ£o</text><text x="714" y="120" font-size="28">ê¢Åâ°ê¯Â¸Â</text><text x="714" y="160" fill="#bae6fd" font-size="11">Gmail, LinkedIn</text>
+            <rect x="492" y="40" width="136" height="170" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+            <text x="560" y="70" fill="#697B93" font-weight="600" font-size="12">dados</text><text x="560" y="120" font-size="28">ê°Å¸âÅ </text><text x="560" y="160" fill="#bae6fd" font-size="11">Drive, planilhas</text>
+            <rect x="646" y="40" width="136" height="170" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+            <text x="714" y="70" fill="#697B93" font-weight="600" font-size="12">comunicaêÂ§êÂ£o</text><text x="714" y="120" font-size="28">ê¢Åâ°ê¯Â¸Â</text><text x="714" y="160" fill="#bae6fd" font-size="11">Gmail, LinkedIn</text>
           </g>
           <text x="400" y="240" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12">parta da tarefa, nêÂ£o do catêÂ¡logo</text>
         </svg>
@@ -260,20 +288,20 @@ codex plugin add &lt;nome&gt;</pre>
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Diagrama de sequêÂªncia com trêÂªs colunas: Paula, Codex e Gmail. A Paula faz o pedido. O Codex busca no Gmail os e-mails sem resposta. O Gmail devolve quatro e-mails. O Codex aplica a skill de resposta e devolve quatro rascunhos para a Paula aprovar.">
           <defs>
             <pattern id="m36d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
-            <marker id="m36d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m36d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m36d-arrowp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c084fc"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m36d-grid)"/>
           <g font-family="Inter,sans-serif" font-weight="600" font-size="13" text-anchor="middle">
             <rect x="70" y="15" width="120" height="34" rx="10" fill="#111827" stroke="#6b7280"/><text x="130" y="37" fill="#e5e7eb">ê°Å¸âÂ© Paula</text>
             <rect x="340" y="15" width="120" height="34" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="400" y="37" fill="#c084fc">Codex</text>
-            <rect x="610" y="15" width="120" height="34" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="670" y="37" fill="#bae6fd">ê¢Åâ°ê¯Â¸Â Gmail</text>
+            <rect x="610" y="15" width="120" height="34" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="670" y="37" fill="#bae6fd">ê¢Åâ°ê¯Â¸Â Gmail</text>
           </g>
           <g stroke="#4b5563" stroke-width="1.5" stroke-dasharray="4 5"><line x1="130" y1="50" x2="130" y2="245"/><line x1="400" y1="50" x2="400" y2="245"/><line x1="670" y1="50" x2="670" y2="245"/></g>
           <g font-family="Inter,sans-serif" font-size="11">
             <line x1="132" y1="80" x2="396" y2="80" stroke="#c084fc" stroke-width="2" marker-end="url(#m36d-arrowp)"/><text x="265" y="72" text-anchor="middle" fill="#e9d5ff">"e-mails sem resposta ê¢â â rascunhos"</text>
-            <line class="wf-flow" x1="402" y1="115" x2="666" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m36d-arrow)"/><text x="535" y="107" text-anchor="middle" fill="#bae6fd">busca: candidatos, esta semana</text>
-            <line class="wf-flow" x1="668" y1="150" x2="404" y2="150" stroke="#38bdf8" stroke-width="2" marker-end="url(#m36d-arrow)"/><text x="535" y="142" text-anchor="middle" fill="#bae6fd">4 e-mails</text>
+            <line class="wf-flow" x1="402" y1="115" x2="666" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m36d-arrow)"/><text x="535" y="107" text-anchor="middle" fill="#bae6fd">busca: candidatos, esta semana</text>
+            <line class="wf-flow" x1="668" y1="150" x2="404" y2="150" stroke="#697B93" stroke-width="2" marker-end="url(#m36d-arrow)"/><text x="535" y="142" text-anchor="middle" fill="#bae6fd">4 e-mails</text>
             <rect x="345" y="165" width="110" height="26" rx="8" fill="#1e1233" stroke="#c084fc"/><text x="400" y="182" text-anchor="middle" fill="#e9d5ff">aplica a skill</text>
             <line x1="396" y1="220" x2="134" y2="220" stroke="#c084fc" stroke-width="2" marker-end="url(#m36d-arrowp)"/><text x="265" y="212" text-anchor="middle" fill="#e9d5ff">4 rascunhos para aprovar</text>
           </g>
@@ -316,7 +344,7 @@ codex plugin add &lt;nome&gt;</pre>
           <defs>
             <pattern id="m36e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m36e-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m36e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m36e-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="280" fill="url(#m36e-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
@@ -325,10 +353,10 @@ codex plugin add &lt;nome&gt;</pre>
             <rect x="440" y="170" width="160" height="44" rx="22" fill="#111827" stroke="#6b7280" stroke-width="2"/><text x="520" y="197" fill="#e5e7eb">tem chave de API?</text>
             <g filter="url(#m36e-glow)"><rect x="240" y="20" width="160" height="40" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g><text x="320" y="45" fill="#e9d5ff">ê¢Åâ use o plugin</text>
             <rect x="440" y="90" width="170" height="40" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="525" y="115" fill="#e9d5ff" font-family="ui-monospace,monospace" font-size="11">codex mcp add</text>
-            <rect x="630" y="160" width="150" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="705" y="185" fill="#bae6fd">chave no .env</text>
-            <rect x="440" y="235" width="160" height="36" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="520" y="258" fill="#bae6fd">ê°Å¸ÅÂ navegador</text>
+            <rect x="630" y="160" width="150" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="705" y="185" fill="#bae6fd">chave no .env</text>
+            <rect x="440" y="235" width="160" height="36" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="520" y="258" fill="#bae6fd">ê°Å¸ÅÂ navegador</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none" font-family="Inter,sans-serif" font-size="10">
+          <g stroke="#697B93" stroke-width="2" fill="none" font-family="Inter,sans-serif" font-size="10">
             <line x1="202" y1="45" x2="236" y2="40" marker-end="url(#m36e-arrow)"/>
             <path d="M120,76 L120,122 L236,122" marker-end="url(#m36e-arrow)"/>
             <line x1="402" y1="118" x2="436" y2="112" marker-end="url(#m36e-arrow)"/>
@@ -400,13 +428,13 @@ codex mcp add &lt;nome&gt; -- &lt;comando&gt;</pre>
           <text x="400" y="120" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="700" font-size="15">Codex</text>
           <text x="400" y="140" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10">suas contas</text>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect x="60" y="40" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="165" y="65" fill="#bae6fd">ê°Å¸ââ conceda o mêÂ­nimo</text>
-            <rect x="60" y="150" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="165" y="175" fill="#bae6fd">ê°Å¸ââ revise os acessos</text>
-            <rect x="530" y="40" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="635" y="65" fill="#bae6fd">ê°Å¸ââ chave nunca no AGENTS.md</text>
-            <rect x="530" y="150" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="635" y="175" fill="#bae6fd">ê°Å¸ââ desconecte o que nêÂ£o usa</text>
+            <rect x="60" y="40" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="165" y="65" fill="#bae6fd">ê°Å¸ââ conceda o mêÂ­nimo</text>
+            <rect x="60" y="150" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="165" y="175" fill="#bae6fd">ê°Å¸ââ revise os acessos</text>
+            <rect x="530" y="40" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="635" y="65" fill="#bae6fd">ê°Å¸ââ chave nunca no AGENTS.md</text>
+            <rect x="530" y="150" width="210" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="635" y="175" fill="#bae6fd">ê°Å¸ââ desconecte o que nêÂ£o usa</text>
             <rect x="590" y="210" width="150" height="36" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="665" y="233" fill="#fca5a5">ê¢Å¡Â ê¯Â¸Â plugin esquecido</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="1.5" opacity="0.7"><line class="wf-flow" x1="272" y1="60" x2="335" y2="80"/><line class="wf-flow" x1="272" y1="170" x2="335" y2="150"/><line class="wf-flow" x1="528" y1="60" x2="465" y2="80"/><line class="wf-flow" x1="528" y1="170" x2="465" y2="150"/></g>
+          <g stroke="#697B93" stroke-width="1.5" opacity="0.7"><line class="wf-flow" x1="272" y1="60" x2="335" y2="80"/><line class="wf-flow" x1="272" y1="170" x2="335" y2="150"/><line class="wf-flow" x1="528" y1="60" x2="465" y2="80"/><line class="wf-flow" x1="528" y1="170" x2="465" y2="150"/></g>
         </svg>
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> os quatro cadeados azuis sêÂ£o os hêÂ¡bitos que mantêÂªm o escudo de pêÂ©. O quadro vermelho fora do escudo êÂ© o risco mais comum: um plugin ligado meses atrêÂ¡s, com permissêÂ£o ampla, que ninguêÂ©m lembra mais.</p>

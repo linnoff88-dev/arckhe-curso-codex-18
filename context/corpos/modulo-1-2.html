@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: AGENTS.md: as regras da casa -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -58,7 +86,7 @@
         <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="Um arquivo AGENTS.md aberto, com anotaêÂ§êÂµes ao lado. A linha que comeêÂ§a com cerquilha vira têÂ­tulo. As linhas com hêÂ­fen viram itens de lista. A palavra entre dois asteriscos fica em negrito. Do lado direito, o mesmo texto jêÂ¡ formatado.">
           <defs>
             <pattern id="m12a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="m12a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m12a-grid)"/>
           <rect x="30" y="25" width="340" height="220" rx="14" fill="#111827" stroke="#34d399" stroke-width="2"/>
@@ -70,8 +98,8 @@
             <text x="50" y="170">**Nunca** apague arquivos</text>
             <text x="50" y="195">de clientes/ sem perguntar</text>
           </g>
-          <line x1="380" y1="135" x2="420" y2="135" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m12a-arrow)"/>
-          <rect x="430" y="25" width="340" height="220" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="380" y1="135" x2="420" y2="135" stroke="#697B93" stroke-width="2.5" marker-end="url(#m12a-arrow)"/>
+          <rect x="430" y="25" width="340" height="220" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="450" y="50" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="12">Como fica formatado</text>
           <g font-family="Inter,sans-serif" fill="#e5e7eb">
             <text x="450" y="88" font-size="18" font-weight="700" fill="#bae6fd">EscritêÂ³rio da Paula</text>
@@ -115,7 +143,7 @@
           <defs>
             <pattern id="m12b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m12b-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
@@ -123,13 +151,13 @@
             <text x="105" y="110" fill="#e5e7eb" font-size="13">1. conversa nova</text><text x="105" y="130" fill="#9ca3af" font-size="11">no projeto</text>
             <g filter="url(#m12b-glow)"><rect x="220" y="70" width="170" height="90" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
             <text x="305" y="105" fill="#34d399" font-size="13" font-weight="600">2. lêÂª AGENTS.md</text><text x="305" y="127" fill="#a7f3d0" font-size="11">antes de tudo</text>
-            <rect x="425" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect x="425" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="505" y="110" fill="#bae6fd" font-size="13">3. sua mensagem</text><text x="505" y="130" fill="#7dd3fc" font-size="11">"escreva a proposta"</text>
-            <rect x="620" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect x="620" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="700" y="110" fill="#bae6fd" font-size="13">4. resposta</text><text x="700" y="130" fill="#7dd3fc" font-size="11">jêÂ¡ no seu padrêÂ£o</text>
             <text x="305" y="195" fill="#6ee7b7" font-size="11">acontece em TODA conversa nova</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <line class="wf-flow" x1="187" y1="115" x2="216" y2="115" marker-end="url(#m12b-arrow)"/>
             <line class="wf-flow" x1="392" y1="115" x2="421" y2="115" marker-end="url(#m12b-arrow)"/>
             <line class="wf-flow" x1="587" y1="115" x2="616" y2="115" marker-end="url(#m12b-arrow)"/>
@@ -183,7 +211,7 @@
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m12c-grid)"/>
           <g font-family="Inter,sans-serif" font-size="13">
-            <g filter="url(#m12c-glow)"><rect x="200" y="20" width="400" height="38" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
+            <g filter="url(#m12c-glow)"><rect x="200" y="20" width="400" height="38" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/></g>
             <text x="400" y="44" text-anchor="middle" fill="#bae6fd">5. mapa de rotas (têÂ³pico 4)</text>
             <rect x="200" y="66" width="400" height="38" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
             <text x="400" y="90" text-anchor="middle" fill="#a7f3d0">4. seguranêÂ§a: pedir antes de apagar ou enviar</text>
@@ -255,7 +283,7 @@
             <rect x="540" y="40" width="180" height="80" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
             <text x="630" y="68" fill="#d1fae5" font-size="12">propostas antigas</text><text x="630" y="96" fill="#34d399" font-size="13" font-family="ui-monospace,monospace">ê¢â â propostas/</text>
           </g>
-          <g filter="url(#m12d-glow)"><circle class="wf-a" cx="60" cy="215" r="10" fill="#38bdf8"/></g>
+          <g filter="url(#m12d-glow)"><circle class="wf-a" cx="60" cy="215" r="10" fill="#697B93"/></g>
           <text x="60" y="250" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">Codex</text>
         </svg>
       </div>
@@ -314,9 +342,9 @@
           </g>
           <line x1="400" y1="30" x2="400" y2="230" stroke="#f87171" stroke-width="2" stroke-dasharray="6 6"/>
           <text x="400" y="250" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">nêÂ£o se misturam</text>
-          <rect x="430" y="25" width="340" height="210" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
-          <text x="450" y="52" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="13">ê°Å¸âÂ loja-rui/</text>
-          <rect x="450" y="68" width="300" height="150" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.5"/>
+          <rect x="430" y="25" width="340" height="210" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+          <text x="450" y="52" fill="#697B93" font-family="ui-monospace,monospace" font-size="13">ê°Å¸âÂ loja-rui/</text>
+          <rect x="450" y="68" width="300" height="150" rx="10" fill="#111827" stroke="#697B93" stroke-opacity="0.5"/>
           <g font-family="ui-monospace,monospace" font-size="11" fill="#bae6fd">
             <text x="465" y="92">ê°Å¸âÅ AGENTS.md</text>
             <text x="465" y="118">- preêÂ§o sempre com unidade</text>
@@ -362,20 +390,20 @@
           <defs>
             <pattern id="m12f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m12f-grid)"/>
-          <circle cx="400" cy="125" r="85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 7" opacity="0.6"/>
+          <circle cx="400" cy="125" r="85" fill="none" stroke="#697B93" stroke-width="2" stroke-dasharray="5 7" opacity="0.6"/>
           <g filter="url(#m12f-glow)"><rect x="345" y="100" width="110" height="50" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
           <text x="400" y="122" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">ê°Å¸âÅ AGENTS.md</text>
           <text x="400" y="139" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10">+1 linha</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="330" y="10" width="140" height="34" rx="10" fill="#0b1f2e" stroke="#38bdf8"/><text x="400" y="32" fill="#bae6fd">1. usar</text>
+            <rect x="330" y="10" width="140" height="34" rx="10" fill="#0b1f2e" stroke="#697B93"/><text x="400" y="32" fill="#bae6fd">1. usar</text>
             <rect x="530" y="108" width="170" height="34" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="615" y="130" fill="#fca5a5">2. erro repetido (2êâ)</text>
             <rect x="320" y="206" width="160" height="34" rx="10" fill="#0e2018" stroke="#34d399"/><text x="400" y="228" fill="#a7f3d0">3. anotar a regra</text>
-            <rect x="100" y="108" width="170" height="34" rx="10" fill="#0b1f2e" stroke="#38bdf8"/><text x="185" y="130" fill="#bae6fd">4. conferir na prêÂ³xima</text>
+            <rect x="100" y="108" width="170" height="34" rx="10" fill="#0b1f2e" stroke="#697B93"/><text x="185" y="130" fill="#bae6fd">4. conferir na prêÂ³xima</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2" fill="none">
+          <g stroke="#697B93" stroke-width="2" fill="none">
             <path class="wf-flow" d="M472,30 C 540,40 590,70 605,104" marker-end="url(#m12f-arrow)"/>
             <path class="wf-flow" d="M610,146 C 590,190 540,215 484,222" marker-end="url(#m12f-arrow)"/>
             <path class="wf-flow" d="M318,222 C 250,215 200,185 190,146" marker-end="url(#m12f-arrow)"/>
