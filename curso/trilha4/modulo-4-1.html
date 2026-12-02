@@ -4,43 +4,43 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="cx18">
+  <meta name="ARCKHÉ-course" content="cx18">
   <title>Navegador: o Codex usa sites por vocêÂª | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,7 +64,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
@@ -156,7 +156,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -173,10 +173,10 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHê-appearance-pop { right: 0; }
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
@@ -191,9 +191,9 @@
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -208,40 +208,40 @@
           <a href="index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
             <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
+            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
               <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
-              <div class="ARCKHê-segment" aria-label="Tema">
-                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
+              <div class="ARCKHÉ-segment" aria-label="Tema">
+                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+              <div class="ARCKHÉ-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
-                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
+              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -262,7 +262,7 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-1" data-ARCKHê-track="4">
+  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MêâDULO 4.1 êÂ· CONCEITO 14 DE 18</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ÅÂ Navegador: o Codex usa sites por vocêÂª</h1>
@@ -273,9 +273,9 @@
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">MêÂ©dio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Ferramenta</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:4-1" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.1">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+      <div data-ARCKHÉ-meter="modulo:4-1" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.1">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
       </div>
     </div>
   </header>
@@ -287,17 +287,17 @@
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHê-module="4-1" data-ARCKHê-track="4">
+  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-4-1#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-4-1#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">ConheêÂ§a o navegador dentro do Codex</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">AtêÂ© aqui o Codex trabalhou com arquivos da sua pasta e com aplicativos conectados por plugin. Mas boa parte da vida acontece em sites: o portal do fornecedor, a êÂ¡rea do cliente do banco, a comunidade onde vocêÂª posta, o painel da prefeitura.</p>
-      <p data-ARCKHê-block="m4-1-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Para isso o aplicativo tem um <strong class="text-amber-400">navegador embutido</strong>: uma aba de internet que fica dentro do prêÂ³prio Codex. O agente abre essa aba, lêÂª a pêÂ¡gina, clica nos botêÂµes e preenche campos. VocêÂª acompanha tudo ao vivo. O nome do botêÂ£o pode mudar entre versêÂµes; procure por "navegador" ou pelo êÂ­cone de globo.</p>
+      <p data-ARCKHÉ-block="m4-1-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">AtêÂ© aqui o Codex trabalhou com arquivos da sua pasta e com aplicativos conectados por plugin. Mas boa parte da vida acontece em sites: o portal do fornecedor, a êÂ¡rea do cliente do banco, a comunidade onde vocêÂª posta, o painel da prefeitura.</p>
+      <p data-ARCKHÉ-block="m4-1-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Para isso o aplicativo tem um <strong class="text-amber-400">navegador embutido</strong>: uma aba de internet que fica dentro do prêÂ³prio Codex. O agente abre essa aba, lêÂª a pêÂ¡gina, clica nos botêÂµes e preenche campos. VocêÂª acompanha tudo ao vivo. O nome do botêÂ£o pode mudar entre versêÂµes; procure por "navegador" ou pelo êÂ­cone de globo.</p>
 
       <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6 mb-6">
         <h3 class="text-base font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Quatro palavras deste mêÂ³dulo</h3>
@@ -366,21 +366,21 @@
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-4-1#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-4-1#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">FaêÂ§a login uma vez e reutilize</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O navegador do Codex guarda a sessêÂ£o, como o seu navegador de sempre. VocêÂª entra no site uma vez, com seu usuêÂ¡rio e senha, e nas prêÂ³ximas tarefas ele jêÂ¡ encontra a porta aberta.</p>
-      <p data-ARCKHê-block="m4-1-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">O ponto importante: <strong class="text-amber-400">quem digita a senha êÂ© vocêÂª</strong>, nêÂ£o o agente. VocêÂª nêÂ£o cola senha na conversa nem guarda senha em arquivo da pasta. Faz o login com as prêÂ³prias mêÂ£os na aba do navegador e depois devolve o controle.</p>
+      <p data-ARCKHÉ-block="m4-1-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O navegador do Codex guarda a sessêÂ£o, como o seu navegador de sempre. VocêÂª entra no site uma vez, com seu usuêÂ¡rio e senha, e nas prêÂ³ximas tarefas ele jêÂ¡ encontra a porta aberta.</p>
+      <p data-ARCKHÉ-block="m4-1-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">O ponto importante: <strong class="text-amber-400">quem digita a senha êÂ© vocêÂª</strong>, nêÂ£o o agente. VocêÂª nêÂ£o cola senha na conversa nem guarda senha em arquivo da pasta. Faz o login com as prêÂ³prias mêÂ£os na aba do navegador e depois devolve o controle.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Linha do tempo. Segunda-feira: vocêÂª digita usuêÂ¡rio e senha no site. A sessêÂ£o vira uma chave guardada no navegador do Codex. TerêÂ§a, quarta e quinta: o agente usa a mesma chave e entra direto, sem pedir senha de novo.">
@@ -438,21 +438,21 @@
         <p class="text-neutral-300 text-sm">Uma sessêÂ£o aberta dêÂ¡ ao agente o mesmo acesso que vocêÂª tem naquele site. FaêÂ§a login sêÂ³ nos sites que ele realmente vai usar e, quando acabar um trabalho pontual, saia da conta (o botêÂ£o "Sair" do prêÂ³prio site).</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-4-1#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-4-1#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">PeêÂ§a uma tarefa num site sem integraêÂ§êÂ£o</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">O pedido êÂ© igual a qualquer outro: diga o site, o que buscar e onde guardar. A diferenêÂ§a êÂ© que vocêÂª tambêÂ©m diz <strong class="text-amber-400">o que ele nêÂ£o pode fazer</strong>, porque ali ele estêÂ¡ mexendo numa conta real.</p>
-      <p data-ARCKHê-block="m4-1-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula participa de uma comunidade de RH que nêÂ£o tem integraêÂ§êÂ£o nenhuma. Toda segunda ela entrava, lia as discussêÂµes da semana e anotava as dêÂºvidas mais repetidas para virar post. Agora o Codex faz a coleta, e ela sêÂ³ escreve.</p>
+      <p data-ARCKHÉ-block="m4-1-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">O pedido êÂ© igual a qualquer outro: diga o site, o que buscar e onde guardar. A diferenêÂ§a êÂ© que vocêÂª tambêÂ©m diz <strong class="text-amber-400">o que ele nêÂ£o pode fazer</strong>, porque ali ele estêÂ¡ mexendo numa conta real.</p>
+      <p data-ARCKHÉ-block="m4-1-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula participa de uma comunidade de RH que nêÂ£o tem integraêÂ§êÂ£o nenhuma. Toda segunda ela entrava, lia as discussêÂµes da semana e anotava as dêÂºvidas mais repetidas para virar post. Agora o Codex faz a coleta, e ela sêÂ³ escreve.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="Fluxo em quatro estaêÂ§êÂµes. Pedido da Paula na conversa. O agente abre a comunidade no navegador. LêÂª e coleta as discussêÂµes da semana. Salva um arquivo de resumo na pasta linkedin do projeto. Uma placa vermelha lateral indica: nêÂ£o publicar, nêÂ£o responder ninguêÂ©m.">
@@ -495,21 +495,21 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
         <div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">ê°Å¸Ââºê¯Â¸Â</div><h4 class="font-semibold text-amber-400 text-sm mb-1">Qualquer um êÂ· governo</h4><p class="text-neutral-400 text-xs">Consulta a situaêÂ§êÂ£o de uma nota ou certidêÂ£o num portal pêÂºblico.</p></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-4-1#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-4-1#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Entenda como o agente enxerga a tela</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">O agente nêÂ£o "sente" o site. Ele tira uma espêÂ©cie de foto da tela, olha a imagem, decide onde clicar ou o que digitar, age e tira outra foto para ver o que mudou. êâ° o mesmo ciclo do mêÂ³dulo 1.3 (pensar, agir, responder), sêÂ³ que a ferramenta agora êÂ© o mouse e o teclado.</p>
-      <p data-ARCKHê-block="m4-1-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Com o modelo mais forte, isso funciona muito bem: ele lêÂª tabelas, acha botêÂµes escondidos em menus e consegue atêÂ© reproduzir um desenho num editor online a partir de uma foto. Com modelos menores, erra mais o lugar do clique.</p>
+      <p data-ARCKHÉ-block="m4-1-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">O agente nêÂ£o "sente" o site. Ele tira uma espêÂ©cie de foto da tela, olha a imagem, decide onde clicar ou o que digitar, age e tira outra foto para ver o que mudou. êâ° o mesmo ciclo do mêÂ³dulo 1.3 (pensar, agir, responder), sêÂ³ que a ferramenta agora êÂ© o mouse e o teclado.</p>
+      <p data-ARCKHÉ-block="m4-1-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Com o modelo mais forte, isso funciona muito bem: ele lêÂª tabelas, acha botêÂµes escondidos em menus e consegue atêÂ© reproduzir um desenho num editor online a partir de uma foto. Com modelos menores, erra mais o lugar do clique.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Ciclo da visêÂ£o em quatro passos ao redor de uma tela. Foto da tela, o modelo identifica caixas em volta de botêÂµes e campos, decide clicar em Buscar, executa o clique, e tira nova foto. êâ¬ esquerda, a tela com retêÂ¢ngulos tracejados marcando o campo de busca e o botêÂ£o.">
@@ -567,21 +567,21 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-4-1#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-4-1#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Escolha entre plugin, API e navegador</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem trêÂªs jeitos de o Codex conversar com um serviêÂ§o da internet. Eles formam uma escada: comece pelo degrau de cima e sêÂ³ desêÂ§a quando o de cima nêÂ£o existir.</p>
-      <p data-ARCKHê-block="m4-1-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">plugin</strong> (mêÂ³dulo 3.6) êÂ© a porta oficial e pronta. A <strong class="text-amber-400">API ou o MCP</strong> sêÂ£o portas oficiais que exigem uma configuraêÂ§êÂ£o (no terminal, <code>codex mcp list</code> mostra as conexêÂµes MCP que vocêÂª jêÂ¡ tem). O <strong class="text-amber-400">navegador</strong> êÂ© entrar pela porta da frente, como uma pessoa: funciona em quase tudo, mas êÂ© o mais lento e o que mais quebra quando o site muda.</p>
+      <p data-ARCKHÉ-block="m4-1-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem trêÂªs jeitos de o Codex conversar com um serviêÂ§o da internet. Eles formam uma escada: comece pelo degrau de cima e sêÂ³ desêÂ§a quando o de cima nêÂ£o existir.</p>
+      <p data-ARCKHÉ-block="m4-1-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">plugin</strong> (mêÂ³dulo 3.6) êÂ© a porta oficial e pronta. A <strong class="text-amber-400">API ou o MCP</strong> sêÂ£o portas oficiais que exigem uma configuraêÂ§êÂ£o (no terminal, <code>codex mcp list</code> mostra as conexêÂµes MCP que vocêÂª jêÂ¡ tem). O <strong class="text-amber-400">navegador</strong> êÂ© entrar pela porta da frente, como uma pessoa: funciona em quase tudo, mas êÂ© o mais lento e o que mais quebra quando o site muda.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Escada descendente com trêÂªs degraus. Degrau mais alto: plugin, rêÂ¡pido e estêÂ¡vel, primeira escolha. Degrau do meio: API ou MCP, estêÂ¡vel mas precisa configurar. Degrau mais baixo: navegador, funciona em quase todo site, mas êÂ© lento e frêÂ¡gil. Uma seta lateral indica: desêÂ§a sêÂ³ se o degrau de cima nêÂ£o existir.">
@@ -627,21 +627,21 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
         <p class="text-neutral-300 text-sm">NêÂ£o sabe se existe plugin? PeêÂ§a: "Para trabalhar com &lt;nome do site&gt;, existe plugin, API ou MCP? Se nêÂ£o existir, use o navegador." O Codex procura primeiro e sêÂ³ desce a escada se precisar.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-4-1#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-4-1#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Use o navegador com regras</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-1-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">No navegador, o agente age em seu nome, com a sua conta. Um clique errado num arquivo da pasta se desfaz; um "Confirmar compra" num site, nêÂ£o. Por isso o navegador pede regras mais firmes que o resto.</p>
-      <p data-ARCKHê-block="m4-1-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui escreveu as regras no <code>AGENTS.md</code> da <code>loja-rui</code>, assim vale para toda conversa. E usa o modo de permissêÂ£o <strong class="text-amber-400">Pedir aprovaêÂ§êÂ£o</strong> (mêÂ³dulo 3.3) sempre que a tarefa envolve um site onde dêÂ¡ para gastar dinheiro.</p>
+      <p data-ARCKHÉ-block="m4-1-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">No navegador, o agente age em seu nome, com a sua conta. Um clique errado num arquivo da pasta se desfaz; um "Confirmar compra" num site, nêÂ£o. Por isso o navegador pede regras mais firmes que o resto.</p>
+      <p data-ARCKHÉ-block="m4-1-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui escreveu as regras no <code>AGENTS.md</code> da <code>loja-rui</code>, assim vale para toda conversa. E usa o modo de permissêÂ£o <strong class="text-amber-400">Pedir aprovaêÂ§êÂ£o</strong> (mêÂ³dulo 3.3) sempre que a tarefa envolve um site onde dêÂ¡ para gastar dinheiro.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="SemêÂ¡foro de aêÂ§êÂµes no navegador. Verde, pode sozinho: ler, buscar, baixar relatêÂ³rio. Amarelo, pergunta antes: preencher formulêÂ¡rio, salvar rascunho. Vermelho, nunca sem vocêÂª: pagar, comprar, enviar, apagar, mudar senha.">
@@ -685,14 +685,14 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
         </div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-4-1#q1">
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-4-1#q1">
         <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): o Rui precisa puxar pedidos de um portal de fornecedor que nêÂ£o tem plugin nem API. O que fazer?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Colar usuêÂ¡rio e senha na conversa para o Codex entrar sozinho.</button>
-          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Desistir, porque o Codex sêÂ³ trabalha com sites que têÂªm integraêÂ§êÂ£o.</button>
-          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Fazer login ele mesmo no navegador do Codex e pedir a coleta com a regra "sêÂ³ leitura".</button>
+          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Colar usuêÂ¡rio e senha na conversa para o Codex entrar sozinho.</button>
+          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Desistir, porque o Codex sêÂ³ trabalha com sites que têÂªm integraêÂ§êÂ£o.</button>
+          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Fazer login ele mesmo no navegador do Codex e pedir a coleta com a regra "sêÂ³ leitura".</button>
         </div>
-        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -702,8 +702,8 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
         <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ</div><div class="text-sm font-semibold text-amber-400">No AGENTS.md</div><p class="text-xs text-neutral-400 mt-1">regra escrita uma vez</p></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -732,8 +732,8 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-amber-400">1. O navegador embutido</a></li>
         <li><a href="#topico-2" class="text-neutral-400 hover:text-amber-400">2. Login uma vez</a></li>
@@ -748,7 +748,7 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -761,7 +761,7 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -782,13 +782,13 @@ Regras: sêÂ³ leitura. NêÂ£o publique, nêÂ£o curta, nêÂ£o res
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        ARCKHê.registerCheck('modulo-4-1#q1', { answer: 2, explain: {
+        ARCKHÉ.registerCheck('modulo-4-1#q1', { answer: 2, explain: {
           '0': 'NêÂ£o. Senha nunca vai para a conversa. VocêÂª mesmo faz o login na aba do navegador e a sessêÂ£o fica salva.',
           '1': 'NêÂ£o. Para site sem integraêÂ§êÂ£o existe justamente o navegador embutido: ele usa o site como uma pessoa usaria.',
           '2': 'Isso. Login feito por ele, sessêÂ£o salva, e a regra "sêÂ³ leitura" impede o agente de mexer em pedidos ou pagamentos.'

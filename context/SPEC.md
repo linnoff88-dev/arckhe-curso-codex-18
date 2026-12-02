@@ -1,6 +1,6 @@
 # SPEC ê¢â¬â Codex: os 18 conceitos essenciais (formato-curso-v2)
 
-Curso ARCKHê AI (aberto e gratuito). TêÂ­tulo exato: **Codex: os 18 conceitos essenciais**. courseId = `cx18`.
+Curso ARCKHÉ AI (aberto e gratuito). TêÂ­tulo exato: **Codex: os 18 conceitos essenciais**. courseId = `cx18`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1ê¢â¬â#31 valem).
 Modelos congelados para copiar a estrutura: `~/projetos/curso-agent-runtime/context/corpos/modulo-1-1.html` (mêÂ³dulo) e `.../trilha1.html` (index de trilha). Copiar a ESTRUTURA e as classes, nunca o conteêÂºdo.
 
@@ -12,7 +12,7 @@ Modelos congelados para copiar a estrutura: `~/projetos/curso-agent-runtime/cont
 
 ## PêÂºblico e tom
 
-- Comunidade ARCKHê AI, 30+, jêÂ¡ usa ChatGPT/Claude no navegador, **nunca usou o Codex**, nêÂ£o êÂ© programador. Cada termo têÂ©cnico êÂ© definido na 1êÂª vez (box "ê°Å¸â â¢ Novo aqui?").
+- Comunidade ARCKHÉ AI, 30+, jêÂ¡ usa ChatGPT/Claude no navegador, **nunca usou o Codex**, nêÂ£o êÂ© programador. Cada termo têÂ©cnico êÂ© definido na 1êÂª vez (box "ê°Å¸â â¢ Novo aqui?").
 - Tom: direto, frases curtas, parêÂ¡grafos de 2ê¢â¬â4 linhas, sem coachzinho, portuguêÂªs correto com acentos. Imperativo nos têÂ­tulos dos têÂ³picos.
 - Personagens fixos:
   - **Paula, 45, consultora de RH**, trabalha sozinha. O projeto dela no Codex êÂ© a pasta `paula-escritorio` (clientes, propostas, modelos de e-mail, posts do LinkedIn).
@@ -77,7 +77,7 @@ Tag da imagem de abertura (logo depois do `</header>`, antes do grid principal):
 
 ## Estrutura de cada mêÂ³dulo (copiar do modelo congelado)
 
-`<!--TITLE: têÂ­tulo -->` na 1êÂª linha êÂ· breadcrumb êÂ· header com `data-ARCKHê-module`/`-track`, 4 stats, meter êÂ· figura de abertura êÂ· `<main>` com 6 `<section id="topico-N" data-ARCKHê-topic="modulo-T-M#topico-N">` (h2 `text-2xl font-bold flex-1` com o têÂ­tulo EXATO do mapa, botêÂ£o dêÂºvida, parêÂ¡grafos com `data-ARCKHê-block="mT-M-tN-pK"`, ê¢â°Â¥1 SVG, legenda, componentes variados, marcar-lido) êÂ· resumo êÂ· aside TOC êÂ· `<!--CHECKS-->` com `ARCKHê.registerCheck` do teste rêÂ¡pido.
+`<!--TITLE: têÂ­tulo -->` na 1êÂª linha êÂ· breadcrumb êÂ· header com `data-ARCKHÉ-module`/`-track`, 4 stats, meter êÂ· figura de abertura êÂ· `<main>` com 6 `<section id="topico-N" data-ARCKHÉ-topic="modulo-T-M#topico-N">` (h2 `text-2xl font-bold flex-1` com o têÂ­tulo EXATO do mapa, botêÂ£o dêÂºvida, parêÂ¡grafos com `data-ARCKHÉ-block="mT-M-tN-pK"`, ê¢â°Â¥1 SVG, legenda, componentes variados, marcar-lido) êÂ· resumo êÂ· aside TOC êÂ· `<!--CHECKS-->` com `ARCKHÉ.registerCheck` do teste rêÂ¡pido.
 Profundidade: 500ê¢â¬â850 linhas por arquivo de corpo montado; ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline (passos numerados), ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box "copia e cola" com **Objetivo / bloco / Como verificar** (rêÂ³tulo literal "Como verificar"), ê¢â°Â¥1 "ê°Å¸â â¢ Novo aqui?", 1 teste rêÂ¡pido de 3 opêÂ§êÂµes.
 êÅ¡ltimo mêÂ³dulo de cada trilha: botêÂ£o final aponta para a trilha seguinte (`../trilha<N+1>/index.html`); o 4.5 aponta para `../../index.html`.
 

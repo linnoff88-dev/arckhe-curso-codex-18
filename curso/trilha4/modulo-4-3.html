@@ -4,43 +4,43 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="cx18">
+  <meta name="ARCKHÉ-course" content="cx18">
   <title>Subagentes: delegue em paralelo | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,7 +64,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
@@ -156,7 +156,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -173,10 +173,10 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHê-appearance-pop { right: 0; }
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
@@ -191,9 +191,9 @@
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -208,40 +208,40 @@
           <a href="index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
             <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
+            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
               <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
-              <div class="ARCKHê-segment" aria-label="Tema">
-                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
+              <div class="ARCKHÉ-segment" aria-label="Tema">
+                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+              <div class="ARCKHÉ-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
-                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
+              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -262,7 +262,7 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-3" data-ARCKHê-track="4">
+  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MêâDULO 4.3 êÂ· CONCEITO 16 DE 18</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ÂÂ Subagentes: delegue em paralelo</h1>
@@ -273,9 +273,9 @@
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">MêÂ©dio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Escala</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:4-3" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.3">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+      <div data-ARCKHÉ-meter="modulo:4-3" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.3">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
       </div>
     </div>
   </header>
@@ -287,17 +287,17 @@
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHê-module="4-3" data-ARCKHê-track="4">
+  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-4-3#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-4-3#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Entenda o que êÂ© delegar</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Pense numa pesquisa com trêÂªs frentes. Feita por uma pessoa sêÂ³, ela anda em fila: termina a primeira, comeêÂ§a a segunda, depois a terceira. Com trêÂªs pessoas, cada uma pega uma frente e as trêÂªs terminam mais ou menos juntas.</p>
-      <p data-ARCKHê-block="m4-3-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">O Codex faz a mesma coisa. O agente com quem vocêÂª conversa pode disparar <strong class="text-amber-400">subagentes</strong>: ajudantes que recebem uma parte do trabalho, rodam o prêÂ³prio ciclo (pensar, agir, responder) e devolvem um relatêÂ³rio. Delegar êÂ© isso: dividir, entregar e cobrar o resultado.</p>
+      <p data-ARCKHÉ-block="m4-3-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Pense numa pesquisa com trêÂªs frentes. Feita por uma pessoa sêÂ³, ela anda em fila: termina a primeira, comeêÂ§a a segunda, depois a terceira. Com trêÂªs pessoas, cada uma pega uma frente e as trêÂªs terminam mais ou menos juntas.</p>
+      <p data-ARCKHÉ-block="m4-3-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">O Codex faz a mesma coisa. O agente com quem vocêÂª conversa pode disparar <strong class="text-amber-400">subagentes</strong>: ajudantes que recebem uma parte do trabalho, rodam o prêÂ³prio ciclo (pensar, agir, responder) e devolvem um relatêÂ³rio. Delegar êÂ© isso: dividir, entregar e cobrar o resultado.</p>
 
       <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6 mb-6">
         <h3 class="text-base font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Quatro palavras deste mêÂ³dulo</h3>
@@ -338,21 +338,21 @@
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> em cima, as trêÂªs frentes vermelhas vêÂªm uma atrêÂ¡s da outra. Embaixo, as trêÂªs azuis rodam lado a lado e o bloco êÂ¢mbar êÂ© o tempo de juntar. Os minutos sêÂ£o ilustrativos: o ganho real depende da tarefa.</p>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-4-3#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-4-3#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">Veja o agente principal e os ajudantes</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">VocêÂª nêÂ£o precisa saber programar para usar subagentes. Basta pedir com clareza: dizer quais sêÂ£o as partes e deixar claro que o principal <strong class="text-amber-400">nêÂ£o deve fazer sozinho</strong>, e sim disparar ajudantes.</p>
-      <p data-ARCKHê-block="m4-3-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreve um post por semana sobre RH e IA. Antes, gastava a manhêÂ£ de segunda pesquisando. Agora ela pede trêÂªs frentes ao mesmo tempo: o que mudou nas ferramentas, o que as empresas estêÂ£o fazendo e quais dêÂºvidas os profissionais de RH mais têÂªm.</p>
+      <p data-ARCKHÉ-block="m4-3-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">VocêÂª nêÂ£o precisa saber programar para usar subagentes. Basta pedir com clareza: dizer quais sêÂ£o as partes e deixar claro que o principal <strong class="text-amber-400">nêÂ£o deve fazer sozinho</strong>, e sim disparar ajudantes.</p>
+      <p data-ARCKHÉ-block="m4-3-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreve um post por semana sobre RH e IA. Antes, gastava a manhêÂ£ de segunda pesquisando. Agora ela pede trêÂªs frentes ao mesmo tempo: o que mudou nas ferramentas, o que as empresas estêÂ£o fazendo e quais dêÂºvidas os profissionais de RH mais têÂªm.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Diagrama em leque. No topo, o agente principal recebe o pedido da Paula. Dele saem trêÂªs linhas para trêÂªs ajudantes de cores diferentes: verde para ferramentas, azul para empresas, rosa para dêÂºvidas dos profissionais. Cada ajudante tem seu prêÂ³prio pequeno ciclo girando.">
@@ -396,21 +396,21 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
         <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-amber-400">Como verificar:</strong> na conversa devem aparecer trêÂªs ajudantes separados. No arquivo final, cada frente tem a sua seêÂ§êÂ£o, e os links abrem pêÂ¡ginas reais desta semana.</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-4-3#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-4-3#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Use um modelo mais barato nos ajudantes</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">TrêÂªs ajudantes trabalhando ao mesmo tempo gastam cota ao mesmo tempo. Se todos usarem o modelo mais forte, a sua cota semanal some rêÂ¡pido. A saêÂ­da êÂ© a mesma do mêÂ³dulo 3.1: <strong class="text-amber-400">modelo pela tarefa</strong>.</p>
-      <p data-ARCKHê-block="m4-3-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O principal planeja e junta, entêÂ£o merece o modelo mais forte, o GPT-6-Astra. Os ajudantes fazem buscas e resumos simples, entêÂ£o podem usar o GPT-6-Luna, rêÂ¡pido e econêÂ´mico. Basta dizer no pedido: <strong class="text-amber-400">"use GPT-6-Luna nos ajudantes"</strong>.</p>
+      <p data-ARCKHÉ-block="m4-3-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">TrêÂªs ajudantes trabalhando ao mesmo tempo gastam cota ao mesmo tempo. Se todos usarem o modelo mais forte, a sua cota semanal some rêÂ¡pido. A saêÂ­da êÂ© a mesma do mêÂ³dulo 3.1: <strong class="text-amber-400">modelo pela tarefa</strong>.</p>
+      <p data-ARCKHÉ-block="m4-3-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O principal planeja e junta, entêÂ£o merece o modelo mais forte, o GPT-6-Astra. Os ajudantes fazem buscas e resumos simples, entêÂ£o podem usar o GPT-6-Luna, rêÂ¡pido e econêÂ´mico. Basta dizer no pedido: <strong class="text-amber-400">"use GPT-6-Luna nos ajudantes"</strong>.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Dois cenêÂ¡rios com um medidor de cota semanal. êâ¬ esquerda, principal e trêÂªs ajudantes todos com GPT-6-Astra, e o medidor de cota quase vazio, em vermelho. êâ¬ direita, principal com GPT-6-Astra e trêÂªs ajudantes com GPT-6-Luna, e o medidor com bastante cota sobrando, em êÂ¢mbar.">
@@ -460,21 +460,21 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
         <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-amber-400">Como verificar:</strong> pergunte "qual modelo vocêÂª estêÂ¡ usando e qual modelo vai usar nos ajudantes?". A resposta deve citar Astra para ele e Luna para os ajudantes, se vocêÂª pediu assim.</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-4-3#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-4-3#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Acompanhe cada subagente</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando os ajudantes entram em aêÂ§êÂ£o, o aplicativo mostra <strong class="text-amber-400">marcadores coloridos</strong> na conversa, um para cada subagente, com o nome dele. Clicando num marcador, vocêÂª abre o registro daquele ajudante: o que ele pensou, que ferramentas usou e o que respondeu. O nome e o formato podem mudar entre versêÂµes.</p>
-      <p data-ARCKHê-block="m4-3-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">êâ° o mesmo "abrir o registro" do mêÂ³dulo 1.3, sêÂ³ que multiplicado. Vale olhar pelo menos uma vez cada ajudante nas primeiras tarefas: êÂ© assim que vocêÂª aprende a escrever instruêÂ§êÂµes melhores para eles.</p>
+      <p data-ARCKHÉ-block="m4-3-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando os ajudantes entram em aêÂ§êÂ£o, o aplicativo mostra <strong class="text-amber-400">marcadores coloridos</strong> na conversa, um para cada subagente, com o nome dele. Clicando num marcador, vocêÂª abre o registro daquele ajudante: o que ele pensou, que ferramentas usou e o que respondeu. O nome e o formato podem mudar entre versêÂµes.</p>
+      <p data-ARCKHÉ-block="m4-3-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">êâ° o mesmo "abrir o registro" do mêÂ³dulo 1.3, sêÂ³ que multiplicado. Vale olhar pelo menos uma vez cada ajudante nas primeiras tarefas: êÂ© assim que vocêÂª aprende a escrever instruêÂ§êÂµes melhores para eles.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Tela do aplicativo. Na conversa principal, trêÂªs marcadores coloridos lado a lado: verde, azul e rosa, cada um com o nome de um ajudante e um indicador de andamento. O marcador azul estêÂ¡ clicado e abre um painel lateral com o registro do ajudante: pensou, buscou, leu duas pêÂ¡ginas, respondeu.">
@@ -522,21 +522,21 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-4-3#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-4-3#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Junte os resultados</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando os ajudantes terminam, cada um entrega um relatêÂ³rio ao principal. A parte mais valiosa vem agora: <strong class="text-amber-400">juntar</strong>. O principal compara, tira repetiêÂ§êÂµes, aponta contradiêÂ§êÂµes e monta uma resposta sêÂ³.</p>
-      <p data-ARCKHê-block="m4-3-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui usou isso para comparar trêÂªs fornecedores de cimento: um ajudante por fornecedor, olhando preêÂ§o, prazo e frete. O principal juntou numa tabela êÂºnica e marcou o melhor custo total, nêÂ£o sêÂ³ o menor preêÂ§o do saco.</p>
+      <p data-ARCKHÉ-block="m4-3-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando os ajudantes terminam, cada um entrega um relatêÂ³rio ao principal. A parte mais valiosa vem agora: <strong class="text-amber-400">juntar</strong>. O principal compara, tira repetiêÂ§êÂµes, aponta contradiêÂ§êÂµes e monta uma resposta sêÂ³.</p>
+      <p data-ARCKHÉ-block="m4-3-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui usou isso para comparar trêÂªs fornecedores de cimento: um ajudante por fornecedor, olhando preêÂ§o, prazo e frete. O principal juntou numa tabela êÂºnica e marcou o melhor custo total, nêÂ£o sêÂ³ o menor preêÂ§o do saco.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Funil de junêÂ§êÂ£o. TrêÂªs relatêÂ³rios coloridos de fornecedores A, B e C entram pela esquerda num funil êÂ¢mbar. Dentro do funil, trêÂªs etapas: comparar, tirar repetiêÂ§êÂ£o, apontar conflito. Pela direita sai um êÂºnico documento: tabela final com o fornecedor recomendado destacado.">
@@ -596,21 +596,21 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
         <p class="text-neutral-300 text-sm">Subagente tambêÂ©m serve para opiniêÂ£o. A Paula pede a mesma proposta lida por trêÂªs ajudantes: "um como cliente desconfiado, um como diretor financeiro, um como candidato". O principal junta as crêÂ­ticas e ela ajusta o texto antes de enviar.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-4-3#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-4-3#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Saiba quando dividir e quando nêÂ£o</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Dividir tem custo: cada ajudante gasta cota para entender a tarefa, e o principal gasta mais para juntar. Em tarefa pequena, isso sai mais caro e mais lento do que fazer direto.</p>
-      <p data-ARCKHê-block="m4-3-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">TrêÂªs perguntas resolvem: <strong class="text-amber-400">as partes sêÂ£o independentes?</strong> Cada uma êÂ© grande o bastante? Elas mexem em arquivos diferentes? TrêÂªs "sim", divida. Um "nêÂ£o", faêÂ§a numa conversa sêÂ³.</p>
+      <p data-ARCKHÉ-block="m4-3-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Dividir tem custo: cada ajudante gasta cota para entender a tarefa, e o principal gasta mais para juntar. Em tarefa pequena, isso sai mais caro e mais lento do que fazer direto.</p>
+      <p data-ARCKHÉ-block="m4-3-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">TrêÂªs perguntas resolvem: <strong class="text-amber-400">as partes sêÂ£o independentes?</strong> Cada uma êÂ© grande o bastante? Elas mexem em arquivos diferentes? TrêÂªs "sim", divida. Um "nêÂ£o", faêÂ§a numa conversa sêÂ³.</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="êÂrvore de decisêÂ£o com trêÂªs perguntas em sequêÂªncia. Primeira: as partes sêÂ£o independentes? Segunda: cada parte êÂ© grande? Terceira: mexem em arquivos diferentes? Em cada pergunta, a resposta nêÂ£o leva a uma caixa vermelha: faêÂ§a numa conversa sêÂ³. TrêÂªs respostas sim levam êÂ  caixa êÂ¢mbar: dispare subagentes.">
@@ -673,18 +673,18 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
         </div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-4-3#q1">
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-4-3#q1">
         <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): em qual destas tarefas vale disparar subagentes?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Comparar preêÂ§o, prazo e frete de trêÂªs fornecedores e montar uma tabela final.</button>
-          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Trocar uma palavra no têÂ­tulo de um post.</button>
-          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Atualizar o mesmo arquivo de estoque com trêÂªs ajudantes ao mesmo tempo.</button>
+          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Comparar preêÂ§o, prazo e frete de trêÂªs fornecedores e montar uma tabela final.</button>
+          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Trocar uma palavra no têÂ­tulo de um post.</button>
+          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Atualizar o mesmo arquivo de estoque com trêÂªs ajudantes ao mesmo tempo.</button>
         </div>
-        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -713,8 +713,8 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-amber-400">1. Delegar</a></li>
         <li><a href="#topico-2" class="text-neutral-400 hover:text-amber-400">2. Principal e ajudantes</a></li>
@@ -729,7 +729,7 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -742,7 +742,7 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -763,13 +763,13 @@ No fim, junte tudo em linkedin/pesquisa-semana.md e sugira 3 ideias de post.</pr
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        ARCKHê.registerCheck('modulo-4-3#q1', { answer: 0, explain: {
+        ARCKHÉ.registerCheck('modulo-4-3#q1', { answer: 0, explain: {
           '0': 'Isso. SêÂ£o trêÂªs estudos independentes e grandes, cada ajudante pega um, e o principal junta numa tabela.',
           '1': 'NêÂ£o. êâ° uma tarefa pequena: dividir gastaria mais cota e tempo do que fazer direto.',
           '2': 'NêÂ£o. TrêÂªs ajudantes no mesmo arquivo atropelam as mudanêÂ§as uns dos outros. FaêÂ§a numa conversa sêÂ³.'

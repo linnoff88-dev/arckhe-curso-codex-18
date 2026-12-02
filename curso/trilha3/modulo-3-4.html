@@ -4,43 +4,43 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="cx18">
+  <meta name="ARCKHÉ-course" content="cx18">
   <title>Skills: receitas reutilizêÂ¡veis | Codex: os 18 conceitos</title>
-  <meta name="description" content="Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
+  <meta name="description" content="Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por vocêÂª ê¢â¬â projetos, regras, ciclo do agente, modelos, permissêÂµes, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,7 +64,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {"course":"cx18","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Projetos: a pasta que lembra de vocêÂª","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"AGENTS.md: as regras da casa","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"O ciclo do agente","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"/goal: um objetivo atêÂ© o fim","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Ambientes","modules":[{"id":"2-1","title":"Local, nuvem e celular","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Worktrees: cêÂ³pias para testar sem medo","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A pasta .codex: configuraêÂ§êÂµes","topics":6,"href":"curso/trilha2/modulo-2-3.html"}]},{"n":"3","title":"Controle","modules":[{"id":"3-1","title":"Modelos: forêÂ§a e custo","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"EsforêÂ§o e modo rêÂ¡pido","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PermissêÂµes: quanto ele faz sozinho","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Skills: receitas reutilizêÂ¡veis","topics":6,"href":"curso/trilha3/modulo-3-4.html"},{"id":"3-5","title":"A pasta .agents e a vinda do Claude Code","topics":6,"href":"curso/trilha3/modulo-3-5.html"},{"id":"3-6","title":"Plugins: conecte seus aplicativos","topics":6,"href":"curso/trilha3/modulo-3-6.html"}]},{"n":"4","title":"Ferramentas e escala","modules":[{"id":"4-1","title":"Navegador: o Codex usa sites por vocêÂª","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Sites: do localhost para o mundo","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Subagentes: delegue em paralelo","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Tarefas agendadas: o Codex no piloto","topics":6,"href":"curso/trilha4/modulo-4-4.html"},{"id":"4-5","title":"Modo de voz: tudo junto","topics":6,"href":"curso/trilha4/modulo-4-5.html"}]}]}
   </script>
 
@@ -156,7 +156,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -173,10 +173,10 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHê-appearance-pop { right: 0; }
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
@@ -191,9 +191,9 @@
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -208,40 +208,40 @@
           <a href="../trilha4/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Ferramentas e escala</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
             <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
+            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
               <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
-              <div class="ARCKHê-segment" aria-label="Tema">
-                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
+              <div class="ARCKHÉ-segment" aria-label="Tema">
+                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+              <div class="ARCKHÉ-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
-                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
+              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -262,7 +262,7 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-4" data-ARCKHê-track="3">
+  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.4 êÂ· CONCEITO 11 DE 18</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ÂÂ³ Skills: receitas reutilizêÂ¡veis</h1>
@@ -273,9 +273,9 @@
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Personalizar</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:3-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 3.4">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+      <div data-ARCKHÉ-meter="modulo:3-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 3.4">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
       </div>
     </div>
   </header>
@@ -287,17 +287,17 @@
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHê-module="3-4" data-ARCKHê-track="3">
+  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-3-4#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-3-4#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Entenda a skill como receita</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Pense numa panqueca. Na primeira vez ela queimou. VocêÂª anotou na receita: "30 segundos a menos de cada lado". Na segunda saiu boa. Na terceira vocêÂª nem pensa: segue a receita.</p>
-      <p data-ARCKHê-block="m3-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Uma <strong class="text-purple-400">skill</strong> funciona assim. êâ° uma receita escrita para o Codex: o que fazer, em que ordem, com que cuidados. A Paula tem uma skill para responder candidatos; o Rui, uma para montar a promoêÂ§êÂ£o da semana. Cada correêÂ§êÂ£o entra na receita, e a prêÂ³xima vez sai melhor.</p>
+      <p data-ARCKHÉ-block="m3-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Pense numa panqueca. Na primeira vez ela queimou. VocêÂª anotou na receita: "30 segundos a menos de cada lado". Na segunda saiu boa. Na terceira vocêÂª nem pensa: segue a receita.</p>
+      <p data-ARCKHÉ-block="m3-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Uma <strong class="text-purple-400">skill</strong> funciona assim. êâ° uma receita escrita para o Codex: o que fazer, em que ordem, com que cuidados. A Paula tem uma skill para responder candidatos; o Rui, uma para montar a promoêÂ§êÂ£o da semana. Cada correêÂ§êÂ£o entra na receita, e a prêÂ³xima vez sai melhor.</p>
 
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? TrêÂªs palavras deste mêÂ³dulo</h3>
@@ -354,21 +354,21 @@
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-3-4#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-3-4#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">Abra um SKILL.md por dentro</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda skill tem duas partes. No topo, entre duas linhas de trêÂªs traêÂ§os (<code>---</code>), ficam os <strong class="text-purple-400">metadados</strong>: o nome e uma descriêÂ§êÂ£o de quando usar. Embaixo, as <strong class="text-purple-400">instruêÂ§êÂµes</strong>, em texto comum.</p>
-      <p data-ARCKHê-block="m3-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">O detalhe que mais importa: o Codex nêÂ£o lêÂª todas as receitas inteiras o tempo todo. Ele olha sêÂ³ a descriêÂ§êÂ£o de cada uma e decide qual serve. Por isso a descriêÂ§êÂ£o precisa dizer, com clareza, <strong class="text-purple-400">em que situaêÂ§êÂ£o</strong> a skill entra.</p>
+      <p data-ARCKHÉ-block="m3-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda skill tem duas partes. No topo, entre duas linhas de trêÂªs traêÂ§os (<code>---</code>), ficam os <strong class="text-purple-400">metadados</strong>: o nome e uma descriêÂ§êÂ£o de quando usar. Embaixo, as <strong class="text-purple-400">instruêÂ§êÂµes</strong>, em texto comum.</p>
+      <p data-ARCKHÉ-block="m3-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">O detalhe que mais importa: o Codex nêÂ£o lêÂª todas as receitas inteiras o tempo todo. Ele olha sêÂ³ a descriêÂ§êÂ£o de cada uma e decide qual serve. Por isso a descriêÂ§êÂ£o precisa dizer, com clareza, <strong class="text-purple-400">em que situaêÂ§êÂ£o</strong> a skill entra.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 290" class="w-full h-auto" role="img" aria-label="Anatomia de um arquivo SKILL.md. Uma folha dividida em duas faixas. Faixa de cima, entre linhas de trêÂªs traêÂ§os: name e description, marcada como o que o Codex lêÂª para decidir. Faixa de baixo: regras e passos, marcada como o que ele segue depois de escolher a skill.">
@@ -432,21 +432,21 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
         <p class="text-neutral-300 text-sm">Uma skill pode ter cinco linhas ou duas pêÂ¡ginas. Comece curta, com as regras que vocêÂª mais repete. Ela cresce sozinha, a cada correêÂ§êÂ£o que vocêÂª fizer.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-3-4#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-3-4#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Crie sua primeira skill</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">O jeito mais fêÂ¡cil nêÂ£o êÂ© escrever a skill do zero. êâ° fazer a tarefa uma vez com o Codex, ajustar atêÂ© ficar do seu gosto e, no fim, pedir: <strong class="text-purple-400">"transforme isso numa skill"</strong>. Ele jêÂ¡ viu o que deu certo e escreve a receita a partir daêÂ­.</p>
-      <p data-ARCKHê-block="m3-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui fez assim com a promoêÂ§êÂ£o da semana. Na segunda-feira, levou meia hora de idas e vindas atêÂ© o texto ficar bom. No fim, pediu a skill. Na segunda seguinte, a promoêÂ§êÂ£o saiu em dois minutos.</p>
+      <p data-ARCKHÉ-block="m3-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">O jeito mais fêÂ¡cil nêÂ£o êÂ© escrever a skill do zero. êâ° fazer a tarefa uma vez com o Codex, ajustar atêÂ© ficar do seu gosto e, no fim, pedir: <strong class="text-purple-400">"transforme isso numa skill"</strong>. Ele jêÂ¡ viu o que deu certo e escreve a receita a partir daêÂ­.</p>
+      <p data-ARCKHÉ-block="m3-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui fez assim com a promoêÂ§êÂ£o da semana. Na segunda-feira, levou meia hora de idas e vindas atêÂ© o texto ficar bom. No fim, pediu a skill. Na segunda seguinte, a promoêÂ§êÂ£o saiu em dois minutos.</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
@@ -507,21 +507,21 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
         <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a pasta nova aparece dentro de <code>.agents/skills/</code>. Abra o <code>SKILL.md</code> e procure, uma por uma, as correêÂ§êÂµes que vocêÂª fez na conversa. Se faltar alguma, peêÂ§a "inclua tambêÂ©m a regra de &lt;tal coisa&gt;".</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-3-4#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-3-4#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Chame a skill por texto ou por barra</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem dois jeitos de usar uma skill. O primeiro êÂ© sêÂ³ pedir, em portuguêÂªs: "faêÂ§a a descriêÂ§êÂ£o deste post". O Codex compara o pedido com as descriêÂ§êÂµes das skills e escolhe a que encaixa.</p>
-      <p data-ARCKHê-block="m3-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">O segundo êÂ© chamar pelo nome, com uma <strong class="text-purple-400">barra</strong> na frente: <code>/descricao-post</code>. êâ° o jeito garantido, porque vocêÂª nêÂ£o deixa a escolha com ele. Use quando tiver muitas skills parecidas ou quando quiser ter certeza.</p>
+      <p data-ARCKHÉ-block="m3-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Existem dois jeitos de usar uma skill. O primeiro êÂ© sêÂ³ pedir, em portuguêÂªs: "faêÂ§a a descriêÂ§êÂ£o deste post". O Codex compara o pedido com as descriêÂ§êÂµes das skills e escolhe a que encaixa.</p>
+      <p data-ARCKHÉ-block="m3-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">O segundo êÂ© chamar pelo nome, com uma <strong class="text-purple-400">barra</strong> na frente: <code>/descricao-post</code>. êâ° o jeito garantido, porque vocêÂª nêÂ£o deixa a escolha com ele. Use quando tiver muitas skills parecidas ou quando quiser ter certeza.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Dois caminhos atêÂ© a mesma skill. Caminho de cima, por texto: o pedido em portuguêÂªs passa por uma lupa que compara com as descriêÂ§êÂµes de trêÂªs skills e acende a que combina. Caminho de baixo, por barra: o comando barra descricao-post vai direto para a skill, sem lupa.">
@@ -577,21 +577,21 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
         <p class="text-neutral-300 text-sm">Se o resultado saiu fora do padrêÂ£o, pergunte "vocêÂª usou alguma skill nesta resposta?". Se ele disser que nêÂ£o, o problema quase sempre êÂ© a descriêÂ§êÂ£o. Melhore a frase de "quando usar" ou chame pela barra.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-3-4#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-3-4#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Melhore a skill com feedback</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Nenhuma skill nasce perfeita. A diferenêÂ§a estêÂ¡ no hêÂ¡bito: toda vez que o resultado nêÂ£o sair do jeito que vocêÂª quer, em vez de sêÂ³ corrigir aquele texto, vocêÂª corrige <strong class="text-purple-400">a receita</strong>.</p>
-      <p data-ARCKHê-block="m3-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula notou que as respostas aos candidatos saêÂ­am formais demais. Disse: "gostei da estrutura, mas o tom ficou frio; atualize a skill para usar o primeiro nome do candidato e uma frase de agradecimento". Desde entêÂ£o, todas saem assim.</p>
+      <p data-ARCKHÉ-block="m3-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Nenhuma skill nasce perfeita. A diferenêÂ§a estêÂ¡ no hêÂ¡bito: toda vez que o resultado nêÂ£o sair do jeito que vocêÂª quer, em vez de sêÂ³ corrigir aquele texto, vocêÂª corrige <strong class="text-purple-400">a receita</strong>.</p>
+      <p data-ARCKHÉ-block="m3-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula notou que as respostas aos candidatos saêÂ­am formais demais. Disse: "gostei da estrutura, mas o tom ficou frio; atualize a skill para usar o primeiro nome do candidato e uma frase de agradecimento". Desde entêÂ£o, todas saem assim.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Escada de versêÂµes de uma skill. VersêÂ£o 1: regras bêÂ¡sicas, nota 6. VersêÂ£o 2: mais o primeiro nome do candidato, nota 8. VersêÂ£o 3: mais a frase de agradecimento, nota 9. Cada degrau sobe com um feedback anotado ao lado.">
@@ -632,21 +632,21 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
         <p class="text-neutral-300 text-sm">SêÂ³ criticar faz o Codex mudar coisas que estavam boas. Dizer "mantenha a estrutura em trêÂªs parêÂ¡grafos" protege o que jêÂ¡ funciona enquanto ele conserta o resto.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-3-4#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-3-4#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Encadeie skills num fluxo maior</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando vocêÂª tem algumas skills, elas comeêÂ§am a trabalhar juntas. A saêÂ­da de uma vira a entrada da outra. VocêÂª faz um pedido grande e o Codex usa vêÂ¡rias receitas em sequêÂªncia.</p>
-      <p data-ARCKHê-block="m3-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula grava uma conversa de dez minutos sobre entrevistas de emprego. Pede: "a partir desta transcriêÂ§êÂ£o, faêÂ§a a descriêÂ§êÂ£o, o post do LinkedIn e um artigo com imagens". O Codex usa trêÂªs skills, uma depois da outra. No fim, ela pergunta "que skills vocêÂª usou?" e ele lista as trêÂªs.</p>
+      <p data-ARCKHÉ-block="m3-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando vocêÂª tem algumas skills, elas comeêÂ§am a trabalhar juntas. A saêÂ­da de uma vira a entrada da outra. VocêÂª faz um pedido grande e o Codex usa vêÂ¡rias receitas em sequêÂªncia.</p>
+      <p data-ARCKHÉ-block="m3-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula grava uma conversa de dez minutos sobre entrevistas de emprego. Pede: "a partir desta transcriêÂ§êÂ£o, faêÂ§a a descriêÂ§êÂ£o, o post do LinkedIn e um artigo com imagens". O Codex usa trêÂªs skills, uma depois da outra. No fim, ela pergunta "que skills vocêÂª usou?" e ele lista as trêÂªs.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="Linha de montagem com quatro estaêÂ§êÂµes. GravaêÂ§êÂ£o da Paula, depois skill descricao-post, depois skill post-linkedin, depois skill artigo-com-imagens. Uma esteira ciano liga as estaêÂ§êÂµes e no fim sai um pacote com trêÂªs entregas.">
@@ -684,18 +684,18 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> cada skill da êÂºltima coluna funciona sozinha. Crie e acerte uma por vez; sêÂ³ depois peêÂ§a o fluxo inteiro.</p>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-3-4#q1">
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-4#q1">
         <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): o que o Codex lêÂª para decidir se uma skill serve para o seu pedido?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">A skill inteira, todas as vezes, do comeêÂ§o ao fim.</button>
-          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Os metadados do topo: o nome e a descriêÂ§êÂ£o de quando usar.</button>
-          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">SêÂ³ o nome da pasta onde a skill estêÂ¡ guardada.</button>
+          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">A skill inteira, todas as vezes, do comeêÂ§o ao fim.</button>
+          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Os metadados do topo: o nome e a descriêÂ§êÂ£o de quando usar.</button>
+          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">SêÂ³ o nome da pasta onde a skill estêÂ¡ guardada.</button>
         </div>
-        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -724,8 +724,8 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-purple-400">1. Skill = receita</a></li>
         <li><a href="#topico-2" class="text-neutral-400 hover:text-purple-400">2. Dentro do SKILL.md</a></li>
@@ -740,7 +740,7 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>Codex: os 18 conceitos êÂ· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       
     </div>
   </footer>
@@ -753,7 +753,7 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -774,13 +774,13 @@ description: Use quando eu pedir a descriêÂ§êÂ£o de um post, de uma gr
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        ARCKHê.registerCheck('modulo-3-4#q1', { answer: 1, explain: {
+        ARCKHÉ.registerCheck('modulo-3-4#q1', { answer: 1, explain: {
           '0': 'NêÂ£o. Ler todas as receitas inteiras o tempo todo seria lento. Ele olha primeiro sêÂ³ o topo de cada uma.',
           '1': 'Isso. O nome e a descriêÂ§êÂ£o de quando usar sêÂ£o a etiqueta da receita. DescriêÂ§êÂ£o clara = skill escolhida na hora certa.',
           '2': 'NêÂ£o. O nome da pasta ajuda vocêÂª a organizar, mas quem decide êÂ© a descriêÂ§êÂ£o escrita nos metadados.'
