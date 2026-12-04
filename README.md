@@ -19,6 +19,6 @@ Manutenção: edite `context/corpos/`, rode `python3 scripts/montar.py` e `pytho
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-codex-18/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-codex-18/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-codex-18/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-codex-18/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-codex-18/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-codex-18/)

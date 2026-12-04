@@ -1,226 +1,198 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <!--TITLE: AGENTS.md: as regras da casa -->
-  <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+  <nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-emerald-400">InêÂ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-emerald-400">Início</a><span>/</span>
       <a href="index.html" class="hover:text-emerald-400">Trilha 1</a><span>/</span>
-      <span class="text-emerald-400">MêÂ³dulo 1.2</span>
+      <span class="text-emerald-400">Módulo 1.2</span>
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
+  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="1-2" data-inema-track="1">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.2 êÂ· CONCEITO 2 DE 18</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÅ AGENTS.md: as regras da casa</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Um êÂºnico arquivo de texto na raiz do projeto diz ao Codex quem vocêÂª êÂ©, como ele deve trabalhar e onde achar cada coisa. Ele lêÂª esse arquivo antes de cada conversa nova.</p>
+      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.2 · CONCEITO 2 DE 18</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">📜 AGENTS.md: as regras da casa</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">Um único arquivo de texto na raiz do projeto diz ao Codex quem você é, como ele deve trabalhar e onde achar cada coisa. Ele lê esse arquivo antes de cada conversa nova.</p>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">Nível</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHÉ-meter="modulo:1-2" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 1.2">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
-        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+      <div data-inema-meter="modulo:1-2" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do módulo 1.2">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac>0 de 6</span><span data-inema-meter-pct>0%</span></div>
+        <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
     <figure class="rounded-2xl overflow-hidden border border-emerald-500/30">
-      <img src="assets/img/modulo-1-2.png" alt="IlustraêÂ§êÂ£o: na porta de entrada de um escritêÂ³rio hêÂ¡ um quadro de regras pendurado, e um assistente o lêÂª antes de comeêÂ§ar o dia. O quadro êÂ© o AGENTS.md: as regras que o Codex lêÂª antes de qualquer pedido." class="w-full h-auto" loading="lazy" width="1536" height="640">
+      <img src="assets/img/modulo-1-2.png" alt="Ilustração: na porta de entrada de um escritório há um quadro de regras pendurado, e um assistente o lê antes de começar o dia. O quadro é o AGENTS.md: as regras que o Codex lê antes de qualquer pedido." class="w-full h-auto" loading="lazy" width="1536" height="640">
     </figure>
   </div>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
+  <main id="conteudo" class="min-w-0" data-inema-module="1-2" data-inema-track="1">
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHÉ-topic="modulo-1-2#topico-1" class="mb-16">
+    <section id="topico-1" data-inema-topic="modulo-1-2#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold flex-1">Descubra o que êÂ© um arquivo .md</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Descubra o que é um arquivo .md</h2>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">O nome assusta, mas o arquivo êÂ© simples. AGENTS.md êÂ© um arquivo de texto comum, que vocêÂª abre no Bloco de Notas. A terminaêÂ§êÂ£o <code>.md</code> sêÂ³ avisa que ele usa um jeito leve de marcar têÂ­tulos e listas.</p>
-      <p data-ARCKHÉ-block="m1-2-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Esse jeito se chama <strong class="text-emerald-400">Markdown</strong>. VocêÂª escreve normalmente e usa trêÂªs ou quatro sêÂ­mbolos para dar forma ao texto. As IAs leem Markdown muito bem, e por isso ele virou o formato padrêÂ£o de instruêÂ§êÂµes.</p>
+      <p data-inema-block="m1-2-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">O nome assusta, mas o arquivo é simples. AGENTS.md é um arquivo de texto comum, que você abre no Bloco de Notas. A terminação <code>.md</code> só avisa que ele usa um jeito leve de marcar títulos e listas.</p>
+      <p data-inema-block="m1-2-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Esse jeito se chama <strong class="text-emerald-400">Markdown</strong>. Você escreve normalmente e usa três ou quatro símbolos para dar forma ao texto. As IAs leem Markdown muito bem, e por isso ele virou o formato padrão de instruções.</p>
 
       <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-        <h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Quatro palavras deste mêÂ³dulo</h3>
+        <h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">🆕</span> Novo aqui? Quatro palavras deste módulo</h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li><strong>Markdown (.md)</strong> ê¢â¬â texto simples com marcas leves: <code>#</code> para têÂ­tulo, <code>-</code> para item de lista, <code>**palavra**</code> para negrito.</li>
-          <li><strong>AGENTS.md</strong> ê¢â¬â o arquivo de regras do projeto. Fica na raiz da pasta e o Codex lêÂª antes de comeêÂ§ar.</li>
-          <li><strong>Raiz</strong> ê¢â¬â o primeiro nêÂ­vel da pasta do projeto, fora de qualquer subpasta.</li>
-          <li><strong>Mapa de rotas</strong> ê¢â¬â uma lista no AGENTS.md que diz em qual subpasta estêÂ¡ cada tipo de informaêÂ§êÂ£o.</li>
+          <li><strong>Markdown (.md)</strong> — texto simples com marcas leves: <code>#</code> para título, <code>-</code> para item de lista, <code>**palavra**</code> para negrito.</li>
+          <li><strong>AGENTS.md</strong> — o arquivo de regras do projeto. Fica na raiz da pasta e o Codex lê antes de começar.</li>
+          <li><strong>Raiz</strong> — o primeiro nível da pasta do projeto, fora de qualquer subpasta.</li>
+          <li><strong>Mapa de rotas</strong> — uma lista no AGENTS.md que diz em qual subpasta está cada tipo de informação.</li>
         </ul>
       </div>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="Um arquivo AGENTS.md aberto, com anotaêÂ§êÂµes ao lado. A linha que comeêÂ§a com cerquilha vira têÂ­tulo. As linhas com hêÂ­fen viram itens de lista. A palavra entre dois asteriscos fica em negrito. Do lado direito, o mesmo texto jêÂ¡ formatado.">
+        <svg viewBox="0 0 800 270" class="w-full h-auto" role="img" aria-label="Um arquivo AGENTS.md aberto, com anotações ao lado. A linha que começa com cerquilha vira título. As linhas com hífen viram itens de lista. A palavra entre dois asteriscos fica em negrito. Do lado direito, o mesmo texto já formatado.">
           <defs>
             <pattern id="m12a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="m12a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
+            <marker id="m12a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m12a-grid)"/>
           <rect x="30" y="25" width="340" height="220" rx="14" fill="#111827" stroke="#34d399" stroke-width="2"/>
-          <text x="50" y="50" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="12">AGENTS.md (como vocêÂª escreve)</text>
+          <text x="50" y="50" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="12">AGENTS.md (como você escreve)</text>
           <g font-family="ui-monospace,monospace" font-size="12" fill="#d1d5db">
-            <text x="50" y="85" fill="#a7f3d0"># EscritêÂ³rio da Paula</text>
-            <text x="50" y="115">- Responda em portuguêÂªs</text>
+            <text x="50" y="85" fill="#a7f3d0"># Escritório da Paula</text>
+            <text x="50" y="115">- Responda em português</text>
             <text x="50" y="140">- Tom cordial e direto</text>
             <text x="50" y="170">**Nunca** apague arquivos</text>
             <text x="50" y="195">de clientes/ sem perguntar</text>
           </g>
-          <line x1="380" y1="135" x2="420" y2="135" stroke="#697B93" stroke-width="2.5" marker-end="url(#m12a-arrow)"/>
-          <rect x="430" y="25" width="340" height="220" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+          <line x1="380" y1="135" x2="420" y2="135" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m12a-arrow)"/>
+          <rect x="430" y="25" width="340" height="220" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
           <text x="450" y="50" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="12">Como fica formatado</text>
           <g font-family="Inter,sans-serif" fill="#e5e7eb">
-            <text x="450" y="88" font-size="18" font-weight="700" fill="#bae6fd">EscritêÂ³rio da Paula</text>
-            <text x="455" y="117" font-size="12">ê¢â¬Â¢ Responda em portuguêÂªs</text>
-            <text x="455" y="142" font-size="12">ê¢â¬Â¢ Tom cordial e direto</text>
+            <text x="450" y="88" font-size="18" font-weight="700" fill="#bae6fd">Escritório da Paula</text>
+            <text x="455" y="117" font-size="12">• Responda em português</text>
+            <text x="455" y="142" font-size="12">• Tom cordial e direto</text>
             <text x="450" y="172" font-size="12"><tspan font-weight="700" fill="#7dd3fc">Nunca</tspan> apague arquivos</text>
             <text x="450" y="197" font-size="12">de clientes/ sem perguntar</text>
           </g>
           <g font-family="Inter,sans-serif" font-size="10" fill="#6ee7b7">
-            <text x="230" y="85"># = têÂ­tulo</text>
+            <text x="230" y="85"># = título</text>
             <text x="250" y="128">- = lista</text>
             <text x="270" y="170">** = negrito</text>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> êÂ  esquerda estêÂ¡ o texto cru, do jeito que vocêÂª digita. êâ¬ direita, o mesmo texto com as marcas aplicadas. O Codex entende os dois lados: as marcas sêÂ³ ajudam a separar assuntos.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> à esquerda está o texto cru, do jeito que você digita. À direita, o mesmo texto com as marcas aplicadas. O Codex entende os dois lados: as marcas só ajudam a separar assuntos.</p>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> NêÂ£o precisa decorar Markdown</h3>
-        <p class="text-neutral-300 text-sm">Se esquecer um sêÂ­mbolo, nada quebra. Um AGENTS.md escrito como e-mail comum tambêÂ©m funciona. TêÂ­tulos e listas sêÂ³ deixam o arquivo mais fêÂ¡cil de revisar depois, por vocêÂª e pelo agente.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Não precisa decorar Markdown</h3>
+        <p class="text-neutral-300 text-sm">Se esquecer um símbolo, nada quebra. Um AGENTS.md escrito como e-mail comum também funciona. Títulos e listas só deixam o arquivo mais fácil de revisar depois, por você e pelo agente.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHÉ-topic="modulo-1-2#topico-2" class="mb-16">
+    <section id="topico-2" data-inema-topic="modulo-1-2#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold flex-1">Entenda quando o Codex lêÂª o AGENTS.md</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Entenda quando o Codex lê o AGENTS.md</h2>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda vez que vocêÂª abre uma conversa nova num projeto, o Codex lêÂª o AGENTS.md <strong class="text-emerald-400">antes</strong> da sua primeira mensagem. VocêÂª nêÂ£o precisa pedir nem anexar nada.</p>
-      <p data-ARCKHÉ-block="m1-2-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">Na prêÂ¡tica, o que estêÂ¡ escrito ali ele sabe sempre. êâ° como o crachêÂ¡ e o manual que um funcionêÂ¡rio novo recebe na porta: antes de atender o primeiro cliente, ele jêÂ¡ sabe as regras da casa.</p>
+      <p data-inema-block="m1-2-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Toda vez que você abre uma conversa nova num projeto, o Codex lê o AGENTS.md <strong class="text-emerald-400">antes</strong> da sua primeira mensagem. Você não precisa pedir nem anexar nada.</p>
+      <p data-inema-block="m1-2-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">Na prática, o que está escrito ali ele sabe sempre. É como o crachá e o manual que um funcionário novo recebe na porta: antes de atender o primeiro cliente, ele já sabe as regras da casa.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Fluxo da esquerda para a direita. Primeiro, a conversa nova êÂ© aberta. Segundo, o Codex lêÂª o AGENTS.md, em destaque. Terceiro, chega a mensagem da Paula. Quarto, sai a resposta jêÂ¡ seguindo as regras.">
+        <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Fluxo da esquerda para a direita. Primeiro, a conversa nova é aberta. Segundo, o Codex lê o AGENTS.md, em destaque. Terceiro, chega a mensagem da Paula. Quarto, sai a resposta já seguindo as regras.">
           <defs>
             <pattern id="m12b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
+            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m12b-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <rect x="25" y="80" width="160" height="70" rx="12" fill="#111827" stroke="#6b7280" stroke-width="2"/>
             <text x="105" y="110" fill="#e5e7eb" font-size="13">1. conversa nova</text><text x="105" y="130" fill="#9ca3af" font-size="11">no projeto</text>
             <g filter="url(#m12b-glow)"><rect x="220" y="70" width="170" height="90" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2.5"/></g>
-            <text x="305" y="105" fill="#34d399" font-size="13" font-weight="600">2. lêÂª AGENTS.md</text><text x="305" y="127" fill="#a7f3d0" font-size="11">antes de tudo</text>
-            <rect x="425" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
+            <text x="305" y="105" fill="#34d399" font-size="13" font-weight="600">2. lê AGENTS.md</text><text x="305" y="127" fill="#a7f3d0" font-size="11">antes de tudo</text>
+            <rect x="425" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
             <text x="505" y="110" fill="#bae6fd" font-size="13">3. sua mensagem</text><text x="505" y="130" fill="#7dd3fc" font-size="11">"escreva a proposta"</text>
-            <rect x="620" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
-            <text x="700" y="110" fill="#bae6fd" font-size="13">4. resposta</text><text x="700" y="130" fill="#7dd3fc" font-size="11">jêÂ¡ no seu padrêÂ£o</text>
+            <rect x="620" y="80" width="160" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <text x="700" y="110" fill="#bae6fd" font-size="13">4. resposta</text><text x="700" y="130" fill="#7dd3fc" font-size="11">já no seu padrão</text>
             <text x="305" y="195" fill="#6ee7b7" font-size="11">acontece em TODA conversa nova</text>
           </g>
-          <g stroke="#697B93" stroke-width="2" fill="none">
+          <g stroke="#38bdf8" stroke-width="2" fill="none">
             <line class="wf-flow" x1="187" y1="115" x2="216" y2="115" marker-end="url(#m12b-arrow)"/>
             <line class="wf-flow" x1="392" y1="115" x2="421" y2="115" marker-end="url(#m12b-arrow)"/>
             <line class="wf-flow" x1="587" y1="115" x2="616" y2="115" marker-end="url(#m12b-arrow)"/>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o passo 2 acontece sozinho e antes do passo 3. Por isso a resposta do passo 4 jêÂ¡ sai no tom e nas regras que vocêÂª definiu, mesmo que a sua mensagem seja curta.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o passo 2 acontece sozinho e antes do passo 3. Por isso a resposta do passo 4 já sai no tom e nas regras que você definiu, mesmo que a sua mensagem seja curta.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-          <h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ O que entra no AGENTS.md</h3>
+          <h3 class="font-semibold text-emerald-400 mb-3">✓ O que entra no AGENTS.md</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>ê¢Åâ O que vale em toda conversa do projeto</li>
-            <li>ê¢Åâ Tom, idioma, formato de entrega</li>
-            <li>ê¢Åâ O que ele nunca deve fazer</li>
-            <li>ê¢Åâ Onde fica cada tipo de arquivo</li>
+            <li>✓ O que vale em toda conversa do projeto</li>
+            <li>✓ Tom, idioma, formato de entrega</li>
+            <li>✓ O que ele nunca deve fazer</li>
+            <li>✓ Onde fica cada tipo de arquivo</li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ O que nêÂ£o entra</h3>
+          <h3 class="font-semibold text-red-400 mb-3">✗ O que não entra</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>ê¢Åâ O pedido de hoje ("escreva a proposta da Acme")</li>
-            <li>ê¢Åâ Textos enormes que ele jêÂ¡ acha nas subpastas</li>
-            <li>ê¢Åâ Senhas, chaves e dados bancêÂ¡rios</li>
-            <li>ê¢Åâ Regras que valem sêÂ³ para outro projeto</li>
+            <li>✗ O pedido de hoje ("escreva a proposta da Acme")</li>
+            <li>✗ Textos enormes que ele já acha nas subpastas</li>
+            <li>✗ Senhas, chaves e dados bancários</li>
+            <li>✗ Regras que valem só para outro projeto</li>
           </ul>
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHÉ-topic="modulo-1-2#topico-3" class="mb-16">
+    <section id="topico-3" data-inema-topic="modulo-1-2#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold flex-1">Escreva quem vocêÂª êÂ© e o que o agente faz</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Escreva quem você é e o que o agente faz</h2>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">A primeira parte do AGENTS.md responde duas perguntas: quem êÂ© vocêÂª e qual êÂ© o papel do agente. Parece êÂ³bvio, mas muda tudo. Sem isso, ele escreve para "qualquer pessoa".</p>
-      <p data-ARCKHÉ-block="m1-2-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreveu: "VocêÂª êÂ© o assistente do escritêÂ³rio da Paula, consultora de RH que trabalha sozinha. Seu trabalho êÂ© poupar o tempo dela com a operaêÂ§êÂ£o, para ela focar nos clientes". Em seguida vêÂªm as <strong class="text-emerald-400">regras de trabalho</strong> e as de <strong class="text-emerald-400">seguranêÂ§a</strong>.</p>
+      <p data-inema-block="m1-2-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">A primeira parte do AGENTS.md responde duas perguntas: quem é você e qual é o papel do agente. Parece óbvio, mas muda tudo. Sem isso, ele escreve para "qualquer pessoa".</p>
+      <p data-inema-block="m1-2-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">A Paula escreveu: "Você é o assistente do escritório da Paula, consultora de RH que trabalha sozinha. Seu trabalho é poupar o tempo dela com a operação, para ela focar nos clientes". Em seguida vêm as <strong class="text-emerald-400">regras de trabalho</strong> e as de <strong class="text-emerald-400">segurança</strong>.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="O AGENTS.md visto como uma pilha de quatro blocos. De baixo para cima: quem êÂ© vocêÂª, papel do agente, regras de trabalho e seguranêÂ§a. No topo, o mapa de rotas, em destaque azul, que serêÂ¡ visto no prêÂ³ximo têÂ³pico.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="O AGENTS.md visto como uma pilha de quatro blocos. De baixo para cima: quem é você, papel do agente, regras de trabalho e segurança. No topo, o mapa de rotas, em destaque azul, que será visto no próximo tópico.">
           <defs>
             <pattern id="m12c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m12c-grid)"/>
           <g font-family="Inter,sans-serif" font-size="13">
-            <g filter="url(#m12c-glow)"><rect x="200" y="20" width="400" height="38" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/></g>
-            <text x="400" y="44" text-anchor="middle" fill="#bae6fd">5. mapa de rotas (têÂ³pico 4)</text>
+            <g filter="url(#m12c-glow)"><rect x="200" y="20" width="400" height="38" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/></g>
+            <text x="400" y="44" text-anchor="middle" fill="#bae6fd">5. mapa de rotas (tópico 4)</text>
             <rect x="200" y="66" width="400" height="38" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
-            <text x="400" y="90" text-anchor="middle" fill="#a7f3d0">4. seguranêÂ§a: pedir antes de apagar ou enviar</text>
+            <text x="400" y="90" text-anchor="middle" fill="#a7f3d0">4. segurança: pedir antes de apagar ou enviar</text>
             <rect x="200" y="112" width="400" height="38" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
             <text x="400" y="136" text-anchor="middle" fill="#a7f3d0">3. regras de trabalho: tom, idioma, formato</text>
             <rect x="200" y="158" width="400" height="38" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
-            <text x="400" y="182" text-anchor="middle" fill="#a7f3d0">2. papel do agente: poupar tempo de operaêÂ§êÂ£o</text>
+            <text x="400" y="182" text-anchor="middle" fill="#a7f3d0">2. papel do agente: poupar tempo de operação</text>
             <rect x="200" y="204" width="400" height="38" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
-            <text x="400" y="228" text-anchor="middle" fill="#a7f3d0">1. quem êÂ© vocêÂª: Paula, consultora de RH</text>
+            <text x="400" y="228" text-anchor="middle" fill="#a7f3d0">1. quem é você: Paula, consultora de RH</text>
           </g>
           <g font-family="Inter,sans-serif" font-size="11" fill="#9ca3af">
             <text x="620" y="228">a base</text>
@@ -228,40 +200,40 @@
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> leia de baixo para cima. A identidade sustenta tudo; sem ela, as regras ficam soltas. O bloco azul do topo êÂ© o mapa de rotas, que vem a seguir.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> leia de baixo para cima. A identidade sustenta tudo; sem ela, as regras ficam soltas. O bloco azul do topo é o mapa de rotas, que vem a seguir.</p>
 
       <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ê°Å¸âÂ¬ Copia e cola no Codex: primeiro rascunho do AGENTS.md</span></div>
+        <div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">💬 Copia e cola no Codex: primeiro rascunho do AGENTS.md</span></div>
         <div class="p-5">
-          <p class="text-neutral-300 text-sm mb-3"><strong class="text-emerald-400">Objetivo:</strong> o Codex lêÂª a sua pasta e propêÂµe um AGENTS.md inicial, que vocêÂª sêÂ³ ajusta.</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Leia os arquivos desta pasta e escreva um rascunho de AGENTS.md na raiz. Use quatro seêÂ§êÂµes: "Quem sou eu" (sou &lt;seu nome&gt;, &lt;sua profissêÂ£o&gt;), "Seu papel", "Regras de trabalho" e "SeguranêÂ§a". Em SeguranêÂ§a, inclua: pedir confirmaêÂ§êÂ£o antes de apagar, mover ou enviar qualquer coisa. Me mostre o texto antes de salvar.</pre>
+          <p class="text-neutral-300 text-sm mb-3"><strong class="text-emerald-400">Objetivo:</strong> o Codex lê a sua pasta e propõe um AGENTS.md inicial, que você só ajusta.</p>
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Leia os arquivos desta pasta e escreva um rascunho de AGENTS.md na raiz. Use quatro seções: "Quem sou eu" (sou &lt;seu nome&gt;, &lt;sua profissão&gt;), "Seu papel", "Regras de trabalho" e "Segurança". Em Segurança, inclua: pedir confirmação antes de apagar, mover ou enviar qualquer coisa. Me mostre o texto antes de salvar.</pre>
         </div>
-        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra uma conversa nova no mesmo projeto e pergunte "quem sou eu e qual êÂ© o seu papel aqui?". Ele tem de responder com o que estêÂ¡ no arquivo, sem vocêÂª explicar nada.</div>
+        <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra uma conversa nova no mesmo projeto e pergunte "quem sou eu e qual é o seu papel aqui?". Ele tem de responder com o que está no arquivo, sem você explicar nada.</div>
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Escreva regras, nêÂ£o desejos</h3>
-        <p class="text-neutral-300 text-sm">"Seja profissional" êÂ© vago. "Propostas em uma pêÂ¡gina, com preêÂ§o no fim e sem jargêÂ£o de RH" êÂ© uma regra que ele consegue seguir e que vocêÂª consegue conferir. Quanto mais concreta a frase, melhor o resultado.</p>
+        <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Escreva regras, não desejos</h3>
+        <p class="text-neutral-300 text-sm">"Seja profissional" é vago. "Propostas em uma página, com preço no fim e sem jargão de RH" é uma regra que ele consegue seguir e que você consegue conferir. Quanto mais concreta a frase, melhor o resultado.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHÉ-topic="modulo-1-2#topico-4" class="mb-16">
+    <section id="topico-4" data-inema-topic="modulo-1-2#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Monte o mapa de rotas do projeto</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Com o tempo, a pasta cresce. Projetos grandes chegam a milhares de arquivos. Sem um guia, o Codex abre um por um atêÂ© achar o certo, e isso custa tempo e cota.</p>
-      <p data-ARCKHÉ-block="m1-2-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-emerald-400">mapa de rotas</strong> êÂ© uma lista curta no AGENTS.md: "precisa disto, vêÂ¡ ali". Funciona como as placas de uma estrada. Ele lêÂª a placa e segue direto para a saêÂ­da certa.</p>
+      <p data-inema-block="m1-2-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Com o tempo, a pasta cresce. Projetos grandes chegam a milhares de arquivos. Sem um guia, o Codex abre um por um até achar o certo, e isso custa tempo e cota.</p>
+      <p data-inema-block="m1-2-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-emerald-400">mapa de rotas</strong> é uma lista curta no AGENTS.md: "precisa disto, vá ali". Funciona como as placas de uma estrada. Ele lê a placa e segue direto para a saída certa.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Uma estrada com trêÂªs placas de saêÂ­da. Placa 1: dados de cliente, saêÂ­da clientes. Placa 2: meu jeito de escrever, saêÂ­da linkedin barra estilo.md. Placa 3: propostas antigas, saêÂ­da propostas. Um ponto que representa o Codex segue pela estrada lendo as placas.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Uma estrada com três placas de saída. Placa 1: dados de cliente, saída clientes. Placa 2: meu jeito de escrever, saída linkedin barra estilo.md. Placa 3: propostas antigas, saída propostas. Um ponto que representa o Codex segue pela estrada lendo as placas.">
           <defs>
             <pattern id="m12d-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12d-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -275,135 +247,135 @@
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <line x1="150" y1="200" x2="150" y2="120" stroke="#6b7280" stroke-width="3"/>
             <rect x="60" y="40" width="180" height="80" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
-            <text x="150" y="68" fill="#d1fae5" font-size="12">dados de cliente</text><text x="150" y="96" fill="#34d399" font-size="13" font-family="ui-monospace,monospace">ê¢â â clientes/</text>
+            <text x="150" y="68" fill="#d1fae5" font-size="12">dados de cliente</text><text x="150" y="96" fill="#34d399" font-size="13" font-family="ui-monospace,monospace">→ clientes/</text>
             <line x1="390" y1="200" x2="390" y2="120" stroke="#6b7280" stroke-width="3"/>
             <rect x="300" y="40" width="180" height="80" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
-            <text x="390" y="68" fill="#d1fae5" font-size="12">meu jeito de escrever</text><text x="390" y="96" fill="#34d399" font-size="12" font-family="ui-monospace,monospace">ê¢â â linkedin/estilo.md</text>
+            <text x="390" y="68" fill="#d1fae5" font-size="12">meu jeito de escrever</text><text x="390" y="96" fill="#34d399" font-size="12" font-family="ui-monospace,monospace">→ linkedin/estilo.md</text>
             <line x1="630" y1="200" x2="630" y2="120" stroke="#6b7280" stroke-width="3"/>
             <rect x="540" y="40" width="180" height="80" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
-            <text x="630" y="68" fill="#d1fae5" font-size="12">propostas antigas</text><text x="630" y="96" fill="#34d399" font-size="13" font-family="ui-monospace,monospace">ê¢â â propostas/</text>
+            <text x="630" y="68" fill="#d1fae5" font-size="12">propostas antigas</text><text x="630" y="96" fill="#34d399" font-size="13" font-family="ui-monospace,monospace">→ propostas/</text>
           </g>
-          <g filter="url(#m12d-glow)"><circle class="wf-a" cx="60" cy="215" r="10" fill="#697B93"/></g>
+          <g filter="url(#m12d-glow)"><circle class="wf-a" cx="60" cy="215" r="10" fill="#38bdf8"/></g>
           <text x="60" y="250" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">Codex</text>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o ponto azul êÂ© o Codex procurando algo. Em vez de entrar em todas as ruas, ele lêÂª a placa e pega a saêÂ­da certa. Cada placa êÂ© uma linha do seu mapa de rotas.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> o ponto azul é o Codex procurando algo. Em vez de entrar em todas as ruas, ele lê a placa e pega a saída certa. Cada placa é uma linha do seu mapa de rotas.</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Liste o que vocêÂª mais pede</h4><p class="text-neutral-300 text-sm">Pense nos pedidos da semana. A Paula pede propostas, posts e e-mails. O Rui pede estoque, promoêÂ§êÂµes e textos do site.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Liste o que você mais pede</h4><p class="text-neutral-300 text-sm">Pense nos pedidos da semana. A Paula pede propostas, posts e e-mails. O Rui pede estoque, promoções e textos do site.</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Diga onde mora cada informaêÂ§êÂ£o</h4><p class="text-neutral-300 text-sm">Uma linha por assunto: "estoque ê¢â â <code>estoque.csv</code>", "promoêÂ§êÂµes da semana ê¢â â <code>promocoes/</code>".</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Diga onde mora cada informação</h4><p class="text-neutral-300 text-sm">Uma linha por assunto: "estoque → <code>estoque.csv</code>", "promoções da semana → <code>promocoes/</code>".</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Aponte o arquivo de exemplo</h4><p class="text-neutral-300 text-sm">Para cada tipo de texto, indique um modelo bom: "post bom de referêÂªncia ê¢â â <code>linkedin/exemplo-bom.md</code>".</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Aponte o arquivo de exemplo</h4><p class="text-neutral-300 text-sm">Para cada tipo de texto, indique um modelo bom: "post bom de referência → <code>linkedin/exemplo-bom.md</code>".</p></div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Teste com um pedido curto</h4><p class="text-neutral-300 text-sm">PeêÂ§a algo sem dizer onde estêÂ¡. Se ele for direto ao arquivo certo, o mapa funciona.</p></div>
+          <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Teste com um pedido curto</h4><p class="text-neutral-300 text-sm">Peça algo sem dizer onde está. Se ele for direto ao arquivo certo, o mapa funciona.</p></div>
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHÉ-topic="modulo-1-2#topico-5" class="mb-16">
+    <section id="topico-5" data-inema-topic="modulo-1-2#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Use um AGENTS.md por projeto</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Cada projeto tem o seu AGENTS.md, com as regras daquele trabalho. O da Paula fala de clientes e propostas. O do Rui fala de estoque, preêÂ§o e promoêÂ§êÂ£o.</p>
-      <p data-ARCKHÉ-block="m1-2-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Se o Rui copiasse o arquivo da Paula, o Codex escreveria promoêÂ§êÂ£o de cimento com tom de consultoria de RH. <strong class="text-emerald-400">Regras certas, projeto errado, resultado estranho.</strong></p>
+      <p data-inema-block="m1-2-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">Cada projeto tem o seu AGENTS.md, com as regras daquele trabalho. O da Paula fala de clientes e propostas. O do Rui fala de estoque, preço e promoção.</p>
+      <p data-inema-block="m1-2-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Se o Rui copiasse o arquivo da Paula, o Codex escreveria promoção de cimento com tom de consultoria de RH. <strong class="text-emerald-400">Regras certas, projeto errado, resultado estranho.</strong></p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Duas pastas lado a lado, cada uma com seu prêÂ³prio AGENTS.md. Na pasta paula-escritorio, as regras falam de tom cordial e propostas em uma pêÂ¡gina. Na pasta loja-rui, as regras falam de preêÂ§o sempre com unidade e promoêÂ§êÂ£o com validade. Uma barreira no meio indica que as regras nêÂ£o se misturam.">
+        <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Duas pastas lado a lado, cada uma com seu próprio AGENTS.md. Na pasta paula-escritorio, as regras falam de tom cordial e propostas em uma página. Na pasta loja-rui, as regras falam de preço sempre com unidade e promoção com validade. Uma barreira no meio indica que as regras não se misturam.">
           <defs>
             <pattern id="m12e-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m12e-grid)"/>
           <rect x="30" y="25" width="340" height="210" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
-          <text x="50" y="52" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">ê°Å¸âÂ paula-escritorio/</text>
+          <text x="50" y="52" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">📁 paula-escritorio/</text>
           <rect x="50" y="68" width="300" height="150" rx="10" fill="#111827" stroke="#34d399" stroke-opacity="0.5"/>
           <g font-family="ui-monospace,monospace" font-size="11" fill="#a7f3d0">
-            <text x="65" y="92">ê°Å¸âÅ AGENTS.md</text>
-            <text x="65" y="118">- tom cordial, sem jargêÂ£o</text>
-            <text x="65" y="140">- propostas em 1 pêÂ¡gina</text>
-            <text x="65" y="162">- clientes ê¢â â clientes/</text>
-            <text x="65" y="184">- estilo ê¢â â linkedin/estilo.md</text>
+            <text x="65" y="92">📜 AGENTS.md</text>
+            <text x="65" y="118">- tom cordial, sem jargão</text>
+            <text x="65" y="140">- propostas em 1 página</text>
+            <text x="65" y="162">- clientes → clientes/</text>
+            <text x="65" y="184">- estilo → linkedin/estilo.md</text>
           </g>
           <line x1="400" y1="30" x2="400" y2="230" stroke="#f87171" stroke-width="2" stroke-dasharray="6 6"/>
-          <text x="400" y="250" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">nêÂ£o se misturam</text>
-          <rect x="430" y="25" width="340" height="210" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
-          <text x="450" y="52" fill="#697B93" font-family="ui-monospace,monospace" font-size="13">ê°Å¸âÂ loja-rui/</text>
-          <rect x="450" y="68" width="300" height="150" rx="10" fill="#111827" stroke="#697B93" stroke-opacity="0.5"/>
+          <text x="400" y="250" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="11">não se misturam</text>
+          <rect x="430" y="25" width="340" height="210" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <text x="450" y="52" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="13">📁 loja-rui/</text>
+          <rect x="450" y="68" width="300" height="150" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.5"/>
           <g font-family="ui-monospace,monospace" font-size="11" fill="#bae6fd">
-            <text x="465" y="92">ê°Å¸âÅ AGENTS.md</text>
-            <text x="465" y="118">- preêÂ§o sempre com unidade</text>
-            <text x="465" y="140">- promoêÂ§êÂ£o com validade</text>
-            <text x="465" y="162">- estoque ê¢â â estoque.csv</text>
-            <text x="465" y="184">- site ê¢â â site/</text>
+            <text x="465" y="92">📜 AGENTS.md</text>
+            <text x="465" y="118">- preço sempre com unidade</text>
+            <text x="465" y="140">- promoção com validade</text>
+            <text x="465" y="162">- estoque → estoque.csv</text>
+            <text x="465" y="184">- site → site/</text>
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada pasta carrega o prêÂ³prio arquivo de regras. Quando o Rui abre <code>loja-rui</code>, o Codex lêÂª sêÂ³ o AGENTS.md da loja. As regras da Paula ficam do outro lado da linha vermelha.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> cada pasta carrega o próprio arquivo de regras. Quando o Rui abre <code>loja-rui</code>, o Codex lê só o AGENTS.md da loja. As regras da Paula ficam do outro lado da linha vermelha.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
           <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Parte</th><th class="px-4 py-3 font-semibold">paula-escritorio</th><th class="px-4 py-3 font-semibold">loja-rui</th></tr></thead>
           <tbody class="divide-y divide-dark-600">
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Quem sou</td><td class="px-4 py-3 text-neutral-300">Consultora de RH, sozinha</td><td class="px-4 py-3 text-neutral-300">Dono de loja de materiais de construêÂ§êÂ£o</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Papel do agente</td><td class="px-4 py-3 text-neutral-300">Poupar tempo com a operaêÂ§êÂ£o</td><td class="px-4 py-3 text-neutral-300">Cuidar de estoque, catêÂ¡logo e promoêÂ§êÂµes</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Tom</td><td class="px-4 py-3 text-neutral-300">Cordial, profissional</td><td class="px-4 py-3 text-neutral-300">Simples, de balcêÂ£o</td></tr>
-            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nunca fazer</td><td class="px-4 py-3 text-neutral-300">Enviar e-mail a cliente sem mostrar antes</td><td class="px-4 py-3 text-neutral-300">Mudar preêÂ§o na planilha sem confirmar</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Quem sou</td><td class="px-4 py-3 text-neutral-300">Consultora de RH, sozinha</td><td class="px-4 py-3 text-neutral-300">Dono de loja de materiais de construção</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Papel do agente</td><td class="px-4 py-3 text-neutral-300">Poupar tempo com a operação</td><td class="px-4 py-3 text-neutral-300">Cuidar de estoque, catálogo e promoções</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Tom</td><td class="px-4 py-3 text-neutral-300">Cordial, profissional</td><td class="px-4 py-3 text-neutral-300">Simples, de balcão</td></tr>
+            <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nunca fazer</td><td class="px-4 py-3 text-neutral-300">Enviar e-mail a cliente sem mostrar antes</td><td class="px-4 py-3 text-neutral-300">Mudar preço na planilha sem confirmar</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> as quatro partes sêÂ£o as mesmas nos dois arquivos. O que muda êÂ© o conteêÂºdo. Use essa estrutura como molde em todo projeto novo.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> as quatro partes são as mesmas nos dois arquivos. O que muda é o conteúdo. Use essa estrutura como molde em todo projeto novo.</p>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHÉ-topic="modulo-1-2#topico-6" class="mb-16">
+    <section id="topico-6" data-inema-topic="modulo-1-2#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Revise e melhore suas regras</h2>
-        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-inema-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
       </div>
-      <p data-ARCKHÉ-block="m1-2-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">O AGENTS.md nunca fica pronto de primeira. Ele melhora com o uso. A regra prêÂ¡tica êÂ© simples: <strong class="text-emerald-400">corrigiu o agente duas vezes pela mesma coisa, vira linha no AGENTS.md.</strong></p>
-      <p data-ARCKHÉ-block="m1-2-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui pediu duas vezes "nêÂ£o use ponto de exclamaêÂ§êÂ£o nas promoêÂ§êÂµes". Na terceira, mandou o Codex anotar. Desde entêÂ£o, nenhuma promoêÂ§êÂ£o saiu gritando.</p>
+      <p data-inema-block="m1-2-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">O AGENTS.md nunca fica pronto de primeira. Ele melhora com o uso. A regra prática é simples: <strong class="text-emerald-400">corrigiu o agente duas vezes pela mesma coisa, vira linha no AGENTS.md.</strong></p>
+      <p data-inema-block="m1-2-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O Rui pediu duas vezes "não use ponto de exclamação nas promoções". Na terceira, mandou o Codex anotar. Desde então, nenhuma promoção saiu gritando.</p>
 
       <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Ciclo de melhoria com quatro etapas em cêÂ­rculo: usar o Codex, notar um erro repetido, anotar a regra no AGENTS.md e conferir na prêÂ³xima conversa. No centro, o AGENTS.md cresce a cada volta.">
+        <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Ciclo de melhoria com quatro etapas em círculo: usar o Codex, notar um erro repetido, anotar a regra no AGENTS.md e conferir na próxima conversa. No centro, o AGENTS.md cresce a cada volta.">
           <defs>
             <pattern id="m12f-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12f-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
+            <marker id="m12f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m12f-grid)"/>
-          <circle cx="400" cy="125" r="85" fill="none" stroke="#697B93" stroke-width="2" stroke-dasharray="5 7" opacity="0.6"/>
+          <circle cx="400" cy="125" r="85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 7" opacity="0.6"/>
           <g filter="url(#m12f-glow)"><rect x="345" y="100" width="110" height="50" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
-          <text x="400" y="122" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">ê°Å¸âÅ AGENTS.md</text>
+          <text x="400" y="122" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600">📜 AGENTS.md</text>
           <text x="400" y="139" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10">+1 linha</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="330" y="10" width="140" height="34" rx="10" fill="#0b1f2e" stroke="#697B93"/><text x="400" y="32" fill="#bae6fd">1. usar</text>
-            <rect x="530" y="108" width="170" height="34" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="615" y="130" fill="#fca5a5">2. erro repetido (2êâ)</text>
+            <rect x="330" y="10" width="140" height="34" rx="10" fill="#0b1f2e" stroke="#38bdf8"/><text x="400" y="32" fill="#bae6fd">1. usar</text>
+            <rect x="530" y="108" width="170" height="34" rx="10" fill="#2a0f0f" stroke="#f87171"/><text x="615" y="130" fill="#fca5a5">2. erro repetido (2×)</text>
             <rect x="320" y="206" width="160" height="34" rx="10" fill="#0e2018" stroke="#34d399"/><text x="400" y="228" fill="#a7f3d0">3. anotar a regra</text>
-            <rect x="100" y="108" width="170" height="34" rx="10" fill="#0b1f2e" stroke="#697B93"/><text x="185" y="130" fill="#bae6fd">4. conferir na prêÂ³xima</text>
+            <rect x="100" y="108" width="170" height="34" rx="10" fill="#0b1f2e" stroke="#38bdf8"/><text x="185" y="130" fill="#bae6fd">4. conferir na próxima</text>
           </g>
-          <g stroke="#697B93" stroke-width="2" fill="none">
+          <g stroke="#38bdf8" stroke-width="2" fill="none">
             <path class="wf-flow" d="M472,30 C 540,40 590,70 605,104" marker-end="url(#m12f-arrow)"/>
             <path class="wf-flow" d="M610,146 C 590,190 540,215 484,222" marker-end="url(#m12f-arrow)"/>
             <path class="wf-flow" d="M318,222 C 250,215 200,185 190,146" marker-end="url(#m12f-arrow)"/>
@@ -411,41 +383,41 @@
           </g>
         </svg>
       </div>
-      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> siga as setas no sentido horêÂ¡rio. Cada volta acontece quando um erro se repete, e termina com uma linha nova no arquivo do centro. Com algumas semanas de uso, as correêÂ§êÂµes ficam raras.</p>
+      <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> siga as setas no sentido horário. Cada volta acontece quando um erro se repete, e termina com uma linha nova no arquivo do centro. Com algumas semanas de uso, as correções ficam raras.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-          <h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ Boa revisêÂ£o</h3>
+          <h3 class="font-semibold text-emerald-400 mb-3">✓ Boa revisão</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>ê¢Åâ Frase curta e concreta por regra</li>
-            <li>ê¢Åâ Apagar regra que ninguêÂ©m usa mais</li>
-            <li>ê¢Åâ Pedir ao Codex: "anote isso no AGENTS.md"</li>
-            <li>ê¢Åâ Reler o arquivo uma vez por mêÂªs</li>
+            <li>✓ Frase curta e concreta por regra</li>
+            <li>✓ Apagar regra que ninguém usa mais</li>
+            <li>✓ Pedir ao Codex: "anote isso no AGENTS.md"</li>
+            <li>✓ Reler o arquivo uma vez por mês</li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-          <h3 class="font-semibold text-red-400 mb-3">ê¢Åâ RevisêÂ£o que atrapalha</h3>
+          <h3 class="font-semibold text-red-400 mb-3">✗ Revisão que atrapalha</h3>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li>ê¢Åâ Regras que se contradizem</li>
-            <li>ê¢Åâ Arquivo de dez pêÂ¡ginas que ninguêÂ©m relêÂª</li>
-            <li>ê¢Åâ Anotar tudo, atêÂ© o que aconteceu uma vez</li>
-            <li>ê¢Åâ Copiar regras de outro projeto sem adaptar</li>
+            <li>✗ Regras que se contradizem</li>
+            <li>✗ Arquivo de dez páginas que ninguém relê</li>
+            <li>✗ Anotar tudo, até o que aconteceu uma vez</li>
+            <li>✗ Copiar regras de outro projeto sem adaptar</li>
           </ul>
         </div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-1-2#q1">
-        <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): quando o Codex lêÂª o AGENTS.md?</p>
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-inema-check="modulo-1-2#q1">
+        <p class="font-medium mb-4">Teste rápido (opcional): quando o Codex lê o AGENTS.md?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">SêÂ³ quando vocêÂª anexa o arquivo na mensagem.</button>
-          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Uma vez, no dia em que vocêÂª cria o projeto.</button>
-          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Em toda conversa nova daquele projeto, antes da sua primeira mensagem.</button>
+          <button type="button" data-inema-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Só quando você anexa o arquivo na mensagem.</button>
+          <button type="button" data-inema-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Uma vez, no dia em que você cria o projeto.</button>
+          <button type="button" data-inema-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Em toda conversa nova daquele projeto, antes da sua primeira mensagem.</button>
         </div>
-        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-inema-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+          <span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -453,33 +425,33 @@
     <!-- ===================== RESUMO ===================== -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumo do módulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">.md êÂ© texto simples</strong><span class="text-neutral-400"> ê¢â¬â com # para têÂ­tulo e - para lista.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Lido antes de tudo</strong><span class="text-neutral-400"> ê¢â¬â em toda conversa nova do projeto.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Quem êÂ© vocêÂª e qual o papel dele</strong><span class="text-neutral-400"> ê¢â¬â mais regras de trabalho e seguranêÂ§a.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Mapa de rotas</strong><span class="text-neutral-400"> ê¢â¬â "precisa disto, vêÂ¡ ali".</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Um por projeto, sempre revisado</strong><span class="text-neutral-400"> ê¢â¬â erro repetido vira regra.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">.md é texto simples</strong><span class="text-neutral-400"> — com # para título e - para lista.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Lido antes de tudo</strong><span class="text-neutral-400"> — em toda conversa nova do projeto.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Quem é você e qual o papel dele</strong><span class="text-neutral-400"> — mais regras de trabalho e segurança.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Mapa de rotas</strong><span class="text-neutral-400"> — "precisa disto, vá ali".</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Um por projeto, sempre revisado</strong><span class="text-neutral-400"> — erro repetido vira regra.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
-          <p class="text-neutral-300">1.3 ê¢â¬â O ciclo do agente</p>
+          <h3 class="font-semibold text-emerald-400 mb-2">Próximo módulo:</h3>
+          <p class="text-neutral-300">1.3 — O ciclo do agente</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a trilha</a>
-          <a href="modulo-1-3.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">MêÂ³dulo 1.3 ê¢â â</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para a trilha</a>
+          <a href="modulo-1-3.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Módulo 1.3 →</a>
         </div>
       </div>
     </section>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-inema-toc aria-label="Índice da página" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-inema-section-counter>Seção 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
-        <li><a href="#topico-1" class="text-neutral-400 hover:text-emerald-400">1. O que êÂ© .md</a></li>
-        <li><a href="#topico-2" class="text-neutral-400 hover:text-emerald-400">2. Quando ele lêÂª</a></li>
-        <li><a href="#topico-3" class="text-neutral-400 hover:text-emerald-400">3. Quem êÂ© vocêÂª</a></li>
+        <li><a href="#topico-1" class="text-neutral-400 hover:text-emerald-400">1. O que é .md</a></li>
+        <li><a href="#topico-2" class="text-neutral-400 hover:text-emerald-400">2. Quando ele lê</a></li>
+        <li><a href="#topico-3" class="text-neutral-400 hover:text-emerald-400">3. Quem é você</a></li>
         <li><a href="#topico-4" class="text-neutral-400 hover:text-emerald-400">4. Mapa de rotas</a></li>
         <li><a href="#topico-5" class="text-neutral-400 hover:text-emerald-400">5. Um por projeto</a></li>
         <li><a href="#topico-6" class="text-neutral-400 hover:text-emerald-400">6. Revisar regras</a></li>
@@ -488,8 +460,8 @@
   </aside>
   </div>
 <!--CHECKS-->
-        ARCKHÉ.registerCheck('modulo-1-2#q1', { answer: 2, explain: {
-          '0': 'NêÂ£o. VocêÂª nêÂ£o precisa anexar nada: o arquivo na raiz do projeto êÂ© lido sozinho.',
-          '1': 'NêÂ£o. Ele nêÂ£o lêÂª uma vez sêÂ³. Toda conversa nova do projeto comeêÂ§a pela leitura do AGENTS.md.',
-          '2': 'Isso. Em toda conversa nova daquele projeto, ele lêÂª o arquivo antes da sua mensagem. Por isso o que estêÂ¡ lêÂ¡ vale sempre.'
+        ARCKHÉ AI.registerCheck('modulo-1-2#q1', { answer: 2, explain: {
+          '0': 'Não. Você não precisa anexar nada: o arquivo na raiz do projeto é lido sozinho.',
+          '1': 'Não. Ele não lê uma vez só. Toda conversa nova do projeto começa pela leitura do AGENTS.md.',
+          '2': 'Isso. Em toda conversa nova daquele projeto, ele lê o arquivo antes da sua mensagem. Por isso o que está lá vale sempre.'
         } });
