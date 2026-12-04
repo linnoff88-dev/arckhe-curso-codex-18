@@ -7,7 +7,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 ESTILO = ('flat vector editorial illustration, dark navy background, glowing {cor} and cyan neon accents, '
-          'subtle futuristic grid, clean shapes, cARCKHÉtic wide composition, no text, no letters, no words, no logos')
+          'subtle futuristic grid, clean shapes, cinematic wide composition, no text, no letters, no words, no logos')
 COR = {'1': 'emerald green', '2': 'electric blue', '3': 'violet purple', '4': 'warm amber'}
 CENAS = {
     '1-1': 'a friendly woman in her forties at a desk with a laptop, a big glowing folder floating beside her filled with small documents, notes and photos, the folder emits a soft light connecting to the laptop',
