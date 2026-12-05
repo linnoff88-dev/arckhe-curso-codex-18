@@ -77,7 +77,7 @@ Tag da imagem de abertura (logo depois do `</header>`, antes do grid principal):
 
 ## Estrutura de cada módulo (copiar do modelo congelado)
 
-`<!--TITLE: título -->` na 1ª linha · breadcrumb · header com `data-inema-module`/`-track`, 4 stats, meter · figura de abertura · `<main>` com 6 `<section id="topico-N" data-inema-topic="modulo-T-M#topico-N">` (h2 `text-2xl font-bold flex-1` com o título EXATO do mapa, botão dúvida, parágrafos com `data-inema-block="mT-M-tN-pK"`, ≥1 SVG, legenda, componentes variados, marcar-lido) · resumo · aside TOC · `<!--CHECKS-->` com `ARCKHÉ AI.registerCheck` do teste rápido.
+`<!--TITLE: título -->` na 1ª linha · breadcrumb · header com `data-arckhe-module`/`-track`, 4 stats, meter · figura de abertura · `<main>` com 6 `<section id="topico-N" data-arckhe-topic="modulo-T-M#topico-N">` (h2 `text-2xl font-bold flex-1` com o título EXATO do mapa, botão dúvida, parágrafos com `data-arckhe-block="mT-M-tN-pK"`, ≥1 SVG, legenda, componentes variados, marcar-lido) · resumo · aside TOC · `<!--CHECKS-->` com `ARCKHÉ AI.registerCheck` do teste rápido.
 Profundidade: 500–850 linhas por arquivo de corpo montado; ≥2 grids ✓/✗, ≥1 timeline (passos numerados), ≥2 tip boxes, ≥1 code box "copia e cola" com **Objetivo / bloco / Como verificar** (rótulo literal "Como verificar"), ≥1 "🆕 Novo aqui?", 1 teste rápido de 3 opções.
 Último módulo de cada trilha: botão final aponta para a trilha seguinte (`../trilha<N+1>/index.html`); o 4.5 aponta para `../../index.html`.
 
