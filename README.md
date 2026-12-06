@@ -2,7 +2,7 @@
 
 # Codex: os 18 conceitos essenciais
 
-Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-codex-18) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local × nuvem, worktrees, a pasta .codex, modelos, esforço, permissões, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada tópico tem uma ilustração.
+Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-codex-18/) para quem nunca usou o Codex: os 18 conceitos que transformam o agente da OpenAI num assistente que conhece o seu trabalho. Projetos, AGENTS.md, o ciclo do agente, /goal, local × nuvem, worktrees, a pasta .codex, modelos, esforço, permissões, skills, a pasta .agents, plugins, navegador, sites, subagentes, tarefas agendadas e modo de voz. Cada tópico tem uma ilustração.
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-curso-codex-18/
 
