@@ -29,19 +29,19 @@ TRILHAS = [
         ('4-5', 'Modo de voz: tudo junto')]),
 ]
 
-DESC = ('Curso gratuito do ARCKHê AI: os 18 conceitos que fazem o Codex trabalhar por você — projetos, regras, '
+DESC = ('Curso gratuito do ARCKHÉ AI: os 18 conceitos que fazem o Codex trabalhar por você — projetos, regras, '
         'ciclo do agente, modelos, permissões, skills, plugins, navegador, subagentes e tarefas agendadas, do zero.')
 
 
-BACKLINKS = ('<!-- ARCKHê-backlink:v1 -->\n      <p class="mt-2"><a href="https://www.ARCKHê AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/" class="underline">Ficha completa deste curso no ARCKHê AI</a>'
-             ' · <a href="https://www.ARCKHê AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
-             ' · <a href="https://www.ARCKHê AI/cursos/" class="underline">Todos os cursos</a></p>\n      <!-- /ARCKHê-backlink:v1 -->\n      ')
+BACKLINKS = ('<!-- ARCKHÉ-backlink:v1 -->\n      <p class="mt-2"><a href="https://www.ARCKHÉ AI/cursos/315-codex-os-18-conceitos-essenciais-do-zero-ao-assistente-que-trabalha-por-voce/" class="underline">Ficha completa deste curso no ARCKHÉ AI</a>'
+             ' · <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
+             ' · <a href="https://www.ARCKHÉ AI/cursos/" class="underline">Todos os cursos</a></p>\n      <!-- /ARCKHÉ-backlink:v1 -->\n      ')
 
 CONTINUAR = '''  <script>
     // "Continuar de onde parei": lê o último módulo visitado (gravado pelo learn.js)
     (function () {
       try {
-        var meta = JSON.parse(localStorage.getItem('ARCKHê.cx18.meta') || '{}');
+        var meta = JSON.parse(localStorage.getItem('ARCKHÉ.cx18.meta') || '{}');
         var href = meta && meta.lastModuleHref;
         var m = href && String(href).match(/curso\\/trilha\\d+\\/modulo-\\d+-\\d+\\.html/);
         if (!m) return;
@@ -95,9 +95,9 @@ def nav(root, ativa):
             <span class="font-bold text-lg hidden lg:inline">Codex 18</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
 ''' + '\n'.join(links) + '\n' + (PARTES / 'nav-direita.html').read_text(encoding='utf-8')
@@ -107,7 +107,7 @@ def cauda(root, checks='', landing=False):
     footer = f'''
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>{NOME} · 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p>{NOME} · 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
       {BACKLINKS if landing else ''}
     </div>
   </footer>
@@ -118,13 +118,13 @@ def cauda(root, checks='', landing=False):
         s += CONTINUAR
     s += f'''  <script src="{root}assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {{ window.ARCKHê.init(); }}
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {{ window.ARCKHÉ.init(); }}
   </script>
 '''
     if checks.strip():
         s += f'''  <script>
     window.addEventListener('DOMContentLoaded', function () {{
-      if (window.ARCKHê && ARCKHê.registerCheck) {{
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {{
 {checks.rstrip()}
       }}
     }});
@@ -169,6 +169,6 @@ def montar():
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'partes-landing':
         # imprime cabeça e nav da landing para colar ao escrever a landing à mão
-        print(head(f'{NOME} | ARCKHê AI', '') + nav('', None))
+        print(head(f'{NOME} | ARCKHÉ AI', '') + nav('', None))
     else:
         montar()
